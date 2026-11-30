@@ -51,7 +51,7 @@ gst-plugins-base-lang           1.28.9-r0                apk
 gstreamer                       1.28.9-r1                apk     
 gstreamer-lang                  1.28.9-r1                apk     
 gstreamer-ptp-helper            1.28.9-r1                apk     
-harfbuzz                        14.2.1-r0                apk     
+harfbuzz                        15.1.0-r0                apk     
 hicolor-icon-theme              0.18-r0                  apk     
 hwdata-pci                      0.413-r0                 apk     
 icu-data-en                     78.3-r0                  apk     
