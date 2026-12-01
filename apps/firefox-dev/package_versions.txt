@@ -63,7 +63,7 @@ either                          1.15.0                   rust-crate
 equator                         0.4.2                    rust-crate    
 equator-macro                   0.4.2                    rust-crate    
 errno                           0.3.12                   rust-crate    
-eudev-libs                      3.2.14-r8                apk           
+eudev-libs                      3.2.15-r0                apk           
 fern                            0.7.1                    rust-crate    
 ffmpeg-libavcodec               9.1-r0                   apk           
 ffmpeg-libavutil                9.1-r0                   apk           
