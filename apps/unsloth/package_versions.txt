@@ -46,8 +46,8 @@ gcc-15-base                     15.2.0-16ubuntu1                       deb
 gcc-15-x86-64-linux-gnu         15.2.0-16ubuntu1                       deb          
 gcc-16-base                     16-20260322-1ubuntu1                   deb          
 gcc-x86-64-linux-gnu            4:15.2.0-5ubuntu1                      deb          
-git                             1:2.53.0-1ubuntu1.1                    deb          
-git-man                         1:2.53.0-1ubuntu1.1                    deb          
+git                             1:2.53.0-1ubuntu1.2                    deb          
+git-man                         1:2.53.0-1ubuntu1.2                    deb          
 github.com/GehirnInc/crypt      v0.0.0-20230320061759-8cc1b52080c5     go-module    
 github.com/canonical/go-flags   v0.0.0-20230403090104-105d09a091b8     go-module    
 github.com/canonical/pebble     v1.33.3-0.20261021134118-f036f355de35  go-module    
@@ -68,7 +68,7 @@ gpgv                            2.4.8-4ubuntu3.1                       deb
 grep                            3.12-1                                 deb          
 gsettings-desktop-schemas       50.0-1ubuntu2                          deb          
 gstreamer1.0-plugins-base       1.28.2-1ubuntu0.3                      deb          
-gstreamer1.0-plugins-good       1.28.2-2ubuntu0.4                      deb          
+gstreamer1.0-plugins-good       1.28.2-2ubuntu0.6                      deb          
 gtk-update-icon-cache           4.22.4+ds-0ubuntu0.2                   deb          
 gzip                            1.14-1~exp2ubuntu1.1                   deb          
 hicolor-icon-theme              0.18-2build1                           deb          
@@ -292,7 +292,7 @@ libsframe3                      2.46-3ubuntu2.1                        deb
 libsharpyuv0                    1.5.0-0.1build1                        deb          
 libshine3                       3.1.1-3build1                          deb          
 libshout3                       2.4.6-1build3                          deb          
-libslang2                       2.3.3-5build1                          deb          
+libslang2                       2.3.3-5ubuntu0.1                       deb          
 libsm6                          2:1.2.6-1build1                        deb          
 libsmartcols1                   2.41.3-3ubuntu2.2                      deb          
 libsnapd-glib-2-1               1.72-0ubuntu3                          deb          
@@ -437,7 +437,7 @@ sysvinit-utils                  3.15-5ubuntu1                          deb
 tar                             1.35+dfsg-4ubuntu0.4                   deb          
 ubuntu-keyring                  2023.11.28.1build1                     deb          
 udev                            259.9-0ubuntu0.1                       deb          
-unsloth                         0.1.925-beta                           deb          
+unsloth                         0.1.926-beta                           deb          
 user-session-migration          0.5.1                                  deb          
 util-linux                      2.41.3-3ubuntu2.2                      deb          
 x11-common                      1:7.7+26ubuntu1                        deb          

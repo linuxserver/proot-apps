@@ -40,10 +40,10 @@ fontconfig-config                 2.17.1-3ubuntu1                        deb
 fonts-noto                        20201225-2build1                       deb          
 fonts-noto-core                   20201225-2build1                       deb          
 fonts-noto-mono                   20201225-2build1                       deb          
-freerdp-sdl                       3.32.2+dfsg-0ubuntu0.26.04.1           deb          
-freerdp-x11                       3.32.2+dfsg-0ubuntu0.26.04.1           deb          
-freerdp3-sdl                      3.32.2+dfsg-0ubuntu0.26.04.1           deb          
-freerdp3-x11                      3.32.2+dfsg-0ubuntu0.26.04.1           deb          
+freerdp-sdl                       3.33.1+dfsg-0ubuntu0.26.04.1           deb          
+freerdp-x11                       3.33.1+dfsg-0ubuntu0.26.04.1           deb          
+freerdp3-sdl                      3.33.1+dfsg-0ubuntu0.26.04.1           deb          
+freerdp3-x11                      3.33.1+dfsg-0ubuntu0.26.04.1           deb          
 gcc                               4:15.2.0-5ubuntu1                      deb          
 gcc-15                            15.2.0-16ubuntu1                       deb          
 gcc-15-base                       15.2.0-16ubuntu1                       deb          
@@ -70,7 +70,7 @@ gpgv                              2.4.8-4ubuntu3.1                       deb
 grep                              3.12-1                                 deb          
 gsettings-desktop-schemas         50.0-1ubuntu2                          deb          
 gstreamer1.0-plugins-base         1.28.2-1ubuntu0.3                      deb          
-gstreamer1.0-plugins-good         1.28.2-2ubuntu0.4                      deb          
+gstreamer1.0-plugins-good         1.28.2-2ubuntu0.6                      deb          
 gtk-update-icon-cache             4.22.4+ds-0ubuntu0.2                   deb          
 gzip                              1.14-1~exp2ubuntu1.1                   deb          
 hicolor-icon-theme                0.18-2build1                           deb          
@@ -171,8 +171,8 @@ libfltk-images1.3t64              1.3.11-3                               deb
 libfltk1.3t64                     1.3.11-3                               deb          
 libfontconfig1                    2.17.1-3ubuntu1                        deb          
 libfontenc1                       1:1.1.8-1build2                        deb          
-libfreerdp-client3-3              3.32.2+dfsg-0ubuntu0.26.04.1           deb          
-libfreerdp3-3                     3.32.2+dfsg-0ubuntu0.26.04.1           deb          
+libfreerdp-client3-3              3.33.1+dfsg-0ubuntu0.26.04.1           deb          
+libfreerdp3-3                     3.33.1+dfsg-0ubuntu0.26.04.1           deb          
 libfreetype6                      2.14.2+dfsg-1ubuntu0.2                 deb          
 libfribidi0                       1.0.16-5                               deb          
 libfuse3-4                        3.18.2-1                               deb          
@@ -330,7 +330,7 @@ libsharpyuv0                      1.5.0-0.1build1                        deb
 libshine3                         3.1.1-3build1                          deb          
 libshout3                         2.4.6-1build3                          deb          
 libsimdutf31                      8.0.0-1                                deb          
-libslang2                         2.3.3-5build1                          deb          
+libslang2                         2.3.3-5ubuntu0.1                       deb          
 libsm6                            2:1.2.6-1build1                        deb          
 libsmartcols1                     2.41.3-3ubuntu2.2                      deb          
 libsnapd-glib-2-1                 1.72-0ubuntu3                          deb          
@@ -407,7 +407,7 @@ libwebp7                          1.5.0-0.1build1                        deb
 libwebpdemux2                     1.5.0-0.1build1                        deb          
 libwebpmux3                       1.5.0-0.1build1                        deb          
 libwebrtc-audio-processing-1-3    1.3-3build2                            deb          
-libwinpr3-3                       3.32.2+dfsg-0ubuntu0.26.04.1           deb          
+libwinpr3-3                       3.33.1+dfsg-0ubuntu0.26.04.1           deb          
 libwrap0                          7.6.q-36build2                         deb          
 libx11-6                          2:1.8.13-1ubuntu0.1                    deb          
 libx11-data                       2:1.8.13-1ubuntu0.1                    deb          
@@ -491,7 +491,7 @@ python3.14-minimal                3.14.4-1ubuntu0.2                      deb
 readline-common                   8.3-4                                  deb          
 rpcsvc-proto                      1.4.3-1build1                          deb          
 rust-coreutils                    0.10.0-1ubuntu2~26.04.1                deb          
-rustconn                          0.26.7-0                               deb          
+rustconn                          0.26.9-0                               deb          
 sed                               4.9-2ubuntu1                           deb          
 sensible-utils                    0.0.26build1                           deb          
 shared-mime-info                  2.4-5build3                            deb          

@@ -64,7 +64,7 @@ gpgv                             2.4.8-4ubuntu3.1                       deb
 grep                             3.12-1                                 deb          
 gsettings-desktop-schemas        50.0-1ubuntu2                          deb          
 gstreamer1.0-plugins-base        1.28.2-1ubuntu0.3                      deb          
-gstreamer1.0-plugins-good        1.28.2-2ubuntu0.4                      deb          
+gstreamer1.0-plugins-good        1.28.2-2ubuntu0.6                      deb          
 gtk-update-icon-cache            4.22.4+ds-0ubuntu0.2                   deb          
 gzip                             1.14-1~exp2ubuntu1.1                   deb          
 hicolor-icon-theme               0.18-2build1                           deb          
@@ -280,7 +280,7 @@ libsframe3                       2.46-3ubuntu2.1                        deb
 libsharpyuv0                     1.5.0-0.1build1                        deb          
 libshine3                        3.1.1-3build1                          deb          
 libshout3                        2.4.6-1build3                          deb          
-libslang2                        2.3.3-5build1                          deb          
+libslang2                        2.3.3-5ubuntu0.1                       deb          
 libsm6                           2:1.2.6-1build1                        deb          
 libsmartcols1                    2.41.3-3ubuntu2.2                      deb          
 libsnapd-glib-2-1                1.72-0ubuntu3                          deb          
@@ -405,7 +405,7 @@ ocl-icd-libopencl1               2.3.4-1                                deb
 openssl                          3.5.5-1ubuntu3.7                       deb          
 openssl-provider-legacy          3.5.5-1ubuntu3.7                       deb          
 passwd                           1:4.17.4-2ubuntu3                      deb          
-pdfcraft                         0.22.0-1                               deb          
+pdfcraft                         0.23.2-1                               deb          
 perl-base                        5.40.1-7ubuntu0.3                      deb          
 procps                           2:4.0.4-9ubuntu1                       deb          
 pulseaudio                       1:17.0+dfsg1-2ubuntu4                  deb          
