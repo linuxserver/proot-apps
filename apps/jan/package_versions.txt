@@ -68,7 +68,7 @@ bytecheck                        0.8.3                                          
 bytemuck                         1.25.0                                                   rust-crate    
 byteorder-lite                   0.1.0                                                    rust-crate    
 bytes                            1.12.1                                                   rust-crate    
-ca-certificates                  20260816ubuntu0.26.04.2                                  deb           
+ca-certificates                  20261130ubuntu0.26.04.1                                  deb           
 camino                           1.2.2                                                    rust-crate    
 cap-primitives                   4.0.3                                                    rust-crate    
 cap-std                          4.0.3                                                    rust-crate    
@@ -273,7 +273,7 @@ jan                              0.8.8                                          
 jiff                             0.2.37                                                   rust-crate    
 jiff-core                        0.1.0                                                    rust-crate    
 jobserver                        0.1.35                                                   rust-crate    
-jq                               1.8.1-4ubuntu2                                           deb           
+jq                               1.8.1-4ubuntu2.1                                         deb           
 keyboard-configuration           1.237ubuntu3.1                                           deb           
 lazy_static                      1.5.0                                                    rust-crate    
 libaa1                           1.4p5-51.1build1                                         deb           
@@ -352,7 +352,7 @@ libegl1                          1.7.0-3                                        
 libelf1t64                       0.194-4                                                  deb           
 libenchant-2-2                   2.8.2+dfsg1-3build1                                      deb           
 libepoxy0                        1.5.10-2build1                                           deb           
-libexpat1                        2.7.4-1ubuntu0.3                                         deb           
+libexpat1                        2.7.4-1ubuntu0.4                                         deb           
 libext2fs2t64                    1.47.2-3ubuntu4                                          deb           
 libffi8                          3.5.2-4                                                  deb           
 libfftw3-single3                 3.3.10-2fakesync1build3                                  deb           
@@ -411,11 +411,11 @@ libjansson4                      2.14-2build4                                   
 libjavascriptcoregtk-4.1-0       2.52.6-0ubuntu0.26.04.2                                  deb           
 libjpeg-turbo8                   2.1.5-4ubuntu4                                           deb           
 libjpeg8                         8c-2ubuntu12                                             deb           
-libjq1                           1.8.1-4ubuntu2                                           deb           
+libjq1                           1.8.1-4ubuntu2.1                                         deb           
 libjson-c5                       0.18+ds-3                                                deb           
 libjson-glib-1.0-0               1.10.8+ds-2                                              deb           
 libjson-glib-1.0-common          1.10.8+ds-2                                              deb           
-libjxl0.11                       0.11.1-6ubuntu4.2                                        deb           
+libjxl0.11                       0.11.1-6ubuntu4.3                                        deb           
 libk5crypto3                     1.22.1-2ubuntu4.3                                        deb           
 libkeyutils1                     1.6.3-6ubuntu3                                           deb           
 libkmod2                         34.2-2ubuntu2                                            deb           
@@ -424,7 +424,6 @@ libkrb5support0                  1.22.1-2ubuntu4.3                              
 liblcms2-2                       2.17-1ubuntu0.2                                          deb           
 libldap-common                   2.6.10+dfsg-1ubuntu5                                     deb           
 libldap2                         2.6.10+dfsg-1ubuntu5                                     deb           
-libllvm21                        1:21.1.8-6ubuntu1                                        deb           
 libllvm22                        1:22.1.2-1ubuntu1                                        deb           
 liblocale-gettext-perl           1.07-8                                                   deb           
 liblsan0                         16-20260322-1ubuntu1                                     deb           
@@ -441,7 +440,7 @@ libmpg123-0t64                   1.33.3-2                                       
 libncurses6                      6.6+20251231-1                                           deb           
 libncursesw6                     6.6+20251231-1                                           deb           
 libnettle8t64                    3.10.2-1                                                 deb           
-libnghttp2-14                    1.68.0-2ubuntu0.2                                        deb           
+libnghttp2-14                    1.68.0-2ubuntu0.3                                        deb           
 libnuma1                         2.0.19-1build1                                           deb           
 libogg0                          1.3.6-2                                                  deb           
 libonig5                         6.9.10-1build1                                           deb           
@@ -471,8 +470,8 @@ libraw1394-11                    2.1.2-2build4                                  
 librsvg2-2                       2.61.3+dfsg-3ubuntu0.1                                   deb           
 librtmp1                         2.4+20151223.gitfa8646d.1-3                              deb           
 libsamplerate0                   0.2.2-4build2                                            deb           
-libsasl2-2                       2.1.28+dfsg1-9ubuntu3                                    deb           
-libsasl2-modules-db              2.1.28+dfsg1-9ubuntu3                                    deb           
+libsasl2-2                       2.1.28+dfsg1-9ubuntu3.1                                  deb           
+libsasl2-modules-db              2.1.28+dfsg1-9ubuntu3.1                                  deb           
 libseccomp2                      2.6.0-2ubuntu5                                           deb           
 libsecret-1-0                    0.21.7-2build1                                           deb           
 libsecret-common                 0.21.7-2build1                                           deb           
@@ -491,16 +490,16 @@ libsm6                           2:1.2.6-1build1                                
 libsmartcols1                    2.41.3-3ubuntu2.2                                        deb           
 libsnapd-glib-2-1                1.72-0ubuntu3                                            deb           
 libsnappy1v5                     1.2.2-2                                                  deb           
-libsndfile1                      1.2.2-4                                                  deb           
+libsndfile1                      1.2.2-4ubuntu0.26.04.1                                   deb           
 libsoup-3.0-0                    3.6.6-1ubuntu0.3                                         deb           
 libsoup-3.0-common               3.6.6-1ubuntu0.3                                         deb           
 libsoxr0                         0.1.3-4.1                                                deb           
 libspeex1                        1.2.1-3ubuntu0.26.04.1                                   deb           
 libspeexdsp1                     1.2.1-3build1                                            deb           
-libsqlite3-0                     3.46.1-9ubuntu0.4                                        deb           
+libsqlite3-0                     3.46.1-9ubuntu0.5                                        deb           
 libss2                           1.47.2-3ubuntu4                                          deb           
 libssh2-1t64                     1.11.1-1ubuntu0.26.04.4                                  deb           
-libssl3t64                       3.5.5-1ubuntu3.7                                         deb           
+libssl3t64                       3.5.5-1ubuntu3.8                                         deb           
 libstdc++6                       16-20260322-1ubuntu1                                     deb           
 libsvtav1enc2                    2.3.0+dfsg-1build1                                       deb           
 libswresample6                   7:8.0.1-3ubuntu2                                         deb           
@@ -614,6 +613,7 @@ md-5                             0.11.0                                         
 memchr                           2.8.3                                                    rust-crate    
 memmap2                          0.9.10                                                   rust-crate    
 mesa-libgallium                  26.2.4-1ubuntu1~26.04.1                                  deb           
+mesa-va-drivers                  26.2.4-1ubuntu1~26.04.1                                  deb           
 mesa-vulkan-drivers              26.2.4-1ubuntu1~26.04.1                                  deb           
 miette                           7.6.0                                                    rust-crate    
 mime                             0.3.17                                                   rust-crate    
@@ -644,9 +644,9 @@ num_cpus                         1.17.0                                         
 ocl-icd-libopencl1               2.3.4-1                                                  deb           
 oid-registry                     0.8.1                                                    rust-crate    
 once_cell                        1.21.4                                                   rust-crate    
-openssl                          3.5.5-1ubuntu3.7                                         deb           
+openssl                          3.5.5-1ubuntu3.8                                         deb           
 openssl-probe                    0.2.1                                                    rust-crate    
-openssl-provider-legacy          3.5.5-1ubuntu3.7                                         deb           
+openssl-provider-legacy          3.5.5-1ubuntu3.8                                         deb           
 option-ext                       0.2.0                                                    rust-crate    
 ordered-multimap                 0.7.3                                                    rust-crate    
 ordered-stream                   0.2.0                                                    rust-crate    
@@ -663,7 +663,7 @@ pbkdf2                           0.12.2                                         
 pem                              4.0.0                                                    rust-crate    
 pem-rfc7468                      0.7.0                                                    rust-crate    
 percent-encoding                 2.3.2                                                    rust-crate    
-perl-base                        5.40.1-7ubuntu0.3                                        deb           
+perl-base                        5.40.1-7ubuntu0.4                                        deb           
 pest                             2.8.6                                                    rust-crate    
 pest_derive                      2.8.6                                                    rust-crate    
 pest_generator                   2.8.6                                                    rust-crate    

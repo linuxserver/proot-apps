@@ -81,7 +81,7 @@ i965-va-driver-shaders          2.4.1-1                                  deb
 init-system-helpers             1.62                                     deb       
 intel-media-va-driver-non-free  22.3.1+ds1-1ubuntu0.1                    deb       
 iso-codes                       4.9.0-1                                  deb       
-jq                              1.6-2.1ubuntu3.2                         deb       
+jq                              1.6-2.1ubuntu3.3                         deb       
 keyboard-configuration          1.205ubuntu3                             deb       
 ldap-utils                      2.5.20+dfsg-0ubuntu0.22.04.1             deb       
 libaa1                          1.4p5-50build1                           deb       
@@ -90,8 +90,8 @@ libapparmor1                    3.0.4-2ubuntu2.5                         deb
 libapt-pkg6.0                   2.4.15ubuntu0.1                          deb       
 libargon2-1                     0~20171227-0.3                           deb       
 libasan6                        11.4.0-1ubuntu1~22.04.3                  deb       
-libasound2                      1.2.6.1-1ubuntu1.3                       deb       
-libasound2-data                 1.2.6.1-1ubuntu1.3                       deb       
+libasound2                      1.2.6.1-1ubuntu1.4                       deb       
+libasound2-data                 1.2.6.1-1ubuntu1.4                       deb       
 libasound2-plugins              1.2.6-1                                  deb       
 libaspell15                     0.60.8-4build1                           deb       
 libassuan0                      2.5.5-1build1                            deb       
@@ -163,7 +163,7 @@ libelf1                         0.186-1ubuntu0.2                         deb
 libenchant-2-2                  2.3.2-1ubuntu2                           deb       
 libepoxy0                       1.5.10-1                                 deb       
 libevdev2                       1.12.1+dfsg-1                            deb       
-libexpat1                       2.4.7-1ubuntu0.10                        deb       
+libexpat1                       2.4.7-1ubuntu0.11                        deb       
 libext2fs2                      1.46.5-2ubuntu1.2                        deb       
 libffi8                         3.4.2-4                                  deb       
 libfftw3-single3                3.3.8-2ubuntu8                           deb       
@@ -211,7 +211,7 @@ libhogweed6                     3.7.3-1build2                            deb
 libhunspell-1.7-0               1.7.0-4build1                            deb       
 libhyphen0                      2.8.8-7build2                            deb       
 libice6                         2:1.0.10-1build2                         deb       
-libicu70                        70.1-2                                   deb       
+libicu70                        70.1-2ubuntu1.1                          deb       
 libidn2-0                       2.3.2-2build1                            deb       
 libiec61883-0                   1.2.0-4build3                            deb       
 libigdgmm12                     22.1.2+ds1-1                             deb       
@@ -226,7 +226,7 @@ libjavascriptcoregtk-4.1-0      2.50.4-0ubuntu0.22.04.1                  deb
 libjbig0                        2.1-3.1ubuntu0.22.04.1                   deb       
 libjpeg-turbo8                  2.1.2-0ubuntu1                           deb       
 libjpeg8                        8c-2ubuntu10                             deb       
-libjq1                          1.6-2.1ubuntu3.2                         deb       
+libjq1                          1.6-2.1ubuntu3.3                         deb       
 libjson-c5                      0.15-3~ubuntu1.22.04.2                   deb       
 libjson-glib-1.0-0              1.6.6-1build1                            deb       
 libjson-glib-1.0-common         1.6.6-1build1                            deb       
@@ -238,7 +238,7 @@ libkrb5support0                 1.19.2-2ubuntu0.10                       deb
 libksba8                        1.6.0-2ubuntu0.2                         deb       
 liblcms2-2                      2.12~rc1-2ubuntu0.1                      deb       
 libldap-2.5-0                   2.5.20+dfsg-0ubuntu0.22.04.1             deb       
-libldb2                         2:2.4.4-0ubuntu0.22.04.2                 deb       
+libldb2                         2:2.4.4-0ubuntu0.22.04.3                 deb       
 libllvm15                       1:15.0.7-0ubuntu0.22.04.3                deb       
 liblmdb0                        0.9.24-1build2                           deb       
 liblocale-gettext-perl          1.07-4build3                             deb       
@@ -261,7 +261,7 @@ libncurses6                     6.3-2ubuntu0.3                           deb
 libncursesw6                    6.3-2ubuntu0.3                           deb       
 libnettle8                      3.7.3-1build2                            deb       
 libnfsidmap1                    1:2.6.1-1ubuntu1.2                       deb       
-libnghttp2-14                   1.43.0-1ubuntu0.4                        deb       
+libnghttp2-14                   1.43.0-1ubuntu0.5                        deb       
 libnl-3-200                     3.5.0-0.1                                deb       
 libnl-route-3-200               3.5.0-0.1                                deb       
 libnpth0                        1.6-3build2                              deb       
@@ -316,10 +316,10 @@ libreadline8                    8.1.2-1                                  deb
 libref-array1                   0.6.2-1                                  deb       
 librtmp1                        2.4+20151223.gitfa8646d.1-2build4        deb       
 libsamplerate0                  0.2.2-1build1                            deb       
-libsasl2-2                      2.1.27+dfsg2-3ubuntu1.2                  deb       
-libsasl2-modules                2.1.27+dfsg2-3ubuntu1.3                  deb       
-libsasl2-modules-db             2.1.27+dfsg2-3ubuntu1.2                  deb       
-libsasl2-modules-gssapi-mit     2.1.27+dfsg2-3ubuntu1.3                  deb       
+libsasl2-2                      2.1.27+dfsg2-3ubuntu1.3                  deb       
+libsasl2-modules                2.1.27+dfsg2-3ubuntu1.4                  deb       
+libsasl2-modules-db             2.1.27+dfsg2-3ubuntu1.3                  deb       
+libsasl2-modules-gssapi-mit     2.1.27+dfsg2-3ubuntu1.4                  deb       
 libseccomp2                     2.5.3-2ubuntu3~22.04.1                   deb       
 libsecret-1-0                   0.20.5-2                                 deb       
 libsecret-common                0.20.5-2                                 deb       
@@ -333,9 +333,9 @@ libshout3                       2.4.5-1build3                            deb
 libslang2                       2.3.2-5ubuntu0.1                         deb       
 libsm6                          2:1.2.3-1build2                          deb       
 libsmartcols1                   2.37.2-4ubuntu3.6                        deb       
-libsmbclient                    2:4.15.13+dfsg-0ubuntu1.13               deb       
+libsmbclient                    2:4.15.13+dfsg-0ubuntu1.14               deb       
 libsnapd-glib1                  1.60-0ubuntu1                            deb       
-libsndfile1                     1.0.31-2ubuntu0.2                        deb       
+libsndfile1                     1.0.31-2ubuntu0.3                        deb       
 libsoup-3.0-0                   3.0.7-0ubuntu1                           deb       
 libsoup-3.0-common              3.0.7-0ubuntu1                           deb       
 libsoup2.4-1                    2.74.2-3ubuntu0.10                       deb       
@@ -363,7 +363,7 @@ libtext-iconv-perl              1.7-7build3                              deb
 libthai-data                    0.1.29-1build1                           deb       
 libthai0                        0.1.29-1build1                           deb       
 libtheora0                      1.1.1+dfsg.1-15ubuntu4                   deb       
-libtiff5                        4.3.0-6ubuntu0.14                        deb       
+libtiff5                        4.3.0-6ubuntu0.15                        deb       
 libtinfo6                       6.3-2ubuntu0.3                           deb       
 libtirpc-common                 1.3.2-2ubuntu0.1                         deb       
 libtirpc-dev                    1.3.2-2ubuntu0.1                         deb       
@@ -395,7 +395,7 @@ libwayland-client0              1.20.0-1ubuntu0.1                        deb
 libwayland-cursor0              1.20.0-1ubuntu0.1                        deb       
 libwayland-egl1                 1.20.0-1ubuntu0.1                        deb       
 libwayland-server0              1.20.0-1ubuntu0.1                        deb       
-libwbclient0                    2:4.15.13+dfsg-0ubuntu1.13               deb       
+libwbclient0                    2:4.15.13+dfsg-0ubuntu1.14               deb       
 libwebkit2gtk-4.1-0             2.50.4-0ubuntu0.22.04.1                  deb       
 libwebp7                        1.2.2-2ubuntu0.22.04.2                   deb       
 libwebpdemux2                   1.2.2-2ubuntu0.22.04.2                   deb       
@@ -481,7 +481,7 @@ pygobject                       3.42.1                                   python
 python3                         3.10.6-1~22.04.1                         deb       
 python3-dbus                    1.2.18-3build1                           deb       
 python3-gi                      3.42.1-0ubuntu1                          deb       
-python3-ldb                     2:2.4.4-0ubuntu0.22.04.2                 deb       
+python3-ldb                     2:2.4.4-0ubuntu0.22.04.3                 deb       
 python3-minimal                 3.10.6-1~22.04.1                         deb       
 python3-sss                     2.6.3-1ubuntu3.9                         deb       
 python3-talloc                  2.3.3-2build1                            deb       
@@ -490,7 +490,7 @@ python3.10-minimal              3.10.12-1~22.04.18                       deb
 readline-common                 8.1.2-1                                  deb       
 rpcsvc-proto                    1.4.2-0ubuntu6                           deb       
 rtkit                           0.13-4build2                             deb       
-samba-libs                      2:4.15.13+dfsg-0ubuntu1.13               deb       
+samba-libs                      2:4.15.13+dfsg-0ubuntu1.14               deb       
 sed                             4.8-1ubuntu2.1                           deb       
 sensible-utils                  0.0.17                                   deb       
 session-migration               0.3.6                                    deb       

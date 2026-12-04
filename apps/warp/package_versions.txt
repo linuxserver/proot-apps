@@ -9,7 +9,7 @@ binutils-common                 2.46-3ubuntu2.1                        deb
 binutils-x86-64-linux-gnu       2.46-3ubuntu2.1                        deb          
 bsdutils                        1:2.41.3-3ubuntu2.2                    deb          
 bubblewrap                      0.11.1-1ubuntu0.3                      deb          
-ca-certificates                 20260816ubuntu0.26.04.2                deb          
+ca-certificates                 20261130ubuntu0.26.04.1                deb          
 coreutils                       9.5-1ubuntu2+0.0.0~ubuntu25            deb          
 coreutils-from-gnu              0.0.0~ubuntu25                         deb          
 cpp                             4:15.2.0-5ubuntu1                      deb          
@@ -67,7 +67,7 @@ i965-va-driver-shaders          2.4.1-2build1                          deb
 init-system-helpers             1.69                                   deb          
 intel-media-va-driver-non-free  26.1.2+ds1-1                           deb          
 iso-codes                       4.20.1-1                               deb          
-jq                              1.8.1-4ubuntu2                         deb          
+jq                              1.8.1-4ubuntu2.1                       deb          
 keyboard-configuration          1.237ubuntu3.1                         deb          
 libabsl20260107                 20260107.0-4                           deb          
 libacl1                         2.3.2-2                                deb          
@@ -75,9 +75,9 @@ libaom3                         3.13.1-2ubuntu0.1                      deb
 libapparmor1                    5.0.2-0ubuntu1~26.04.1                 deb          
 libapt-pkg7.0                   3.2.1ubuntu0.1                         deb          
 libasan8                        16-20260322-1ubuntu1                   deb          
-libasound2-data                 1.2.15.3-1ubuntu1.2                    deb          
+libasound2-data                 1.2.15.3-1ubuntu1.3                    deb          
 libasound2-plugins              1.2.12-2build1                         deb          
-libasound2t64                   1.2.15.3-1ubuntu1.2                    deb          
+libasound2t64                   1.2.15.3-1ubuntu1.3                    deb          
 libasyncns0                     0.8-7                                  deb          
 libatomic1                      16-20260322-1ubuntu1                   deb          
 libattr1                        1:2.5.2-4ubuntu0.1                     deb          
@@ -126,7 +126,7 @@ libegl-mesa0                    26.2.4-1ubuntu1~26.04.1                deb
 libegl1                         1.7.0-3                                deb          
 libelf1t64                      0.194-4                                deb          
 libepoxy0                       1.5.10-2build1                         deb          
-libexpat1                       2.7.4-1ubuntu0.3                       deb          
+libexpat1                       2.7.4-1ubuntu0.4                       deb          
 libext2fs2t64                   1.47.2-3ubuntu4                        deb          
 libffi8                         3.5.2-4                                deb          
 libfftw3-single3                3.3.10-2fakesync1build3                deb          
@@ -171,10 +171,10 @@ libisl23                        0.27-1build1                           deb
 libitm1                         16-20260322-1ubuntu1                   deb          
 libjack-jackd2-0                1.9.22~dfsg-5build1                    deb          
 libjansson4                     2.14-2build4                           deb          
-libjq1                          1.8.1-4ubuntu2                         deb          
+libjq1                          1.8.1-4ubuntu2.1                       deb          
 libjson-glib-1.0-0              1.10.8+ds-2                            deb          
 libjson-glib-1.0-common         1.10.8+ds-2                            deb          
-libjxl0.11                      0.11.1-6ubuntu4.2                      deb          
+libjxl0.11                      0.11.1-6ubuntu4.3                      deb          
 libk5crypto3                    1.22.1-2ubuntu4.3                      deb          
 libkeyutils1                    1.6.3-6ubuntu3                         deb          
 libkmod2                        34.2-2ubuntu2                          deb          
@@ -183,7 +183,6 @@ libkrb5support0                 1.22.1-2ubuntu4.3                      deb
 liblcms2-2                      2.17-1ubuntu0.2                        deb          
 libldap-common                  2.6.10+dfsg-1ubuntu5                   deb          
 libldap2                        2.6.10+dfsg-1ubuntu5                   deb          
-libllvm21                       1:21.1.8-6ubuntu1                      deb          
 libllvm22                       1:22.1.2-1ubuntu1                      deb          
 liblocale-gettext-perl          1.07-8                                 deb          
 liblsan0                        16-20260322-1ubuntu1                   deb          
@@ -198,7 +197,7 @@ libmpfr6                        4.2.2-3                                deb
 libmpg123-0t64                  1.33.3-2                               deb          
 libncursesw6                    6.6+20251231-1                         deb          
 libnettle8t64                   3.10.2-1                               deb          
-libnghttp2-14                   1.68.0-2ubuntu0.2                      deb          
+libnghttp2-14                   1.68.0-2ubuntu0.3                      deb          
 libnuma1                        2.0.19-1build1                         deb          
 libogg0                         1.3.6-2                                deb          
 libonig5                        6.9.10-1build1                         deb          
@@ -227,8 +226,8 @@ librav1e0.8                     0.8.1-7                                deb
 librsvg2-2                      2.61.3+dfsg-3ubuntu0.1                 deb          
 librtmp1                        2.4+20151223.gitfa8646d.1-3            deb          
 libsamplerate0                  0.2.2-4build2                          deb          
-libsasl2-2                      2.1.28+dfsg1-9ubuntu3                  deb          
-libsasl2-modules-db             2.1.28+dfsg1-9ubuntu3                  deb          
+libsasl2-2                      2.1.28+dfsg1-9ubuntu3.1                deb          
+libsasl2-modules-db             2.1.28+dfsg1-9ubuntu3.1                deb          
 libseccomp2                     2.6.0-2ubuntu5                         deb          
 libselinux1                     3.9-4build1                            deb          
 libsemanage-common              3.9-1build1                            deb          
@@ -243,13 +242,13 @@ libsm6                          2:1.2.6-1build1                        deb
 libsmartcols1                   2.41.3-3ubuntu2.2                      deb          
 libsnapd-glib-2-1               1.72-0ubuntu3                          deb          
 libsnappy1v5                    1.2.2-2                                deb          
-libsndfile1                     1.2.2-4                                deb          
+libsndfile1                     1.2.2-4ubuntu0.26.04.1                 deb          
 libsoup-3.0-0                   3.6.6-1ubuntu0.3                       deb          
 libsoup-3.0-common              3.6.6-1ubuntu0.3                       deb          
 libsoxr0                        0.1.3-4.1                              deb          
 libspeex1                       1.2.1-3ubuntu0.26.04.1                 deb          
 libspeexdsp1                    1.2.1-3build1                          deb          
-libsqlite3-0                    3.46.1-9ubuntu0.4                      deb          
+libsqlite3-0                    3.46.1-9ubuntu0.5                      deb          
 libss2                          1.47.2-3ubuntu4                        deb          
 libssh2-1t64                    1.11.1-1ubuntu0.26.04.4                deb          
 libssl3t64                      3.5.5-1ubuntu3.7                       deb          
@@ -344,6 +343,7 @@ logsave                         1.47.2-3ubuntu4                        deb
 make                            4.4.1-3                                deb          
 mawk                            1.3.4.20260129-1                       deb          
 mesa-libgallium                 26.2.4-1ubuntu1~26.04.1                deb          
+mesa-va-drivers                 26.2.4-1ubuntu1~26.04.1                deb          
 mesa-vulkan-drivers             26.2.4-1ubuntu1~26.04.1                deb          
 mount                           2.41.3-3ubuntu2.2                      deb          
 ncurses-base                    6.6+20251231-1                         deb          
@@ -353,7 +353,7 @@ ocl-icd-libopencl1              2.3.4-1                                deb
 openssl                         3.5.5-1ubuntu3.7                       deb          
 openssl-provider-legacy         3.5.5-1ubuntu3.7                       deb          
 passwd                          1:4.17.4-2ubuntu3                      deb          
-perl-base                       5.40.1-7ubuntu0.3                      deb          
+perl-base                       5.40.1-7ubuntu0.4                      deb          
 procps                          2:4.0.4-9ubuntu1                       deb          
 pulseaudio                      1:17.0+dfsg1-2ubuntu4                  deb          
 pulseaudio-utils                1:17.0+dfsg1-2ubuntu4                  deb          
@@ -370,7 +370,7 @@ ubuntu-keyring                  2023.11.28.1build1                     deb
 udev                            259.9-0ubuntu0.1                       deb          
 user-session-migration          0.5.1                                  deb          
 util-linux                      2.41.3-3ubuntu2.2                      deb          
-warp-terminal                   0.2026.11.18.08.17.stable.06           deb          
+warp-terminal                   0.2026.12.02.08.21.stable.02           deb          
 x11-common                      1:7.7+26ubuntu1                        deb          
 x11-xkb-utils                   7.7+9build1                            deb          
 xdg-utils                       1.2.1-2ubuntu2                         deb          
