@@ -344,7 +344,7 @@ libsoxr0                        0.1.3-4build2                            deb
 libspa-0.2-modules              0.3.48-1ubuntu3.2                        deb       
 libspeex1                       1.2~rc1.2-1.1ubuntu3.1                   deb       
 libspeexdsp1                    1.2~rc1.2-1.1ubuntu3.1                   deb       
-libsqlite3-0                    3.37.2-2ubuntu0.8                        deb       
+libsqlite3-0                    3.37.2-2ubuntu0.10                       deb       
 libss2                          1.46.5-2ubuntu1.2                        deb       
 libssh-4                        0.9.6-2ubuntu0.22.04.9                   deb       
 libssl3                         3.0.2-0ubuntu1.30                        deb       

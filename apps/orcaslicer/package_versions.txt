@@ -303,9 +303,9 @@ libargon2-1                       0~20190702+dfsg-4build1                       
 libarmadillo12                    1:12.6.7+dfsg-1build2                                    deb                          
 libarpack2t64                     3.9.1-1.1build2                                          deb                          
 libasan8                          14.2.0-4ubuntu2~24.04.1                                  deb                          
-libasound2-data                   1.2.11-1ubuntu0.5                                        deb                          
+libasound2-data                   1.2.11-1ubuntu0.6                                        deb                          
 libasound2-plugins                1.2.7.1-1ubuntu5                                         deb                          
-libasound2t64                     1.2.11-1ubuntu0.5                                        deb                          
+libasound2t64                     1.2.11-1ubuntu0.6                                        deb                          
 libaspell15                       0.60.8.1-1build1                                         deb                          
 libass9                           1:0.17.1-2build1                                         deb                          
 libassuan0                        2.5.6-1build1                                            deb                          
@@ -786,14 +786,14 @@ libspatialite8t64                 5.1.0-3build1                                 
 libspeex1                         1.2.1-2ubuntu2.24.04.2                                   deb                          
 libspeexdsp1                      1.2.1-1ubuntu3                                           deb                          
 libsphinxbase3t64                 0.8+5prealpha+1-17build2                                 deb                          
-libsqlite3-0                      3.45.1-1ubuntu2.11                                       deb                          
+libsqlite3-0                      3.45.1-1ubuntu2.12                                       deb                          
 libsratom-0-0                     0.6.16-1build1                                           deb                          
 libsrt1.5-gnutls                  1.5.3-1build2                                            deb                          
 libsrtp2-1                        2.5.0-3build1                                            deb                          
 libss2                            1.47.0-2.4~exp1ubuntu4.1                                 deb                          
 libssh-4                          0.10.6-2ubuntu0.6                                        deb                          
 libssh-gcrypt-4                   0.10.6-2ubuntu0.6                                        deb                          
-libssl3t64                        3.0.13-0ubuntu3.17                                       deb                          
+libssl3t64                        3.0.13-0ubuntu3.18                                       deb                          
 libstdc++6                        14.2.0-4ubuntu2~24.04.1                                  deb                          
 libsuperlu6                       6.0.1+dfsg1-1build1                                      deb                          
 libsvtav1enc1d1                   1.7.0+dfsg-2build1                                       deb                          
@@ -1009,7 +1009,7 @@ num_cpus                          1.17.0                                        
 ocl-icd-libopencl1                2.3.2-1build1                                            deb                          
 oid-registry                      0.8.1                                                    rust-crate                   
 once_cell                         1.21.4                                                   rust-crate                   
-openssl                           3.0.13-0ubuntu3.17                                       deb                          
+openssl                           3.0.13-0ubuntu3.18                                       deb                          
 openssl-probe                     0.2.1                                                    rust-crate                   
 option-ext                        0.2.0                                                    rust-crate                   
 ordered-multimap                  0.7.3                                                    rust-crate                   

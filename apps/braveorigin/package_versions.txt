@@ -10,7 +10,7 @@ binutils                        2.44-3                                deb
 binutils-common                 2.44-3                                deb     
 binutils-x86-64-linux-gnu       2.44-3                                deb     
 brave-keyring                   1.20                                  deb     
-brave-origin-nightly            1.102.58                              deb     
+brave-origin-nightly            1.103.7                               deb     
 bsdutils                        1:2.41.5-0+deb13u1                    deb     
 ca-certificates                 20250419+deb13u1                      deb     
 coreutils                       9.7-3                                 deb     
@@ -241,7 +241,7 @@ libspeex1                       1.2.1-3                               deb
 libspeexdsp1                    1.2.1-3                               deb     
 libsqlite3-0                    3.46.1-7+deb13u2                      deb     
 libssh2-1t64                    1.11.1-1+deb13u2                      deb     
-libssl3t64                      3.5.9-1~deb13u1                       deb     
+libssl3t64                      3.5.10-1~deb13u1                      deb     
 libstdc++6                      14.2.0-19                             deb     
 libsvtav1enc2                   2.3.0+dfsg-1                          deb     
 libswresample5                  7:7.1.5-0+deb13u1                     deb     
@@ -341,8 +341,8 @@ ncurses-base                    6.5+20250216-2                        deb
 ncurses-bin                     6.5+20250216-2                        deb     
 netcat-openbsd                  1.229-1                               deb     
 ocl-icd-libopencl1              2.3.3-1                               deb     
-openssl                         3.5.9-1~deb13u1                       deb     
-openssl-provider-legacy         3.5.9-1~deb13u1                       deb     
+openssl                         3.5.10-1~deb13u1                      deb     
+openssl-provider-legacy         3.5.10-1~deb13u1                      deb     
 passwd                          1:4.17.4-2                            deb     
 perl-base                       5.40.1-6+deb13u1                      deb     
 procps                          2:4.0.4-9                             deb     

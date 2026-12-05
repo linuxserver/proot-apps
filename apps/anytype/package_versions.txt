@@ -49,10 +49,10 @@ github.com/PuerkitoBio/goquery                            v1.10.2               
 github.com/andybalholm/cascadia                           v1.3.3                                go-module                  
 github.com/anyproto/any-block                             v0.0.0-20261128164829-302c417a0e64    go-module                  
 github.com/anyproto/any-store                             v1.0.4                                go-module                  
-github.com/anyproto/any-store/v2                          v2.6.1                                go-module                  
+github.com/anyproto/any-store/v2                          v2.6.2                                go-module                  
 github.com/anyproto/any-sync                              v0.13.9                               go-module                  
-github.com/anyproto/anytype-heart                         v0.51.13                              go-module                  
-github.com/anyproto/anytype-heart                         v0.51.13+dirty                        go-module                  
+github.com/anyproto/anytype-heart                         v0.51.14                              go-module                  
+github.com/anyproto/anytype-heart                         v0.51.14+dirty                        go-module                  
 github.com/anyproto/anytype-publish-server/publishclient  v0.0.0-20260925080338-0fb960f00458    go-module                  
 github.com/anyproto/anytype-push-server/pushclient        v0.0.0-20250801122506-553f6c085a23    go-module                  
 github.com/anyproto/badger/v4                             v4.2.1-0.20240110160636-80743fa3d580  go-module                  
@@ -159,7 +159,7 @@ github.com/jbenet/go-temp-err-catcher                     v0.1.0                
 github.com/joho/godotenv                                  v1.5.1                                go-module                  
 github.com/jsummers/gobmp                                 v0.0.0-20230614200233-a9de23ed2e25    go-module                  
 github.com/kelseyhightower/envconfig                      v1.4.0                                go-module                  
-github.com/klauspost/compress                             v1.20.3                               go-module                  
+github.com/klauspost/compress                             v1.20.5                               go-module                  
 github.com/klauspost/cpuid/v2                             v2.4.0                                go-module                  
 github.com/kovidgoyal/imaging                             v1.6.4                                go-module                  
 github.com/leodido/go-urn                                 v1.4.0                                go-module                  
@@ -204,12 +204,12 @@ github.com/rwcarlsen/goexif                               v0.0.0-20190401172101-
 github.com/samber/lo                                      v1.49.1                               go-module                  
 github.com/santhosh-tekuri/jsonschema/v6                  v6.0.2                                go-module                  
 github.com/sashabaranov/go-openai                         v1.41.2                               go-module                  
-github.com/shirou/gopsutil/v4                             v4.26.2                               go-module                  
+github.com/shirou/gopsutil/v4                             v4.26.11                              go-module                  
 github.com/spaolacci/murmur3                              v1.1.0                                go-module                  
 github.com/stretchr/objx                                  v0.5.3                                go-module                  
 github.com/stretchr/testify                               v1.12.1                               go-module                  
-github.com/tklauser/go-sysconf                            v0.3.16                               go-module                  
-github.com/tklauser/numcpus                               v0.11.0                               go-module                  
+github.com/tklauser/go-sysconf                            v0.4.0                                go-module                  
+github.com/tklauser/numcpus                               v0.12.0                               go-module                  
 github.com/uber/jaeger-client-go                          v2.30.0+incompatible                  go-module                  
 github.com/uber/jaeger-lib                                v2.4.1+incompatible                   go-module                  
 github.com/ugorji/go/codec                                v1.2.12                               go-module                  
@@ -232,16 +232,16 @@ go.uber.org/atomic                                        v1.12.0               
 go.uber.org/multierr                                      v1.11.0                               go-module                  
 go.uber.org/zap                                           v1.28.0                               go-module                  
 go.yaml.in/yaml/v3                                        v3.0.5                                go-module                  
-golang.org/x/crypto                                       v0.58.0                               go-module                  
+golang.org/x/crypto                                       v0.59.0                               go-module                  
 golang.org/x/exp                                          v0.0.0-20260908205506-85c1c2202aba    go-module                  
 golang.org/x/image                                        v0.27.0                               go-module                  
-golang.org/x/net                                          v0.60.0                               go-module                  
+golang.org/x/net                                          v0.62.0                               go-module                  
 golang.org/x/oauth2                                       v0.37.0                               go-module                  
-golang.org/x/sync                                         v0.24.0                               go-module                  
-golang.org/x/sys                                          v0.49.0                               go-module  (+1 duplicate)  
-golang.org/x/text                                         v0.43.0                               go-module                  
+golang.org/x/sync                                         v0.25.0                               go-module                  
+golang.org/x/sys                                          v0.50.0                               go-module  (+1 duplicate)  
+golang.org/x/text                                         v0.44.0                               go-module                  
 golang.org/x/time                                         v0.16.0                               go-module                  
-golang.org/x/tools                                        v0.51.0                               go-module                  
+golang.org/x/tools                                        v0.52.0                               go-module                  
 google.golang.org/genproto/googleapis/rpc                 v0.0.0-20241021214115-324edc3d5d38    go-module                  
 google.golang.org/grpc                                    v1.83.1                               go-module                  
 google.golang.org/protobuf                                v1.36.12                              go-module                  
@@ -454,7 +454,7 @@ libspeex1                                                 1.2.1-3               
 libspeexdsp1                                              1.2.1-3                               deb                        
 libsqlite3-0                                              3.46.1-7+deb13u2                      deb                        
 libssh2-1t64                                              1.11.1-1+deb13u2                      deb                        
-libssl3t64                                                3.5.9-1~deb13u1                       deb                        
+libssl3t64                                                3.5.10-1~deb13u1                      deb                        
 libstdc++6                                                14.2.0-19                             deb                        
 libsvtav1enc2                                             2.3.0+dfsg-1                          deb                        
 libswresample5                                            7:7.1.5-0+deb13u1                     deb                        
@@ -562,8 +562,8 @@ ncurses-bin                                               6.5+20250216-2        
 netcat-openbsd                                            1.229-1                               deb                        
 nhooyr.io/websocket                                       v1.8.7                                go-module                  
 ocl-icd-libopencl1                                        2.3.3-1                               deb                        
-openssl                                                   3.5.9-1~deb13u1                       deb                        
-openssl-provider-legacy                                   3.5.9-1~deb13u1                       deb                        
+openssl                                                   3.5.10-1~deb13u1                      deb                        
+openssl-provider-legacy                                   3.5.10-1~deb13u1                      deb                        
 passwd                                                    1:4.17.4-2                            deb                        
 perl-base                                                 5.40.1-6+deb13u1                      deb                        
 procps                                                    2:4.0.4-9                             deb                        
@@ -595,4 +595,4 @@ xserver-xorg-video-intel                                  2:2.99.917+git20210115
 xserver-xorg-video-radeon                                 1:22.0.0-1                            deb                        
 zlib1g                                                    1:1.3.dfsg+really1.3.1-1+deb13u1      deb                        
 zombiezen.com/go/sqlite                                   v1.4.2                                go-module                  
-anytype                         v0.57.11-alpha                        upstream
+anytype                         v0.57.12-alpha                        upstream
