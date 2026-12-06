@@ -67,7 +67,7 @@ gstreamer1.0-plugins-base        1.28.2-1ubuntu0.3                      deb
 gstreamer1.0-plugins-good        1.28.2-2ubuntu0.6                      deb          
 gtk-update-icon-cache            4.22.4+ds-0ubuntu0.2                   deb          
 gzip                             1.14-1~exp2ubuntu1.1                   deb          
-hatchzip                         0.1.13                                 deb          
+hatchzip                         0.1.14                                 deb          
 hicolor-icon-theme               0.18-2build1                           deb          
 hostname                         3.25build1                             deb          
 i965-va-driver-shaders           2.4.1-2build1                          deb          
