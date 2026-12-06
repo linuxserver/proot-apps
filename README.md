@@ -300,7 +300,7 @@ It is important to understand that nothing about this platform is security focus
 
 ```
 #!/bin/bash
-echo "xdg-open "$@"" | nc -N -U /system.socket
+echo "xdg-open ${*@Q}" | nc -N -U /system.socket
 ```
 
 This same wrapper concept can be used to wrap any other binary inside the jail that you would want to open up on the host and not inside of the PRoot runspace itself.
