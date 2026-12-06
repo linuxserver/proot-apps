@@ -1,3 +1,4 @@
 What's new in this Version:
 
-* Replace desktop file sh execs with HOME sed on installation to preserve arguments passed to programs
+* The xdg-open wrapper in the base images shell quotes its arguments before relaying them to the host, so URLs containing & are no longer cut short, file paths with spaces stay intact, and shell syntax in a link is no longer run on the host
+* Signal is installed from the signed Signal apt repository instead of a directly downloaded package
