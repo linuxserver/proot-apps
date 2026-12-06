@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "xdg-open "$@"" | nc -N -U /system.socket
+echo "xdg-open ${*@Q}" | nc -N -U /system.socket
