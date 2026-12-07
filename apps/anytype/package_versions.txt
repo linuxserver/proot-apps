@@ -280,8 +280,8 @@ libaudit1                                                 1:4.0.2-2+deb13u1     
 libavahi-client3                                          0.8-16                                deb                        
 libavahi-common-data                                      0.8-16                                deb                        
 libavahi-common3                                          0.8-16                                deb                        
-libavcodec61                                              7:7.1.5-0+deb13u1                     deb                        
-libavutil59                                               7:7.1.5-0+deb13u1                     deb                        
+libavcodec61                                              7:7.1.6-0+deb13u1                     deb                        
+libavutil59                                               7:7.1.6-0+deb13u1                     deb                        
 libayatana-appindicator3-1                                0.5.94-1                              deb                        
 libayatana-ido3-0.4-0                                     0.10.4-1                              deb                        
 libayatana-indicator3-7                                   0.9.4-1+b1                            deb                        
@@ -457,7 +457,7 @@ libssh2-1t64                                              1.11.1-1+deb13u2      
 libssl3t64                                                3.5.10-1~deb13u1                      deb                        
 libstdc++6                                                14.2.0-19                             deb                        
 libsvtav1enc2                                             2.3.0+dfsg-1                          deb                        
-libswresample5                                            7:7.1.5-0+deb13u1                     deb                        
+libswresample5                                            7:7.1.6-0+deb13u1                     deb                        
 libsystemd-shared                                         257.13-1~deb13u1                      deb                        
 libsystemd0                                               257.13-1~deb13u1                      deb                        
 libtasn1-6                                                4.20.0-2+deb13u1                      deb                        
@@ -595,4 +595,4 @@ xserver-xorg-video-intel                                  2:2.99.917+git20210115
 xserver-xorg-video-radeon                                 1:22.0.0-1                            deb                        
 zlib1g                                                    1:1.3.dfsg+really1.3.1-1+deb13u1      deb                        
 zombiezen.com/go/sqlite                                   v1.4.2                                go-module                  
-anytype                         v0.57.12-alpha                        upstream
+anytype                         v0.57.13-beta                         upstream
