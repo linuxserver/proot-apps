@@ -126,7 +126,7 @@ libegl-mesa0                    26.2.4-1ubuntu1~26.04.1                deb      
 libegl1                         1.7.0-3                                deb        (+1 duplicate)  
 libelf1t64                      0.194-4                                deb        (+1 duplicate)  
 libepoxy0                       1.5.10-2build1                         deb                        
-libexpat1                       2.7.4-1ubuntu0.4                       deb        (+1 duplicate)  
+libexpat1                       2.7.4-1ubuntu0.5                       deb        (+1 duplicate)  
 libext2fs2t64                   1.47.2-3ubuntu4                        deb                        
 libffi8                         3.5.2-4                                deb        (+1 duplicate)  
 libfftw3-single3                3.3.10-2fakesync1build3                deb                        
@@ -328,7 +328,7 @@ libxvmc1                        2:1.0.12-2build4                       deb
 libxxf86vm1                     1:1.1.4-2                              deb        (+1 duplicate)  
 libxxhash0                      0.8.3-2build1                          deb                        
 libz3-4                         4.13.3-1build1                         deb                        
-libzstd1                        1.5.7+dfsg-3                           deb        (+1 duplicate)  
+libzstd1                        1.5.7+dfsg-3ubuntu0.1                  deb        (+1 duplicate)  
 libzvbi-common                  0.2.44-1ubuntu2                        deb                        
 libzvbi0t64                     0.2.44-1ubuntu2                        deb                        
 linux-libc-dev                  7.0.0-48.48                            deb                        
