@@ -151,7 +151,7 @@ libegl1                                   1.7.0-1build1                         
 libelf1t64                                0.190-1.1ubuntu0.2                         deb     
 libepoxy0                                 1.5.10-1build1                             deb     
 libevdev2                                 1.13.1+dfsg-1build1                        deb     
-libexpat1                                 2.6.1-2ubuntu0.8                           deb     
+libexpat1                                 2.6.1-2ubuntu0.9                           deb     
 libext2fs2t64                             1.47.0-2.4~exp1ubuntu4.1                   deb     
 libfdisk1                                 2.39.3-9ubuntu6.7                          deb     
 libfdk-aac2                               2.0.2-3~ubuntu4                            deb     
@@ -189,12 +189,12 @@ libgssapi-krb5-2                          1.20.1-6ubuntu2.12                    
 libgstreamer-plugins-base1.0-0            1.24.2-1ubuntu0.7                          deb     
 libgstreamer1.0-0                         1.24.2-1ubuntu0.2                          deb     
 libgudev-1.0-0                            1:238-5ubuntu1                             deb     
-libharfbuzz0b                             8.3.0-2build2                              deb     
+libharfbuzz0b                             8.3.0-2ubuntu0.1                           deb     
 libhogweed6t64                            3.9.1-2.2build1.1                          deb     
 libhwasan0                                14.2.0-4ubuntu2~24.04.1                    deb     
 libhwy1t64                                1.0.7-8.1build1                            deb     
 libice6                                   2:1.0.10-1build3                           deb     
-libicu74                                  74.2-1ubuntu3.2                            deb     
+libicu74                                  74.2-1ubuntu3.3                            deb     
 libidn2-0                                 2.3.7-2build1.1                            deb     
 libiec61883-0                             1.2.0-6build1                              deb     
 libigdgmm12                               22.3.17+ds1-1ubuntu1                       deb     
@@ -257,7 +257,7 @@ libonig5                                  6.9.9-1build1                         
 libopenal-data                            1:1.23.1-4build1                           deb     
 libopenal1                                1:1.23.1-4build1                           deb     
 libopengl0                                1.7.0-1build1                              deb     
-libopenjp2-7                              2.5.0-2ubuntu0.5                           deb     
+libopenjp2-7                              2.5.0-2ubuntu0.6                           deb     
 libopenmpt0t64                            0.7.3-1.1build3                            deb     
 libopus0                                  1.4-1build1                                deb     
 liborc-0.4-0t64                           1:0.4.38-1ubuntu0.1                        deb     

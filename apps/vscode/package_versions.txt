@@ -6,7 +6,7 @@ NAME                                        VERSION                             
 @vscode/copilot-typescript-server-plugin    1.0.0                                 npm                     
 @vscode/fs-copyfile                         2.0.0                                 npm                     
 @vscode/sandbox-runtime                     0.0.1                                 npm                     
-Code                                        1.149.0                               npm                     
+Code                                        1.149.1                               npm                     
 Microsoft.PowerShell.PSReadLine             2.4.3                                 dotnet                  
 Microsoft.PowerShell.PSReadLine.Polyfiller  1.0.0.0                               dotnet  (+1 duplicate)  
 Microsoft.PowerShell.Pager                  1.0.0.0                               dotnet                  
@@ -25,7 +25,7 @@ bsdutils                                    1:2.41.5-0+deb13u1                  
 builtin-notebook-renderers                  10.0.0                                npm                     
 ca-certificates                             20250419+deb13u1                      deb                     
 clojure                                     10.0.0                                npm                     
-code                                        1.149.0-1796167719                    deb                     
+code                                        1.149.1-1796404682                    deb                     
 coffeescript                                10.0.0                                npm                     
 commander                                   12.1.0                                npm                     
 configuration-editing                       10.0.0                                npm                     
@@ -406,7 +406,7 @@ libz3-4                                     4.13.3-1                            
 libzstd1                                    1.5.7+dfsg-1                          deb                     
 libzvbi-common                              0.2.44-1                              deb                     
 libzvbi0t64                                 0.2.44-1                              deb                     
-linux-libc-dev                              6.12.118-1                            deb                     
+linux-libc-dev                              6.12.121-1                            deb                     
 locales-all                                 2.41-12+deb13u5                       deb                     
 log                                         10.0.0                                npm                     
 login                                       1:4.16.0-2+really2.41.5-0+deb13u1     deb                     

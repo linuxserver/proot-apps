@@ -21,13 +21,13 @@ cpp-x86-64-linux-gnu                4:13.2.0-7ubuntu1                   deb
 cryptography                        41.0.7                              python  (+1 duplicate)  
 curl                                8.5.0-2ubuntu10.16                  deb                     
 dash                                0.5.12-6ubuntu5                     deb                     
-dbus                                1.14.10-4ubuntu4.1                  deb                     
-dbus-bin                            1.14.10-4ubuntu4.1                  deb                     
-dbus-daemon                         1.14.10-4ubuntu4.1                  deb                     
+dbus                                1.14.10-4ubuntu4.2                  deb                     
+dbus-bin                            1.14.10-4ubuntu4.2                  deb                     
+dbus-daemon                         1.14.10-4ubuntu4.2                  deb                     
 dbus-python                         1.3.2                               python                  
-dbus-session-bus-common             1.14.10-4ubuntu4.1                  deb                     
-dbus-system-bus-common              1.14.10-4ubuntu4.1                  deb                     
-dbus-x11                            1.14.10-4ubuntu4.1                  deb                     
+dbus-session-bus-common             1.14.10-4ubuntu4.2                  deb                     
+dbus-system-bus-common              1.14.10-4ubuntu4.2                  deb                     
+dbus-x11                            1.14.10-4ubuntu4.2                  deb                     
 dconf-gsettings-backend             0.40.0-4ubuntu0.1                   deb                     
 dconf-service                       0.40.0-4ubuntu0.1                   deb                     
 debconf                             1.5.86ubuntu1                       deb                     
@@ -106,10 +106,10 @@ libblkid1                           2.39.3-9ubuntu6.7                   deb
 libbrotli1                          1.1.0-2ubuntu0.1                    deb                     
 libbsd0                             0.12.1-1build1.1                    deb                     
 libbz2-1.0                          1.0.8-5.1ubuntu0.1                  deb                     
-libc-bin                            2.39-0ubuntu8.12                    deb                     
-libc-dev-bin                        2.39-0ubuntu8.12                    deb                     
-libc6                               2.39-0ubuntu8.12                    deb                     
-libc6-dev                           2.39-0ubuntu8.12                    deb                     
+libc-bin                            2.39-0ubuntu8.13                    deb                     
+libc-dev-bin                        2.39-0ubuntu8.13                    deb                     
+libc6                               2.39-0ubuntu8.13                    deb                     
+libc6-dev                           2.39-0ubuntu8.13                    deb                     
 libcairo-gobject2                   1.18.0-3build1                      deb                     
 libcairo2                           1.18.0-3build1                      deb                     
 libcap-ng0                          0.8.4-2build2                       deb                     
@@ -130,7 +130,7 @@ libcurl4t64                         8.5.0-2ubuntu10.16                  deb
 libdatrie1                          0.2.13-3build1                      deb                     
 libdav1d7                           1.4.1-1build1                       deb                     
 libdb5.3t64                         5.3.28+dfsg2-7                      deb                     
-libdbus-1-3                         1.14.10-4ubuntu4.1                  deb                     
+libdbus-1-3                         1.14.10-4ubuntu4.2                  deb                     
 libdconf1                           0.40.0-4ubuntu0.1                   deb                     
 libdebconfclient0                   0.271ubuntu3                        deb                     
 libdeflate0                         1.19-1build1.1                      deb                     
@@ -150,7 +150,7 @@ libegl1                             1.7.0-1build1                       deb
 libelf1t64                          0.190-1.1ubuntu0.2                  deb                     
 libepoxy0                           1.5.10-1build1                      deb                     
 libevdev2                           1.13.1+dfsg-1build1                 deb                     
-libexpat1                           2.6.1-2ubuntu0.8                    deb                     
+libexpat1                           2.6.1-2ubuntu0.9                    deb                     
 libext2fs2t64                       1.47.0-2.4~exp1ubuntu4.1            deb                     
 libfdisk1                           2.39.3-9ubuntu6.7                   deb                     
 libffi8                             3.4.6-1build1                       deb                     
@@ -190,14 +190,14 @@ libgtk-3-0t64                       3.24.41-4ubuntu1.3                  deb
 libgtk-3-bin                        3.24.41-4ubuntu1.3                  deb                     
 libgtk-3-common                     3.24.41-4ubuntu1.3                  deb                     
 libgudev-1.0-0                      1:238-5ubuntu1                      deb                     
-libharfbuzz0b                       8.3.0-2build2                       deb                     
+libharfbuzz0b                       8.3.0-2ubuntu0.1                    deb                     
 libhogweed6t64                      3.9.1-2.2build1.1                   deb                     
 libhwasan0                          14.2.0-4ubuntu2~24.04.1             deb                     
 libhwloc-plugins                    2.10.0-1build1                      deb                     
 libhwloc15                          2.10.0-1build1                      deb                     
 libhwy1t64                          1.0.7-8.1build1                     deb                     
 libice6                             2:1.0.10-1build3                    deb                     
-libicu74                            74.2-1ubuntu3.2                     deb                     
+libicu74                            74.2-1ubuntu3.3                     deb                     
 libidn2-0                           2.3.7-2build1.1                     deb                     
 libigdgmm12                         22.3.17+ds1-1ubuntu1                deb                     
 libimath-3-1-29t64                  3.1.9-3.1ubuntu2                    deb                     
@@ -254,7 +254,7 @@ libocct-visualization-7.6t64        7.6.3+dfsg1-7.1build1               deb
 libogg0                             1.3.5-3build1                       deb                     
 libonig5                            6.9.9-1build1                       deb                     
 libopenexr-3-1-30                   3.1.5-5.1build3                     deb                     
-libopenjp2-7                        2.5.0-2ubuntu0.5                    deb                     
+libopenjp2-7                        2.5.0-2ubuntu0.6                    deb                     
 libopus0                            1.4-1build1                         deb                     
 liborc-0.4-0t64                     1:0.4.38-1ubuntu0.1                 deb                     
 libp11-kit0                         0.25.3-4ubuntu2.2                   deb                     
@@ -433,7 +433,7 @@ libzstd1                            1.5.5+dfsg2-2build1.1               deb
 libzvbi-common                      0.2.42-2                            deb                     
 libzvbi0t64                         0.2.42-2                            deb                     
 linux-libc-dev                      6.8.0-155.155                       deb                     
-locales-all                         2.39-0ubuntu8.12                    deb                     
+locales-all                         2.39-0ubuntu8.13                    deb                     
 login                               1:4.13+dfsg1-4ubuntu3.2             deb                     
 logsave                             1.47.0-2.4~exp1ubuntu4.1            deb                     
 lsb-release                         12.0-2                              deb                     
