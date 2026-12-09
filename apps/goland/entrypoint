@@ -1,0 +1,4 @@
+#!/bin/bash
+
+# Start GoLand
+/opt/goland/bin/goland.sh "$@"
