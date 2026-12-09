@@ -379,6 +379,12 @@ include:
     category: Development
     icon: godot.svg
     description: "Godot Engine is a free and open source, feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface."
+  - name: goland
+    full_name: GoLand
+    arch: linux/amd64,linux/arm64
+    category: Development
+    icon: goland.svg
+    description: "GoLand is a JetBrains IDE for Go development, with smart code completion, refactoring, debugging, and built in tools for testing, profiling, databases, and version control."
   - name: gridcraft
     full_name: GridCraft
     arch: linux/amd64,linux/arm64
