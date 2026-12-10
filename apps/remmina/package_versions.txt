@@ -112,7 +112,7 @@ libeconf                        0.8.3-r0                 apk
 libelf                          0.195-r0                 apk     
 libepoxy                        1.5.10-r1                apk     
 libexpat                        2.11.0-r0                apk     
-libffi                          3.8.2-r0                 apk     
+libffi                          3.8.3-r0                 apk     
 libflac                         1.4.3-r2                 apk     
 libgcc                          15.2.0-r5                apk     
 libgcc-static                   15.2.0-r5                apk     
@@ -221,11 +221,11 @@ pkgconf                         2.5.1-r0                 apk
 pulseaudio                      17.0-r7                  apk     
 pulseaudio-alsa                 17.0-r7                  apk     
 pulseaudio-lang                 17.0-r7                  apk     
-pyc                             3.14.10-r2               apk     
-python3                         3.14.10-r2               apk     
-python3-ndbm                    3.14.10-r3               apk     
-python3-pyc                     3.14.10-r2               apk     
-python3-pycache-pyc0            3.14.10-r2               apk     
+pyc                             3.14.11-r0               apk     
+python3                         3.14.11-r0               apk     
+python3-ndbm                    3.14.11-r0               apk     
+python3-pyc                     3.14.11-r0               apk     
+python3-pycache-pyc0            3.14.11-r0               apk     
 readline                        8.3.3-r1                 apk     
 remmina                         1.4.43-r0                apk     
 remmina-lang                    1.4.43-r0                apk     

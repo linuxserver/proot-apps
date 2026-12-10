@@ -15,8 +15,8 @@ cpp                                 4:11.2.0-1ubuntu1                        deb
 cpp-11                              11.4.0-1ubuntu1~22.04.3                  deb     
 curl                                7.81.0-1ubuntu1.30                       deb     
 dash                                0.5.11+git20210903+057cd650a4ed-3build1  deb     
-dbus                                1.12.20-2ubuntu4.2                       deb     
-dbus-x11                            1.12.20-2ubuntu4.2                       deb     
+dbus                                1.12.20-2ubuntu4.3                       deb     
+dbus-x11                            1.12.20-2ubuntu4.3                       deb     
 dconf-gsettings-backend             0.40.0-3ubuntu0.1                        deb     
 dconf-service                       0.40.0-3ubuntu0.1                        deb     
 debconf                             1.5.79ubuntu1                            deb     
@@ -81,9 +81,9 @@ libbsd0                             0.11.5-1                                 deb
 libbz2-1.0                          1.0.8-5ubuntu0.1                         deb     
 libc-ares2                          1.18.1-1ubuntu0.22.04.4                  deb     
 libc-bin                            2.35-0ubuntu3.18                         deb     
-libc-dev-bin                        2.35-0ubuntu3.18                         deb     
-libc6                               2.35-0ubuntu3.18                         deb     
-libc6-dev                           2.35-0ubuntu3.18                         deb     
+libc-dev-bin                        2.35-0ubuntu3.19                         deb     
+libc6                               2.35-0ubuntu3.19                         deb     
+libc6-dev                           2.35-0ubuntu3.19                         deb     
 libcaca0                            0.99.beta19-2.2ubuntu4.2                 deb     
 libcairo-gobject2                   1.16.0-5ubuntu2.1                        deb     
 libcairo2                           1.16.0-5ubuntu2.1                        deb     
@@ -105,7 +105,7 @@ libcurl4                            7.81.0-1ubuntu1.30                       deb
 libdatrie1                          0.2.13-2                                 deb     
 libdav1d5                           0.9.2-1ubuntu0.1                         deb     
 libdb5.3                            5.3.28+dfsg1-0.8ubuntu3                  deb     
-libdbus-1-3                         1.12.20-2ubuntu4.2                       deb     
+libdbus-1-3                         1.12.20-2ubuntu4.3                       deb     
 libdc1394-25                        2.2.6-4                                  deb     
 libdconf1                           0.40.0-3ubuntu0.1                        deb     
 libdebconfclient0                   0.261ubuntu1                             deb     
@@ -161,7 +161,7 @@ libgpg-error0                       1.43-3                                   deb
 libgraphite2-3                      1.3.14-1ubuntu0.1                        deb     
 libgsm1                             1.0.19-1                                 deb     
 libgssapi-krb5-2                    1.19.2-2ubuntu0.10                       deb     
-libgstreamer-plugins-base1.0-0      1.20.1-1ubuntu0.9                        deb     
+libgstreamer-plugins-base1.0-0      1.20.1-1ubuntu0.10                       deb     
 libgstreamer1.0-0                   1.20.3-0ubuntu1.2                        deb     
 libgudev-1.0-0                      1:237-2build1                            deb     
 libharfbuzz0b                       2.7.4-1ubuntu3.2                         deb     
@@ -300,7 +300,7 @@ libsm6                              2:1.2.3-1build2                          deb
 libsmartcols1                       2.37.2-4ubuntu3.6                        deb     
 libsnapd-glib1                      1.60-0ubuntu1                            deb     
 libsnappy1v5                        1.1.8-1build3                            deb     
-libsndfile1                         1.0.31-2ubuntu0.3                        deb     
+libsndfile1                         1.0.31-2ubuntu0.4                        deb     
 libsndio7.0                         1.8.1-1.1                                deb     
 libsodium23                         1.0.18-1ubuntu0.22.04.1                  deb     
 libsord-0-0                         0.16.8-2                                 deb     
@@ -399,7 +399,7 @@ libxdmcp6                           1:1.1.3-0ubuntu5                         deb
 libxext6                            2:1.3.4-1build1                          deb     
 libxfixes3                          1:6.0.0-1                                deb     
 libxfont2                           1:2.0.5-1ubuntu0.2                       deb     
-libxi6                              2:1.8-1ubuntu0.1                         deb     
+libxi6                              2:1.8-1ubuntu0.2                         deb     
 libxinerama1                        2:1.1.4-3                                deb     
 libxkbcommon-x11-0                  1.4.0-1                                  deb     
 libxkbcommon0                       1.4.0-1                                  deb     

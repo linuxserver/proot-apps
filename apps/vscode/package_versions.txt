@@ -1,12 +1,11 @@
 NAME                                        VERSION                               TYPE                   
-@devcontainers/cli                          0.88.0                                npm                     
-@github/copilot                             1.0.73                                npm                     
-@microsoft/copilot-sdk-linux-x64            2.0.3                                 npm                     
+@devcontainers/cli                          0.91.0                                npm                     
+@microsoft/copilot-sdk-linux-x64            2.0.10-unstable.48192117278.g64d038d  npm                     
 @pondwader/socks5-server                    1.0.10                                npm                     
 @vscode/copilot-typescript-server-plugin    1.0.0                                 npm                     
 @vscode/fs-copyfile                         2.0.0                                 npm                     
 @vscode/sandbox-runtime                     0.0.1                                 npm                     
-Code                                        1.149.1                               npm                     
+Code                                        1.150.0                               npm                     
 Microsoft.PowerShell.PSReadLine             2.4.3                                 dotnet                  
 Microsoft.PowerShell.PSReadLine.Polyfiller  1.0.0.0                               dotnet  (+1 duplicate)  
 Microsoft.PowerShell.Pager                  1.0.0.0                               dotnet                  
@@ -25,11 +24,11 @@ bsdutils                                    1:2.41.5-0+deb13u1                  
 builtin-notebook-renderers                  10.0.0                                npm                     
 ca-certificates                             20250419+deb13u1                      deb                     
 clojure                                     10.0.0                                npm                     
-code                                        1.149.1-1796404682                    deb                     
+code                                        1.150.0-1796795979                    deb                     
 coffeescript                                10.0.0                                npm                     
 commander                                   12.1.0                                npm                     
 configuration-editing                       10.0.0                                npm                     
-copilot-chat                                0.77.0                                npm                     
+copilot-chat                                0.78.0                                npm                     
 coreutils                                   9.7-3                                 deb                     
 cpp                                         10.0.0                                npm                     
 cpp                                         4:14.2.0-1                            deb                     
@@ -42,10 +41,10 @@ css-language-features                       10.0.0                              
 curl                                        8.14.1-2+deb13u7                      deb                     
 dart                                        10.0.0                                npm                     
 dash                                        0.5.12-12                             deb                     
-dbus-bin                                    1.16.2-2                              deb                     
-dbus-daemon                                 1.16.2-2                              deb                     
-dbus-session-bus-common                     1.16.2-2                              deb                     
-dbus-x11                                    1.16.2-2                              deb                     
+dbus-bin                                    1.16.6-0+deb13u1                      deb                     
+dbus-daemon                                 1.16.6-0+deb13u1                      deb                     
+dbus-session-bus-common                     1.16.6-0+deb13u1                      deb                     
+dbus-x11                                    1.16.6-0+deb13u1                      deb                     
 dconf-gsettings-backend                     0.40.0-5                              deb                     
 dconf-service                               0.40.0-5                              deb                     
 debconf                                     1.5.91                                deb                     
@@ -115,7 +114,7 @@ js-debug                                    1.140.1                             
 js-debug-companion                          1.1.3                                 npm                     
 json                                        10.0.0                                npm                     
 json-language-features                      10.0.0                                npm                     
-jsts-chat-features                          0.0.7                                 npm                     
+jsts-chat-features                          0.0.8                                 npm                     
 julia                                       10.0.0                                npm                     
 keyboard-configuration                      1.242~deb13u1                         deb                     
 latex                                       10.0.0                                npm                     
@@ -148,11 +147,11 @@ libblkid1                                   2.41.5-0+deb13u1                    
 libbrotli1                                  1.1.0-2+deb13u1                       deb                     
 libbsd0                                     0.12.2-2                              deb                     
 libbz2-1.0                                  1.0.8-6                               deb                     
-libc-bin                                    2.41-12+deb13u5                       deb                     
-libc-dev-bin                                2.41-12+deb13u5                       deb                     
-libc-l10n                                   2.41-12+deb13u5                       deb                     
-libc6                                       2.41-12+deb13u5                       deb                     
-libc6-dev                                   2.41-12+deb13u5                       deb                     
+libc-bin                                    2.41-12+deb13u6                       deb                     
+libc-dev-bin                                2.41-12+deb13u6                       deb                     
+libc-l10n                                   2.41-12+deb13u6                       deb                     
+libc6                                       2.41-12+deb13u6                       deb                     
+libc6-dev                                   2.41-12+deb13u6                       deb                     
 libcairo-gobject2                           1.18.4-1+b1                           deb                     
 libcairo2                                   1.18.4-1+b1                           deb                     
 libcap-ng0                                  0.8.5-4+b1                            deb                     
@@ -174,7 +173,7 @@ libcurl4t64                                 8.14.1-2+deb13u7                    
 libdatrie1                                  0.2.13-3+b1                           deb                     
 libdav1d7                                   1.5.1-1                               deb                     
 libdb5.3t64                                 5.3.28+dfsg2-9                        deb                     
-libdbus-1-3                                 1.16.2-2                              deb                     
+libdbus-1-3                                 1.16.6-0+deb13u1                      deb                     
 libdconf1                                   0.40.0-5                              deb                     
 libdebconfclient0                           0.280                                 deb                     
 libdeflate0                                 1.23-2                                deb                     
@@ -407,7 +406,7 @@ libzstd1                                    1.5.7+dfsg-1                        
 libzvbi-common                              0.2.44-1                              deb                     
 libzvbi0t64                                 0.2.44-1                              deb                     
 linux-libc-dev                              6.12.121-1                            deb                     
-locales-all                                 2.41-12+deb13u5                       deb                     
+locales-all                                 2.41-12+deb13u6                       deb                     
 log                                         10.0.0                                npm                     
 login                                       1:4.16.0-2+really2.41.5-0+deb13u1     deb                     
 login.defs                                  1:4.17.4-2                            deb                     
@@ -428,7 +427,7 @@ mount                                       2.41.5-0+deb13u1                    
 ncurses-base                                6.5+20250216-2                        deb                     
 ncurses-bin                                 6.5+20250216-2                        deb                     
 netcat-openbsd                              1.229-1                               deb                     
-node-pty                                    1.2.0-beta.18                         npm                     
+node-pty                                    1.2.0-beta.19                         npm                     
 npm                                         10.0.0                                npm                     
 objective-c                                 10.0.0                                npm                     
 ocl-icd-libopencl1                          2.3.3-1                               deb                     

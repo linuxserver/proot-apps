@@ -21,10 +21,10 @@ cpp-11                          11.4.0-1ubuntu1~22.04.3                  deb
 cracklib-runtime                2.9.6-3.4build4                          deb       
 curl                            7.81.0-1ubuntu1.30                       deb       
 dash                            0.5.11+git20210903+057cd650a4ed-3build1  deb       
-dbus                            1.12.20-2ubuntu4.2                       deb       
+dbus                            1.12.20-2ubuntu4.3                       deb       
 dbus-python                     1.2.18                                   python    
-dbus-user-session               1.12.20-2ubuntu4.2                       deb       
-dbus-x11                        1.12.20-2ubuntu4.2                       deb       
+dbus-user-session               1.12.20-2ubuntu4.3                       deb       
+dbus-x11                        1.12.20-2ubuntu4.3                       deb       
 dconf-gsettings-backend         0.40.0-3ubuntu0.1                        deb       
 dconf-service                   0.40.0-3ubuntu0.1                        deb       
 debconf                         1.5.79ubuntu1                            deb       
@@ -116,9 +116,9 @@ libbsd0                         0.11.5-1                                 deb
 libbz2-1.0                      1.0.8-5ubuntu0.1                         deb       
 libc-ares2                      1.18.1-1ubuntu0.22.04.4                  deb       
 libc-bin                        2.35-0ubuntu3.18                         deb       
-libc-dev-bin                    2.35-0ubuntu3.18                         deb       
-libc6                           2.35-0ubuntu3.18                         deb       
-libc6-dev                       2.35-0ubuntu3.18                         deb       
+libc-dev-bin                    2.35-0ubuntu3.19                         deb       
+libc6                           2.35-0ubuntu3.19                         deb       
+libc6-dev                       2.35-0ubuntu3.19                         deb       
 libcaca0                        0.99.beta19-2.2ubuntu4.2                 deb       
 libcairo-gobject2               1.16.0-5ubuntu2.1                        deb       
 libcairo2                       1.16.0-5ubuntu2.1                        deb       
@@ -138,11 +138,11 @@ libcrypt1                       1:4.4.27-1                               deb
 libcryptsetup12                 2:2.4.3-1ubuntu1.3                       deb       
 libctf-nobfd0                   2.38-4ubuntu2.14                         deb       
 libctf0                         2.38-4ubuntu2.14                         deb       
-libcups2                        2.4.1op1-1ubuntu4.21                     deb       
+libcups2                        2.4.1op1-1ubuntu4.23                     deb       
 libcurl4                        7.81.0-1ubuntu1.30                       deb       
 libdatrie1                      0.2.13-2                                 deb       
 libdb5.3                        5.3.28+dfsg1-0.8ubuntu3                  deb       
-libdbus-1-3                     1.12.20-2ubuntu4.2                       deb       
+libdbus-1-3                     1.12.20-2ubuntu4.3                       deb       
 libdconf1                       0.40.0-3ubuntu0.1                        deb       
 libdebconfclient0               0.261ubuntu1                             deb       
 libdeflate0                     1.10-2                                   deb       
@@ -199,7 +199,7 @@ libgraphene-1.0-0               1.10.8-1                                 deb
 libgraphite2-3                  1.3.14-1ubuntu0.1                        deb       
 libgssapi-krb5-2                1.19.2-2ubuntu0.10                       deb       
 libgstreamer-gl1.0-0            1.20.1-1ubuntu0.10                       deb       
-libgstreamer-plugins-base1.0-0  1.20.1-1ubuntu0.9                        deb       
+libgstreamer-plugins-base1.0-0  1.20.1-1ubuntu0.10                       deb       
 libgstreamer-plugins-good1.0-0  1.20.3-0ubuntu1.12                       deb       
 libgstreamer1.0-0               1.20.3-0ubuntu1.2                        deb       
 libgtk-3-0                      3.24.33-1ubuntu2.2                       deb       
@@ -335,7 +335,7 @@ libsm6                          2:1.2.3-1build2                          deb
 libsmartcols1                   2.37.2-4ubuntu3.6                        deb       
 libsmbclient                    2:4.15.13+dfsg-0ubuntu1.14               deb       
 libsnapd-glib1                  1.60-0ubuntu1                            deb       
-libsndfile1                     1.0.31-2ubuntu0.3                        deb       
+libsndfile1                     1.0.31-2ubuntu0.4                        deb       
 libsoup-3.0-0                   3.0.7-0ubuntu1                           deb       
 libsoup-3.0-common              3.0.7-0ubuntu1                           deb       
 libsoup2.4-1                    2.74.2-3ubuntu0.10                       deb       
@@ -428,7 +428,7 @@ libxext6                        2:1.3.4-1build1                          deb
 libxfixes3                      1:6.0.0-1                                deb       
 libxfont2                       1:2.0.5-1ubuntu0.2                       deb       
 libxft2                         2.3.4-1                                  deb       
-libxi6                          2:1.8-1ubuntu0.1                         deb       
+libxi6                          2:1.8-1ubuntu0.2                         deb       
 libxinerama1                    2:1.1.4-3                                deb       
 libxkbcommon0                   1.4.0-1                                  deb       
 libxkbfile1                     1:1.1.0-1build3                          deb       
