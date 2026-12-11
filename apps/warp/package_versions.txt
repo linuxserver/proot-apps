@@ -181,8 +181,8 @@ libkmod2                        34.2-2ubuntu2                          deb
 libkrb5-3                       1.22.1-2ubuntu4.3                      deb          
 libkrb5support0                 1.22.1-2ubuntu4.3                      deb          
 liblcms2-2                      2.17-1ubuntu0.2                        deb          
-libldap-common                  2.6.10+dfsg-1ubuntu5                   deb          
-libldap2                        2.6.10+dfsg-1ubuntu5                   deb          
+libldap-common                  2.6.13+dfsg-0ubuntu0.26.04.1           deb          
+libldap2                        2.6.13+dfsg-0ubuntu0.26.04.1           deb          
 libllvm22                       1:22.1.2-1ubuntu1                      deb          
 liblocale-gettext-perl          1.07-8                                 deb          
 liblsan0                        16-20260322-1ubuntu1                   deb          
@@ -370,7 +370,7 @@ ubuntu-keyring                  2023.11.28.1build1                     deb
 udev                            259.9-0ubuntu0.1                       deb          
 user-session-migration          0.5.1                                  deb          
 util-linux                      2.41.3-3ubuntu2.2                      deb          
-warp-terminal                   0.2026.12.02.08.21.stable.02           deb          
+warp-terminal                   0.2026.12.09.08.19.stable.01           deb          
 x11-common                      1:7.7+26ubuntu1                        deb          
 x11-xkb-utils                   7.7+9build1                            deb          
 xdg-utils                       1.2.1-2ubuntu2                         deb          

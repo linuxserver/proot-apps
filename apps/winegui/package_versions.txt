@@ -56,9 +56,9 @@ github.com/OpenPrinting/ipp-usb  UNKNOWN                            go-module
 glib-networking                  2.80.0-1build1                     deb                        
 glib-networking-common           2.80.0-1build1                     deb                        
 glib-networking-services         2.80.0-1build1                     deb                        
-gpg                              2.4.4-2ubuntu17.6                  deb                        
-gpgconf                          2.4.4-2ubuntu17.6                  deb                        
-gpgv                             2.4.4-2ubuntu17.6                  deb                        
+gpg                              2.4.4-2ubuntu17.7                  deb                        
+gpgconf                          2.4.4-2ubuntu17.7                  deb                        
+gpgv                             2.4.4-2ubuntu17.7                  deb                        
 grep                             3.11-4build1                       deb                        
 gsettings-desktop-schemas        46.1-0ubuntu1                      deb                        
 gstreamer1.0-gl                  1.24.2-1ubuntu0.8                  deb                        
@@ -132,7 +132,7 @@ libcrypt1                        1:4.4.36-4build1                   deb        (
 libcryptsetup12                  2:2.7.0-1ubuntu4.2                 deb                        
 libctf-nobfd0                    2.42-4ubuntu2.11                   deb                        
 libctf0                          2.42-4ubuntu2.11                   deb                        
-libcups2t64                      2.4.7-1.2ubuntu7.16                deb        (+1 duplicate)  
+libcups2t64                      2.4.7-1.2ubuntu7.17                deb        (+1 duplicate)  
 libcurl3t64-gnutls               8.5.0-2ubuntu10.16                 deb        (+1 duplicate)  
 libcurl4t64                      8.5.0-2ubuntu10.16                 deb        (+1 duplicate)  
 libdaemon0                       0.14-7.1ubuntu4                    deb                        

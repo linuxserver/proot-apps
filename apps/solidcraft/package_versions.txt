@@ -123,7 +123,7 @@ libcom-err2                      1.47.2-3ubuntu4                        deb
 libcrypt1                        1:4.5.1-1                              deb          
 libctf-nobfd0                    2.46-3ubuntu2.1                        deb          
 libctf0                          2.46-3ubuntu2.1                        deb          
-libcups2t64                      2.4.16-1ubuntu1.5                      deb          
+libcups2t64                      2.4.16-1ubuntu1.6                      deb          
 libcurl3t64-gnutls               8.18.0-1ubuntu2.8                      deb          
 libcurl4t64                      8.18.0-1ubuntu2.8                      deb          
 libdatrie1                       0.2.14-1                               deb          
@@ -217,8 +217,8 @@ libkmod2                         34.2-2ubuntu2                          deb
 libkrb5-3                        1.22.1-2ubuntu4.3                      deb          
 libkrb5support0                  1.22.1-2ubuntu4.3                      deb          
 liblcms2-2                       2.17-1ubuntu0.2                        deb          
-libldap-common                   2.6.10+dfsg-1ubuntu5                   deb          
-libldap2                         2.6.10+dfsg-1ubuntu5                   deb          
+libldap-common                   2.6.13+dfsg-0ubuntu0.26.04.1           deb          
+libldap2                         2.6.13+dfsg-0ubuntu0.26.04.1           deb          
 liblerc4                         4.0.0+ds-5ubuntu2                      deb          
 libllvm22                        1:22.1.2-1ubuntu1                      deb          
 liblocale-gettext-perl           1.07-8                                 deb          
@@ -416,7 +416,7 @@ rust-coreutils                   0.10.0-1ubuntu2~26.04.1                deb
 sed                              4.9-2ubuntu1                           deb          
 sensible-utils                   0.0.26build1                           deb          
 shared-mime-info                 2.4-5build3                            deb          
-solidcraft                       0.60.1-1                               deb          
+solidcraft                       0.61.0-1                               deb          
 stdlib                           go1.27.3                               go-module    
 systemd                          259.9-0ubuntu0.1                       deb          
 sysvinit-utils                   3.15-5ubuntu1                          deb          
@@ -427,7 +427,7 @@ user-session-migration           0.5.1                                  deb
 util-linux                       2.41.3-3ubuntu2.2                      deb          
 x11-common                       1:7.7+26ubuntu1                        deb          
 x11-xkb-utils                    7.7+9build1                            deb          
-xdg-desktop-portal               1.21.1+ds-1ubuntu3.1                   deb          
+xdg-desktop-portal               1.21.1+ds-1ubuntu3.2                   deb          
 xdg-utils                        1.2.1-2ubuntu2                         deb          
 xkb-data                         2.46-2                                 deb          
 xserver-common                   2:21.1.22-1ubuntu1.3                   deb          

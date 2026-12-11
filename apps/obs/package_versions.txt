@@ -27,7 +27,7 @@ debconf                                   1.5.86ubuntu1                         
 debianutils                               5.17build1                                 deb     
 desktop-file-utils                        0.27-2build1                               deb     
 diffutils                                 1:3.10-1ubuntu0.1                          deb     
-dirmngr                                   2.4.4-2ubuntu17.6                          deb     
+dirmngr                                   2.4.4-2ubuntu17.7                          deb     
 dpkg                                      1.22.6ubuntu6.6                            deb     
 e2fsprogs                                 1.47.0-2.4~exp1ubuntu4.1                   deb     
 findutils                                 4.9.0-5build1                              deb     
@@ -45,13 +45,13 @@ gcc-x86-64-linux-gnu                      4:13.2.0-7ubuntu1                     
 glib-networking                           2.80.0-1build1                             deb     
 glib-networking-common                    2.80.0-1build1                             deb     
 glib-networking-services                  2.80.0-1build1                             deb     
-gnupg                                     2.4.4-2ubuntu17.6                          deb     
-gnupg-utils                               2.4.4-2ubuntu17.6                          deb     
-gpg                                       2.4.4-2ubuntu17.6                          deb     
-gpg-agent                                 2.4.4-2ubuntu17.6                          deb     
-gpgconf                                   2.4.4-2ubuntu17.6                          deb     
-gpgsm                                     2.4.4-2ubuntu17.6                          deb     
-gpgv                                      2.4.4-2ubuntu17.6                          deb     
+gnupg                                     2.4.4-2ubuntu17.7                          deb     
+gnupg-utils                               2.4.4-2ubuntu17.7                          deb     
+gpg                                       2.4.4-2ubuntu17.7                          deb     
+gpg-agent                                 2.4.4-2ubuntu17.7                          deb     
+gpgconf                                   2.4.4-2ubuntu17.7                          deb     
+gpgsm                                     2.4.4-2ubuntu17.7                          deb     
+gpgv                                      2.4.4-2ubuntu17.7                          deb     
 grep                                      3.11-4build1                               deb     
 gsettings-desktop-schemas                 46.1-0ubuntu1                              deb     
 gzip                                      1.12-1ubuntu3.2                            deb     
@@ -63,7 +63,7 @@ intel-media-va-driver-non-free            24.1.0+ds1-1                          
 iso-codes                                 4.16.0-1                                   deb     
 jq                                        1.7.1-3ubuntu0.24.04.3                     deb     
 keyboard-configuration                    1.226ubuntu1.1                             deb     
-keyboxd                                   2.4.4-2ubuntu17.6                          deb     
+keyboxd                                   2.4.4-2ubuntu17.7                          deb     
 libacl1                                   2.3.2-1build1.1                            deb     
 libaom3                                   3.8.2-2ubuntu0.2                           deb     
 libapparmor1                              4.0.1really4.0.1-0ubuntu0.24.04.9          deb     
@@ -124,7 +124,7 @@ libcrypt1                                 1:4.4.36-4build1                      
 libcryptsetup12                           2:2.7.0-1ubuntu4.2                         deb     
 libctf-nobfd0                             2.42-4ubuntu2.11                           deb     
 libctf0                                   2.42-4ubuntu2.11                           deb     
-libcups2t64                               2.4.7-1.2ubuntu7.16                        deb     
+libcups2t64                               2.4.7-1.2ubuntu7.17                        deb     
 libcurl3t64-gnutls                        8.5.0-2ubuntu10.16                         deb     
 libcurl4t64                               8.5.0-2ubuntu10.16                         deb     
 libdatrie1                                0.2.13-3build1                             deb     

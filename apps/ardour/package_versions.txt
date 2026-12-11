@@ -56,10 +56,10 @@ crossbeam-epoch                 0.9.18                   rust-crate
 crossbeam-queue                 0.3.12                   rust-crate                  
 crossbeam-utils                 0.8.21                   rust-crate                  
 curl                            8.23.0-r0                apk                         
-dbus                            1.16.2-r1                apk                         
-dbus-daemon-launch-helper       1.16.2-r1                apk                         
-dbus-libs                       1.16.2-r1                apk                         
-dbus-x11                        1.16.2-r1                apk                         
+dbus                            1.16.6-r0                apk                         
+dbus-daemon-launch-helper       1.16.6-r0                apk                         
+dbus-libs                       1.16.6-r0                apk                         
+dbus-x11                        1.16.6-r0                apk                         
 dconf                           0.49.0-r1                apk                         
 dolby_vision                    3.3.2                    rust-crate                  
 either                          1.15.0                   rust-crate                  
