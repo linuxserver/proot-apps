@@ -9,9 +9,17 @@ RUN \
   apt-get install -y --no-install-recommends \
     fontconfig \
     git \
+    libatk-bridge2.0-0t64 \
+    libatk1.0-0t64 \
+    libatspi2.0-0t64 \
+    libcups2t64 \
     libfreetype6 \
+    libnss3 \
+    libwayland-cursor0 \
+    libxcomposite1 \
     libxext6 \
     libxi6 \
+    libxkbcommon0 \
     libxrender1 \
     libxtst6 \
     openssh-client && \
