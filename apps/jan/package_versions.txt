@@ -273,7 +273,7 @@ jan                              0.8.8                                          
 jiff                             0.2.37                                                   rust-crate    
 jiff-core                        0.1.0                                                    rust-crate    
 jobserver                        0.1.35                                                   rust-crate    
-jq                               1.8.1-4ubuntu2.1                                         deb           
+jq                               1.8.1-4ubuntu2.2                                         deb           
 keyboard-configuration           1.237ubuntu3.1                                           deb           
 lazy_static                      1.5.0                                                    rust-crate    
 libaa1                           1.4p5-51.1build1                                         deb           
@@ -411,7 +411,7 @@ libjansson4                      2.14-2build4                                   
 libjavascriptcoregtk-4.1-0       2.52.6-0ubuntu0.26.04.2                                  deb           
 libjpeg-turbo8                   2.1.5-4ubuntu4                                           deb           
 libjpeg8                         8c-2ubuntu12                                             deb           
-libjq1                           1.8.1-4ubuntu2.1                                         deb           
+libjq1                           1.8.1-4ubuntu2.2                                         deb           
 libjson-c5                       0.18+ds-3                                                deb           
 libjson-glib-1.0-0               1.10.8+ds-2                                              deb           
 libjson-glib-1.0-common          1.10.8+ds-2                                              deb           

@@ -38,10 +38,10 @@ fdk-aac                         2.0.2-r4                 apk
 fftw-single-libs                3.3.11-r0                apk     
 file                            5.47-r2                  apk     
 flite                           2.2-r6                   apk     
-font-noto                       2026.11.01-r0            apk     
-font-noto-common                2026.11.01-r0            apk     
-font-noto-math                  2026.11.01-r0            apk     
-font-noto-symbols               2026.11.01-r0            apk     
+font-noto                       2026.12.01-r0            apk     
+font-noto-common                2026.12.01-r0            apk     
+font-noto-math                  2026.12.01-r0            apk     
+font-noto-symbols               2026.12.01-r0            apk     
 fontconfig                      2.17.1-r1                apk     
 freeciv                         3.2.4-r0                 apk     
 freeciv-client-gtk3             3.2.4-r0                 apk     

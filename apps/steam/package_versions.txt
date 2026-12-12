@@ -40,7 +40,7 @@ gcc                             4:15.2.0-5ubuntu1                      deb
 gcc-15                          15.2.0-16ubuntu1                       deb                        
 gcc-15-base                     15.2.0-16ubuntu1                       deb                        
 gcc-15-x86-64-linux-gnu         15.2.0-16ubuntu1                       deb                        
-gcc-16-base                     16-20260322-1ubuntu1                   deb        (+1 duplicate)  
+gcc-16-base                     16-20260322-1ubuntu1.1                 deb        (+1 duplicate)  
 gcc-x86-64-linux-gnu            4:15.2.0-5ubuntu1                      deb                        
 github.com/GehirnInc/crypt      v0.0.0-20230320061759-8cc1b52080c5     go-module                  
 github.com/canonical/go-flags   v0.0.0-20230403090104-105d09a091b8     go-module                  
@@ -67,19 +67,19 @@ i965-va-driver-shaders          2.4.1-2build1                          deb
 init-system-helpers             1.69                                   deb                        
 intel-media-va-driver-non-free  26.1.2+ds1-1                           deb                        
 iso-codes                       4.20.1-1                               deb                        
-jq                              1.8.1-4ubuntu2.1                       deb                        
+jq                              1.8.1-4ubuntu2.2                       deb                        
 keyboard-configuration          1.237ubuntu3.1                         deb                        
 libabsl20260107                 20260107.0-4                           deb                        
 libacl1                         2.3.2-2                                deb                        
 libaom3                         3.13.1-2ubuntu0.1                      deb                        
 libapparmor1                    5.0.2-0ubuntu1~26.04.1                 deb                        
 libapt-pkg7.0                   3.2.1ubuntu0.1                         deb                        
-libasan8                        16-20260322-1ubuntu1                   deb                        
+libasan8                        16-20260322-1ubuntu1.1                 deb                        
 libasound2-data                 1.2.15.3-1ubuntu1.3                    deb                        
 libasound2-plugins              1.2.12-2build1                         deb                        
 libasound2t64                   1.2.15.3-1ubuntu1.3                    deb                        
 libasyncns0                     0.8-7                                  deb                        
-libatomic1                      16-20260322-1ubuntu1                   deb        (+1 duplicate)  
+libatomic1                      16-20260322-1ubuntu1.1                 deb        (+1 duplicate)  
 libattr1                        1:2.5.2-4ubuntu0.1                     deb                        
 libaudit-common                 1:4.1.2-1ubuntu0.1                     deb                        
 libaudit1                       1:4.1.2-1ubuntu0.1                     deb                        
@@ -100,7 +100,7 @@ libcairo2                       1.18.4-3                               deb
 libcap-ng0                      0.8.5-4build5                          deb                        
 libcap2                         1:2.75-10ubuntu2                       deb                        
 libcap2-bin                     1:2.75-10ubuntu2                       deb                        
-libcc1-0                        16-20260322-1ubuntu1                   deb                        
+libcc1-0                        16-20260322-1ubuntu1.1                 deb                        
 libcodec2-1.2                   1.2.0-4                                deb                        
 libcom-err2                     1.47.2-3ubuntu4                        deb                        
 libcrypt1                       1:4.5.1-1                              deb                        
@@ -137,7 +137,7 @@ libfreetype6                    2.14.2+dfsg-1ubuntu0.2                 deb
 libfribidi0                     1.0.16-5                               deb                        
 libgbm1                         26.2.4-1ubuntu1~26.04.1                deb        (+1 duplicate)  
 libgcc-15-dev                   15.2.0-16ubuntu1                       deb                        
-libgcc-s1                       16-20260322-1ubuntu1                   deb        (+1 duplicate)  
+libgcc-s1                       16-20260322-1ubuntu1.1                 deb        (+1 duplicate)  
 libgcrypt20                     1.12.0-2ubuntu1.1                      deb                        
 libgdk-pixbuf-2.0-0             2.44.5+dfsg-4ubuntu1                   deb                        
 libgdk-pixbuf2.0-common         2.44.5+dfsg-4ubuntu1                   deb                        
@@ -151,7 +151,7 @@ libglx0                         1.7.0-3                                deb      
 libglycin-2-0                   2.1.5+ds-0ubuntu0.2                    deb                        
 libgmp10                        2:6.3.0+dfsg-5ubuntu2                  deb                        
 libgnutls30t64                  3.8.12-2ubuntu1.1                      deb                        
-libgomp1                        16-20260322-1ubuntu1                   deb                        
+libgomp1                        16-20260322-1ubuntu1.1                 deb                        
 libgpg-error0                   1.58-2                                 deb                        
 libgprofng0                     2.46-3ubuntu2.1                        deb                        
 libgraphite2-3                  1.3.14-11ubuntu1.1                     deb                        
@@ -163,16 +163,16 @@ libharfbuzz0b                   12.3.2-2                               deb
 libheif-plugin-aomdec           1.21.2-3ubuntu0.8                      deb                        
 libheif1                        1.21.2-3ubuntu0.8                      deb                        
 libhogweed6t64                  3.10.2-1                               deb                        
-libhwasan0                      16-20260322-1ubuntu1                   deb                        
+libhwasan0                      16-20260322-1ubuntu1.1                 deb                        
 libhwy1t64                      1.3.0-2                                deb                        
 libice6                         2:1.1.1-1build1                        deb                        
 libidn2-0                       2.3.8-4build1                          deb                        
 libigdgmm12                     22.9.0+ds1-1                           deb                        
 libisl23                        0.27-1build1                           deb                        
-libitm1                         16-20260322-1ubuntu1                   deb                        
+libitm1                         16-20260322-1ubuntu1.1                 deb                        
 libjack-jackd2-0                1.9.22~dfsg-5build1                    deb                        
 libjansson4                     2.14-2build4                           deb                        
-libjq1                          1.8.1-4ubuntu2.1                       deb                        
+libjq1                          1.8.1-4ubuntu2.2                       deb                        
 libjson-glib-1.0-0              1.10.8+ds-2                            deb                        
 libjson-glib-1.0-common         1.10.8+ds-2                            deb                        
 libjxl0.11                      0.11.1-6ubuntu4.3                      deb                        
@@ -186,7 +186,7 @@ libldap-common                  2.6.13+dfsg-0ubuntu0.26.04.1           deb
 libldap2                        2.6.13+dfsg-0ubuntu0.26.04.1           deb                        
 libllvm22                       1:22.1.2-1ubuntu1                      deb        (+1 duplicate)  
 liblocale-gettext-perl          1.07-8                                 deb                        
-liblsan0                        16-20260322-1ubuntu1                   deb                        
+liblsan0                        16-20260322-1ubuntu1.1                 deb                        
 libltdl7                        2.5.4-9                                deb                        
 liblz4-1                        1.10.0-8                               deb                        
 liblzma5                        5.8.3-1ubuntu0.1                       deb                        
@@ -222,7 +222,7 @@ libproxy1v5                     0.5.12-1                               deb
 libpsl5t64                      0.21.2-1.1build2                       deb                        
 libpulse0                       1:17.0+dfsg1-2ubuntu4                  deb                        
 libpulsedsp                     1:17.0+dfsg1-2ubuntu4                  deb                        
-libquadmath0                    16-20260322-1ubuntu1                   deb                        
+libquadmath0                    16-20260322-1ubuntu1.1                 deb                        
 librav1e0.8                     0.8.1-7                                deb                        
 librsvg2-2                      2.61.3+dfsg-3ubuntu0.1                 deb                        
 librtmp1                        2.4+20151223.gitfa8646d.1-3            deb                        
@@ -253,7 +253,7 @@ libsqlite3-0                    3.46.1-9ubuntu0.5                      deb
 libss2                          1.47.2-3ubuntu4                        deb                        
 libssh2-1t64                    1.11.1-1ubuntu0.26.04.4                deb                        
 libssl3t64                      3.5.5-1ubuntu3.8                       deb                        
-libstdc++6                      16-20260322-1ubuntu1                   deb        (+1 duplicate)  
+libstdc++6                      16-20260322-1ubuntu1.1                 deb        (+1 duplicate)  
 libsvtav1enc2                   2.3.0+dfsg-1build1                     deb                        
 libswresample6                  7:8.0.1-3ubuntu2                       deb                        
 libsystemd-shared               259.9-0ubuntu0.1                       deb                        
@@ -265,9 +265,9 @@ libthai0                        0.1.30-1                               deb
 libtheoradec2                   1.2.0+dfsg-6                           deb                        
 libtheoraenc2                   1.2.0+dfsg-6                           deb                        
 libtinfo6                       6.6+20251231-1                         deb        (+1 duplicate)  
-libtsan2                        16-20260322-1ubuntu1                   deb                        
+libtsan2                        16-20260322-1ubuntu1.1                 deb                        
 libtwolame0                     0.4.0-2build4                          deb                        
-libubsan1                       16-20260322-1ubuntu1                   deb                        
+libubsan1                       16-20260322-1ubuntu1.1                 deb                        
 libudev1                        259.9-0ubuntu0.1                       deb                        
 libunistring5                   1.3-2build1                            deb                        
 libunwind8                      1.8.3-0ubuntu1                         deb                        

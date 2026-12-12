@@ -73,7 +73,7 @@ i965-va-driver-shaders           2.4.1-2build1                          deb
 init-system-helpers              1.69                                   deb          
 intel-media-va-driver-non-free   26.1.2+ds1-1                           deb          
 iso-codes                        4.20.1-1                               deb          
-jq                               1.8.1-4ubuntu2.1                       deb          
+jq                               1.8.1-4ubuntu2.2                       deb          
 keyboard-configuration           1.237ubuntu3.1                         deb          
 libaa1                           1.4p5-51.1build1                       deb          
 libabsl20260107                  20260107.0-4                           deb          
@@ -206,7 +206,7 @@ libjansson4                      2.14-2build4                           deb
 libjbig0                         2.1-6.1ubuntu3                         deb          
 libjpeg-turbo8                   2.1.5-4ubuntu4                         deb          
 libjpeg8                         8c-2ubuntu12                           deb          
-libjq1                           1.8.1-4ubuntu2.1                       deb          
+libjq1                           1.8.1-4ubuntu2.2                       deb          
 libjson-c5                       0.18+ds-3                              deb          
 libjson-glib-1.0-0               1.10.8+ds-2                            deb          
 libjson-glib-1.0-common          1.10.8+ds-2                            deb          

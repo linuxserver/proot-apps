@@ -34,7 +34,7 @@ fonts-noto-core                     20201225-1build1                         deb
 gcc                                 4:11.2.0-1ubuntu1                        deb     
 gcc-11                              11.4.0-1ubuntu1~22.04.3                  deb     
 gcc-11-base                         11.4.0-1ubuntu1~22.04.3                  deb     
-gcc-12-base                         12.3.0-1ubuntu1~22.04.3                  deb     
+gcc-12-base                         12.3.0-1ubuntu1~22.04.4                  deb     
 glib-networking                     2.72.0-1                                 deb     
 glib-networking-common              2.72.0-1                                 deb     
 glib-networking-services            2.72.0-1                                 deb     
@@ -48,7 +48,7 @@ i965-va-driver-shaders              2.4.1-1                                  deb
 init-system-helpers                 1.62                                     deb     
 intel-media-va-driver-non-free      22.3.1+ds1-1ubuntu0.1                    deb     
 iso-codes                           4.9.0-1                                  deb     
-jq                                  1.6-2.1ubuntu3.3                         deb     
+jq                                  1.6-2.1ubuntu3.4                         deb     
 keyboard-configuration              1.205ubuntu3                             deb     
 libacl1                             2.3.1-1                                  deb     
 libaom3                             3.3.0-1ubuntu0.1                         deb     
@@ -61,7 +61,7 @@ libasound2-data                     1.2.6.1-1ubuntu1.4                       deb
 libasound2-plugins                  1.2.6-1                                  deb     
 libass9                             1:0.15.2-1                               deb     
 libasyncns0                         0.8-6build2                              deb     
-libatomic1                          12.3.0-1ubuntu1~22.04.3                  deb     
+libatomic1                          12.3.0-1ubuntu1~22.04.4                  deb     
 libattr1                            1:2.5.1-1ubuntu0.1                       deb     
 libaudit-common                     1:3.0.7-1ubuntu0.1                       deb     
 libaudit1                           1:3.0.7-1ubuntu0.1                       deb     
@@ -90,7 +90,7 @@ libcairo2                           1.16.0-5ubuntu2.1                        deb
 libcap-ng0                          0.7.9-2.2build3                          deb     
 libcap2                             1:2.44-1ubuntu0.22.04.3                  deb     
 libcap2-bin                         1:2.44-1ubuntu0.22.04.3                  deb     
-libcc1-0                            12.3.0-1ubuntu1~22.04.3                  deb     
+libcc1-0                            12.3.0-1ubuntu1~22.04.4                  deb     
 libcdio-cdda2                       10.2+2.0.0-1build3                       deb     
 libcdio-paranoia2                   10.2+2.0.0-1build3                       deb     
 libcdio19                           2.1.0-3ubuntu0.2                         deb     
@@ -141,11 +141,11 @@ libfreetype6                        2.11.1+dfsg-1ubuntu0.4                   deb
 libfribidi0                         1.0.8-2ubuntu3.1                         deb     
 libgbm1                             23.2.1-1ubuntu3.1~22.04.4                deb     
 libgcc-11-dev                       11.4.0-1ubuntu1~22.04.3                  deb     
-libgcc-s1                           12.3.0-1ubuntu1~22.04.3                  deb     
+libgcc-s1                           12.3.0-1ubuntu1~22.04.4                  deb     
 libgcrypt20                         1.9.4-3ubuntu3.3                         deb     
 libgdk-pixbuf-2.0-0                 2.42.8+dfsg-1ubuntu0.5                   deb     
 libgdk-pixbuf2.0-common             2.42.8+dfsg-1ubuntu0.5                   deb     
-libgfortran5                        12.3.0-1ubuntu1~22.04.3                  deb     
+libgfortran5                        12.3.0-1ubuntu1~22.04.4                  deb     
 libgl1                              1.4.0-1                                  deb     
 libgl1-mesa-dri                     23.2.1-1ubuntu3.1~22.04.4                deb     
 libglapi-mesa                       23.2.1-1ubuntu3.1~22.04.4                deb     
@@ -156,7 +156,7 @@ libglx0                             1.4.0-1                                  deb
 libgme0                             0.6.3-2                                  deb     
 libgmp10                            2:6.2.1+dfsg-3ubuntu1                    deb     
 libgnutls30                         3.7.3-4ubuntu1.9                         deb     
-libgomp1                            12.3.0-1ubuntu1~22.04.3                  deb     
+libgomp1                            12.3.0-1ubuntu1~22.04.4                  deb     
 libgpg-error0                       1.43-3                                   deb     
 libgraphite2-3                      1.3.14-1ubuntu0.1                        deb     
 libgsm1                             1.0.19-1                                 deb     
@@ -174,12 +174,12 @@ libigdgmm12                         22.1.2+ds1-1                             deb
 libinput-bin                        1.20.0-1ubuntu0.4                        deb     
 libinput10                          1.20.0-1ubuntu0.4                        deb     
 libisl23                            0.24-2build1                             deb     
-libitm1                             12.3.0-1ubuntu1~22.04.3                  deb     
+libitm1                             12.3.0-1ubuntu1~22.04.4                  deb     
 libjack-jackd2-0                    1.9.20~dfsg-1                            deb     
 libjbig0                            2.1-3.1ubuntu0.22.04.1                   deb     
 libjpeg-turbo8                      2.1.2-0ubuntu1                           deb     
 libjpeg8                            8c-2ubuntu10                             deb     
-libjq1                              1.6-2.1ubuntu3.3                         deb     
+libjq1                              1.6-2.1ubuntu3.4                         deb     
 libjson-glib-1.0-0                  1.6.6-1build1                            deb     
 libjson-glib-1.0-common             1.6.6-1build1                            deb     
 libk5crypto3                        1.19.2-2ubuntu0.10                       deb     
@@ -193,7 +193,7 @@ libldap-2.5-0                       2.5.20+dfsg-0ubuntu0.22.04.1             deb
 liblilv-0-0                         0.24.12-2                                deb     
 libllvm15                           1:15.0.7-0ubuntu0.22.04.3                deb     
 liblocale-gettext-perl              1.07-4build3                             deb     
-liblsan0                            12.3.0-1ubuntu1~22.04.3                  deb     
+liblsan0                            12.3.0-1ubuntu1~22.04.4                  deb     
 libltdl7                            2.4.6-15build2                           deb     
 liblua5.2-0                         5.2.4-2                                  deb     
 liblz4-1                            1.9.3-2build2                            deb     
@@ -273,7 +273,7 @@ libqt5webengine-data                5.15.9+dfsg-1                            deb
 libqt5webengine5                    5.15.9+dfsg-1                            deb     
 libqt5webenginecore5                5.15.9+dfsg-1                            deb     
 libqt5widgets5                      5.15.3+dfsg-2ubuntu0.2                   deb     
-libquadmath0                        12.3.0-1ubuntu1~22.04.3                  deb     
+libquadmath0                        12.3.0-1ubuntu1~22.04.4                  deb     
 librabbitmq4                        0.10.0-1ubuntu2.2                        deb     
 libraw1394-11                       2.1.2-2build2                            deb     
 libre2-9                            20220201+dfsg-1                          deb     
@@ -318,7 +318,7 @@ libssh-4                            0.9.6-2ubuntu0.22.04.9                   deb
 libssh-gcrypt-4                     0.9.6-2ubuntu0.22.04.9                   deb     
 libssl1.1                           1.1.1f-1ubuntu2.24                       deb     
 libssl3                             3.0.2-0ubuntu1.30                        deb     
-libstdc++6                          12.3.0-1ubuntu1~22.04.3                  deb     
+libstdc++6                          12.3.0-1ubuntu1~22.04.4                  deb     
 libswresample3                      7:4.4.2-0ubuntu0.22.04.1                 deb     
 libswscale5                         7:4.4.2-0ubuntu0.22.04.1                 deb     
 libsystemd0                         249.11-0ubuntu3.23                       deb     
@@ -334,7 +334,7 @@ libtirpc-dev                        1.3.2-2ubuntu0.1                         deb
 libtirpc3                           1.3.2-2ubuntu0.1                         deb     
 libtsan0                            11.4.0-1ubuntu1~22.04.3                  deb     
 libtwolame0                         0.4.0-2build2                            deb     
-libubsan1                           12.3.0-1ubuntu1~22.04.3                  deb     
+libubsan1                           12.3.0-1ubuntu1~22.04.4                  deb     
 libuchardet0                        0.0.7-1build2                            deb     
 libudev1                            249.11-0ubuntu3.23                       deb     
 libudfread0                         1.1.2-1                                  deb     

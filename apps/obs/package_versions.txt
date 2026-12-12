@@ -40,7 +40,7 @@ gcc                                       4:13.2.0-7ubuntu1                     
 gcc-13                                    13.3.0-6ubuntu2~24.04.1                    deb     
 gcc-13-base                               13.3.0-6ubuntu2~24.04.1                    deb     
 gcc-13-x86-64-linux-gnu                   13.3.0-6ubuntu2~24.04.1                    deb     
-gcc-14-base                               14.2.0-4ubuntu2~24.04.1                    deb     
+gcc-14-base                               14.2.0-4ubuntu2~24.04.2                    deb     
 gcc-x86-64-linux-gnu                      4:13.2.0-7ubuntu1                          deb     
 glib-networking                           2.80.0-1build1                             deb     
 glib-networking-common                    2.80.0-1build1                             deb     
@@ -69,7 +69,7 @@ libaom3                                   3.8.2-2ubuntu0.2                      
 libapparmor1                              4.0.1really4.0.1-0ubuntu0.24.04.9          deb     
 libapt-pkg6.0t64                          2.8.4ubuntu0.1                             deb     
 libargon2-1                               0~20190702+dfsg-4build1                    deb     
-libasan8                                  14.2.0-4ubuntu2~24.04.1                    deb     
+libasan8                                  14.2.0-4ubuntu2~24.04.2                    deb     
 libasound2-data                           1.2.11-1ubuntu0.6                          deb     
 libasound2-plugins                        1.2.7.1-1ubuntu5                           deb     
 libasound2t64                             1.2.11-1ubuntu0.6                          deb     
@@ -78,7 +78,7 @@ libassuan0                                2.5.6-1build1                         
 libasyncns0                               0.8-6build4                                deb     
 libatk-bridge2.0-0t64                     2.52.0-1build1                             deb     
 libatk1.0-0t64                            2.52.0-1build1                             deb     
-libatomic1                                14.2.0-4ubuntu2~24.04.1                    deb     
+libatomic1                                14.2.0-4ubuntu2~24.04.2                    deb     
 libatspi2.0-0t64                          2.52.0-1build1                             deb     
 libattr1                                  1:2.5.2-1ubuntu0.1                         deb     
 libaudit-common                           1:3.1.2-2.1ubuntu0.1                       deb     
@@ -111,7 +111,7 @@ libcairo2                                 1.18.0-3build1                        
 libcap-ng0                                0.8.4-2build2                              deb     
 libcap2                                   1:2.66-5ubuntu2.4                          deb     
 libcap2-bin                               1:2.66-5ubuntu2.4                          deb     
-libcc1-0                                  14.2.0-4ubuntu2~24.04.1                    deb     
+libcc1-0                                  14.2.0-4ubuntu2~24.04.2                    deb     
 libcdio-cdda2t64                          10.2+2.0.1-1.1build2                       deb     
 libcdio-paranoia2t64                      10.2+2.0.1-1.1build2                       deb     
 libcdio19t64                              2.1.0-4.1ubuntu1.2                         deb     
@@ -166,11 +166,11 @@ libfreetype6                              2.13.2+dfsg-1ubuntu0.2                
 libfribidi0                               1.0.13-3build1                             deb     
 libgbm1                                   25.2.8-0ubuntu0.24.04.5                    deb     
 libgcc-13-dev                             13.3.0-6ubuntu2~24.04.1                    deb     
-libgcc-s1                                 14.2.0-4ubuntu2~24.04.1                    deb     
+libgcc-s1                                 14.2.0-4ubuntu2~24.04.2                    deb     
 libgcrypt20                               1.10.3-2ubuntu0.2                          deb     
 libgdk-pixbuf-2.0-0                       2.42.10+dfsg-3ubuntu3.3                    deb     
 libgdk-pixbuf2.0-common                   2.42.10+dfsg-3ubuntu3.3                    deb     
-libgfortran5                              14.2.0-4ubuntu2~24.04.1                    deb     
+libgfortran5                              14.2.0-4ubuntu2~24.04.2                    deb     
 libgl1                                    1.7.0-1build1                              deb     
 libgl1-mesa-dri                           25.2.8-0ubuntu0.24.04.5                    deb     
 libglib2.0-0t64                           2.80.0-6ubuntu3.10                         deb     
@@ -180,7 +180,7 @@ libglx0                                   1.7.0-1build1                         
 libgme0                                   0.6.3-7build1                              deb     
 libgmp10                                  2:6.3.0+dfsg-2ubuntu6.1                    deb     
 libgnutls30t64                            3.8.3-1.1ubuntu3.6                         deb     
-libgomp1                                  14.2.0-4ubuntu2~24.04.1                    deb     
+libgomp1                                  14.2.0-4ubuntu2~24.04.2                    deb     
 libgpg-error0                             1.47-3build2.1                             deb     
 libgprofng0                               2.42-4ubuntu2.11                           deb     
 libgraphite2-3                            1.3.14-2ubuntu0.24.04.1                    deb     
@@ -191,7 +191,7 @@ libgstreamer1.0-0                         1.24.2-1ubuntu0.2                     
 libgudev-1.0-0                            1:238-5ubuntu1                             deb     
 libharfbuzz0b                             8.3.0-2ubuntu0.1                           deb     
 libhogweed6t64                            3.9.1-2.2build1.1                          deb     
-libhwasan0                                14.2.0-4ubuntu2~24.04.1                    deb     
+libhwasan0                                14.2.0-4ubuntu2~24.04.2                    deb     
 libhwy1t64                                1.0.7-8.1build1                            deb     
 libice6                                   2:1.0.10-1build3                           deb     
 libicu74                                  74.2-1ubuntu3.3                            deb     
@@ -201,7 +201,7 @@ libigdgmm12                               22.3.17+ds1-1ubuntu1                  
 libinput-bin                              1.25.0-1ubuntu3.7                          deb     
 libinput10                                1.25.0-1ubuntu3.7                          deb     
 libisl23                                  0.26-3build1.1                             deb     
-libitm1                                   14.2.0-4ubuntu2~24.04.1                    deb     
+libitm1                                   14.2.0-4ubuntu2~24.04.2                    deb     
 libjack-jackd2-0                          1.9.21~dfsg-3ubuntu3                       deb     
 libjansson4                               2.14-2build2                               deb     
 libjbig0                                  2.1-6.1ubuntu2                             deb     
@@ -225,7 +225,7 @@ liblerc4                                  4.0.0+ds-4ubuntu2                     
 liblilv-0-0                               0.24.22-1build1                            deb     
 libllvm20                                 1:20.1.2-0ubuntu1~24.04.3                  deb     
 liblocale-gettext-perl                    1.07-6ubuntu5                              deb     
-liblsan0                                  14.2.0-4ubuntu2~24.04.1                    deb     
+liblsan0                                  14.2.0-4ubuntu2~24.04.2                    deb     
 libltdl7                                  2.4.7-7build1                              deb     
 liblua5.4-0                               5.4.6-3build2                              deb     
 libluajit-5.1-2                           2.1.0+git20231223.c525bcb+dfsg-1ubuntu0.1  deb     
@@ -305,7 +305,7 @@ libqt6waylandeglcompositorhwintegration6  6.4.2-5build3                         
 libqt6widgets6t64                         6.4.2+dfsg-21.1build5                      deb     
 libqt6wlshellintegration6                 6.4.2-5build3                              deb     
 libqt6xml6t64                             6.4.2+dfsg-21.1build5                      deb     
-libquadmath0                              14.2.0-4ubuntu2~24.04.1                    deb     
+libquadmath0                              14.2.0-4ubuntu2~24.04.2                    deb     
 librabbitmq4                              0.11.0-1ubuntu0.2                          deb     
 librav1e0                                 0.7.1-2                                    deb     
 libraw1394-11                             2.1.2-2build3                              deb     
@@ -354,7 +354,7 @@ libss2                                    1.47.0-2.4~exp1ubuntu4.1              
 libssh-4                                  0.10.6-2ubuntu0.6                          deb     
 libssh-gcrypt-4                           0.10.6-2ubuntu0.6                          deb     
 libssl3t64                                3.0.13-0ubuntu3.18                         deb     
-libstdc++6                                14.2.0-4ubuntu2~24.04.1                    deb     
+libstdc++6                                14.2.0-4ubuntu2~24.04.2                    deb     
 libsvtav1enc1d1                           1.7.0+dfsg-2build1                         deb     
 libswresample4                            7:6.1.1-3ubuntu5                           deb     
 libswscale7                               7:6.1.1-3ubuntu5                           deb     
@@ -368,9 +368,9 @@ libtheora0                                1.1.1+dfsg.1-16.1build3               
 libtiff6                                  4.5.1+git230720-4ubuntu2.7                 deb     
 libtinfo6                                 6.4+20240113-1ubuntu2.2                    deb     
 libts0t64                                 1.22-1.1build1                             deb     
-libtsan2                                  14.2.0-4ubuntu2~24.04.1                    deb     
+libtsan2                                  14.2.0-4ubuntu2~24.04.2                    deb     
 libtwolame0                               0.4.0-2build3                              deb     
-libubsan1                                 14.2.0-4ubuntu2~24.04.1                    deb     
+libubsan1                                 14.2.0-4ubuntu2~24.04.2                    deb     
 libudev1                                  255.4-1ubuntu8.19                          deb     
 libudfread0                               1.1.2-1build1                              deb     
 libunibreak5                              5.1-2build1                                deb     

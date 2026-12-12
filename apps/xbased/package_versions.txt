@@ -70,7 +70,7 @@ i965-va-driver-shaders           2.4.1-2build1                          deb
 init-system-helpers              1.69                                   deb          
 intel-media-va-driver-non-free   26.1.2+ds1-1                           deb          
 iso-codes                        4.20.1-1                               deb          
-jq                               1.8.1-4ubuntu2.1                       deb          
+jq                               1.8.1-4ubuntu2.2                       deb          
 keyboard-configuration           1.237ubuntu3.1                         deb          
 libabsl20260107                  20260107.0-4                           deb          
 libacl1                          2.3.2-2                                deb          
@@ -195,7 +195,7 @@ libjansson4                      2.14-2build4                           deb
 libjbig0                         2.1-6.1ubuntu3                         deb          
 libjpeg-turbo8                   2.1.5-4ubuntu4                         deb          
 libjpeg8                         8c-2ubuntu12                           deb          
-libjq1                           1.8.1-4ubuntu2.1                       deb          
+libjq1                           1.8.1-4ubuntu2.2                       deb          
 libjson-glib-1.0-0               1.10.8+ds-2                            deb          
 libjson-glib-1.0-common          1.10.8+ds-2                            deb          
 libjxl0.11                       0.11.1-6ubuntu4.3                      deb          
@@ -411,4 +411,4 @@ xserver-xorg-video-radeon        1:22.0.0-1build2                       deb
 zenity                           4.2.1-1                                deb          
 zenity-common                    4.2.1-1                                deb          
 zlib1g                           1:1.3.dfsg+really1.3.1-1ubuntu3.2      deb          
-xbased                          1.3.3                                 upstream
+xbased                          1.3.4                                 upstream

@@ -202,9 +202,9 @@ libharfbuzz0b                        10.2.0-1+deb13u1                      deb
 libhdf4-0-alt                        4.3.0-1+b1                            deb     
 libhdf5-310                          1.14.5+repack-3                       deb     
 libhdf5-hl-310                       1.14.5+repack-3                       deb     
-libheif-plugin-dav1d                 1.23.6-2~deb13u1                      deb     
-libheif-plugin-libde265              1.23.6-2~deb13u1                      deb     
-libheif1                             1.23.6-2~deb13u1                      deb     
+libheif-plugin-dav1d                 1.23.7-2~deb13u1                      deb     
+libheif-plugin-libde265              1.23.7-2~deb13u1                      deb     
+libheif1                             1.23.7-2~deb13u1                      deb     
 libhogweed6t64                       3.10.1-1                              deb     
 libhunspell-1.7-0                    1.7.2+really1.7.2-10+b4               deb     
 libhwasan0                           14.2.0-19                             deb     
@@ -428,7 +428,7 @@ libtasn1-6                           4.20.0-2+deb13u1                      deb
 libtbb12                             2022.1.0-1+deb13u1                    deb     
 libtbbbind-2-5                       2022.1.0-1+deb13u1                    deb     
 libtbbmalloc2                        2022.1.0-1+deb13u1                    deb     
-libtdb1                              2:1.4.13+samba4.22.11+dfsg-0+deb13u1  deb     
+libtdb1                              2:1.4.13+samba4.22.11+dfsg-0+deb13u2  deb     
 libtesseract5                        5.5.0-1+b1                            deb     
 libthai-data                         0.1.29-2                              deb     
 libthai0                             0.1.29-2+b1                           deb     

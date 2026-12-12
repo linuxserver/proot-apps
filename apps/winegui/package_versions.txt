@@ -50,7 +50,7 @@ gcc                              4:13.2.0-7ubuntu1                  deb
 gcc-13                           13.3.0-6ubuntu2~24.04.1            deb                        
 gcc-13-base                      13.3.0-6ubuntu2~24.04.1            deb                        
 gcc-13-x86-64-linux-gnu          13.3.0-6ubuntu2~24.04.1            deb                        
-gcc-14-base                      14.2.0-4ubuntu2~24.04.1            deb        (+1 duplicate)  
+gcc-14-base                      14.2.0-4ubuntu2~24.04.2            deb        (+1 duplicate)  
 gcc-x86-64-linux-gnu             4:13.2.0-7ubuntu1                  deb                        
 github.com/OpenPrinting/ipp-usb  UNKNOWN                            go-module                  
 glib-networking                  2.80.0-1build1                     deb                        
@@ -84,7 +84,7 @@ libapparmor1                     4.0.1really4.0.1-0ubuntu0.24.04.9  deb        (
 libappstream5                    1.0.2-1build6                      deb                        
 libapt-pkg6.0t64                 2.8.4ubuntu0.1                     deb                        
 libargon2-1                      0~20190702+dfsg-4build1            deb                        
-libasan8                         14.2.0-4ubuntu2~24.04.1            deb                        
+libasan8                         14.2.0-4ubuntu2~24.04.2            deb                        
 libasound2-data                  1.2.11-1ubuntu0.6                  deb                        
 libasound2-plugins               1.2.7.1-1ubuntu5                   deb        (+1 duplicate)  
 libasound2t64                    1.2.11-1ubuntu0.6                  deb        (+1 duplicate)  
@@ -93,7 +93,7 @@ libasyncns0                      0.8-6build4                        deb        (
 libatk-bridge2.0-0t64            2.52.0-1build1                     deb        (+1 duplicate)  
 libatk1.0-0t64                   2.52.0-1build1                     deb        (+1 duplicate)  
 libatkmm-1.6-1v5                 2.28.4-1build4                     deb                        
-libatomic1                       14.2.0-4ubuntu2~24.04.1            deb        (+1 duplicate)  
+libatomic1                       14.2.0-4ubuntu2~24.04.2            deb        (+1 duplicate)  
 libatspi2.0-0t64                 2.52.0-1build1                     deb        (+1 duplicate)  
 libattr1                         1:2.5.2-1ubuntu0.1                 deb                        
 libaudit-common                  1:3.1.2-2.1ubuntu0.1               deb                        
@@ -122,7 +122,7 @@ libcap-ng0                       0.8.4-2build2                      deb
 libcap2                          1:2.66-5ubuntu2.4                  deb        (+1 duplicate)  
 libcap2-bin                      1:2.66-5ubuntu2.4                  deb                        
 libcapi20-3t64                   1:3.27-3.1build1                   deb        (+1 duplicate)  
-libcc1-0                         14.2.0-4ubuntu2~24.04.1            deb                        
+libcc1-0                         14.2.0-4ubuntu2~24.04.2            deb                        
 libcdparanoia0                   3.10.2+debian-14build3             deb                        
 libcodec2-1.2                    1.2.0-2build1                      deb        (+1 duplicate)  
 libcolord2                       1.4.7-1build2                      deb        (+1 duplicate)  
@@ -173,7 +173,7 @@ libfribidi0                      1.0.13-3build1                     deb        (
 libfuse2t64                      2.9.9-8.1build1                    deb                        
 libgbm1                          25.2.8-0ubuntu0.24.04.5            deb        (+1 duplicate)  
 libgcc-13-dev                    13.3.0-6ubuntu2~24.04.1            deb                        
-libgcc-s1                        14.2.0-4ubuntu2~24.04.1            deb        (+1 duplicate)  
+libgcc-s1                        14.2.0-4ubuntu2~24.04.2            deb        (+1 duplicate)  
 libgcrypt20                      1.10.3-2ubuntu0.2                  deb        (+1 duplicate)  
 libgd3                           2.3.3-9ubuntu5                     deb        (+1 duplicate)  
 libgdbm-compat4t64               1.23-5.1build1                     deb        (+1 duplicate)  
@@ -201,7 +201,7 @@ libglx-mesa0                     25.2.8-0ubuntu0.24.04.5            deb
 libglx0                          1.7.0-1build1                      deb                        
 libgmp10                         2:6.3.0+dfsg-2ubuntu6.1            deb        (+1 duplicate)  
 libgnutls30t64                   3.8.3-1.1ubuntu3.6                 deb        (+1 duplicate)  
-libgomp1                         14.2.0-4ubuntu2~24.04.1            deb        (+1 duplicate)  
+libgomp1                         14.2.0-4ubuntu2~24.04.2            deb        (+1 duplicate)  
 libgpg-error-l10n                1.47-3build2.1                     deb                        
 libgpg-error0                    1.47-3build2.1                     deb        (+1 duplicate)  
 libgphoto2-6t64                  2.5.31-2.1ubuntu1.2                deb        (+1 duplicate)  
@@ -231,7 +231,7 @@ libheif-plugin-aomdec            1.17.6-1ubuntu4.11                 deb        (
 libheif-plugin-aomenc            1.17.6-1ubuntu4.11                 deb        (+1 duplicate)  
 libheif1                         1.17.6-1ubuntu4.11                 deb        (+1 duplicate)  
 libhogweed6t64                   3.9.1-2.2build1.1                  deb        (+1 duplicate)  
-libhwasan0                       14.2.0-4ubuntu2~24.04.1            deb                        
+libhwasan0                       14.2.0-4ubuntu2~24.04.2            deb                        
 libhwy1t64                       1.0.7-8.1build1                    deb                        
 libibverbs1                      50.0-2ubuntu0.2                    deb                        
 libice6                          2:1.0.10-1build3                   deb                        
@@ -240,7 +240,7 @@ libidn2-0                        2.3.7-2build1.1                    deb        (
 libieee1284-3t64                 0.2.11-14.1build1                  deb        (+1 duplicate)  
 libigdgmm12                      22.3.17+ds1-1ubuntu1               deb                        
 libisl23                         0.26-3build1.1                     deb                        
-libitm1                          14.2.0-4ubuntu2~24.04.1            deb                        
+libitm1                          14.2.0-4ubuntu2~24.04.2            deb                        
 libjack-jackd2-0                 1.9.21~dfsg-3ubuntu3               deb        (+1 duplicate)  
 libjansson4                      2.14-2build2                       deb                        
 libjbig0                         2.1-6.1ubuntu2                     deb        (+1 duplicate)  
@@ -262,7 +262,7 @@ libldap2                         2.6.10+dfsg-0ubuntu0.24.04.1       deb        (
 liblerc4                         4.0.0+ds-4ubuntu2                  deb                        
 libllvm20                        1:20.1.2-0ubuntu1~24.04.3          deb        (+1 duplicate)  
 liblocale-gettext-perl           1.07-6ubuntu5                      deb                        
-liblsan0                         14.2.0-4ubuntu2~24.04.1            deb                        
+liblsan0                         14.2.0-4ubuntu2~24.04.2            deb                        
 libltdl7                         2.4.7-7build1                      deb        (+1 duplicate)  
 liblz4-1                         1.9.4-1build1.1                    deb        (+1 duplicate)  
 liblzma5                         5.6.1+really5.4.5-1ubuntu0.4       deb        (+1 duplicate)  
@@ -324,7 +324,7 @@ libpulse0                        1:16.1+dfsg1-2ubuntu10.1           deb        (
 libpython3-stdlib                3.12.3-0ubuntu2.1                  deb                        
 libpython3.12-minimal            3.12.3-1ubuntu0.18                 deb                        
 libpython3.12-stdlib             3.12.3-1ubuntu0.18                 deb                        
-libquadmath0                     14.2.0-4ubuntu2~24.04.1            deb                        
+libquadmath0                     14.2.0-4ubuntu2~24.04.2            deb                        
 librav1e0                        0.7.1-2                            deb                        
 libreadline8t64                  8.2-4build1                        deb                        
 librsvg2-2                       2.58.0+dfsg-1ubuntu0.1             deb        (+1 duplicate)  
@@ -365,7 +365,7 @@ libsqlite3-0                     3.45.1-1ubuntu2.12                 deb        (
 libss2                           1.47.0-2.4~exp1ubuntu4.1           deb                        
 libssh-4                         0.10.6-2ubuntu0.6                  deb        (+1 duplicate)  
 libssl3t64                       3.0.13-0ubuntu3.18                 deb        (+1 duplicate)  
-libstdc++6                       14.2.0-4ubuntu2~24.04.1            deb        (+1 duplicate)  
+libstdc++6                       14.2.0-4ubuntu2~24.04.2            deb        (+1 duplicate)  
 libstemmer0d                     2.2.0-4build1                      deb                        
 libsvtav1enc1d1                  1.7.0+dfsg-2build1                 deb        (+1 duplicate)  
 libswresample4                   7:6.1.1-3ubuntu5                   deb        (+1 duplicate)  
@@ -378,9 +378,9 @@ libthai0                         0.1.29-2build1                     deb        (
 libtheora0                       1.1.1+dfsg.1-16.1build3            deb        (+1 duplicate)  
 libtiff6                         4.5.1+git230720-4ubuntu2.7         deb        (+1 duplicate)  
 libtinfo6                        6.4+20240113-1ubuntu2.2            deb        (+1 duplicate)  
-libtsan2                         14.2.0-4ubuntu2~24.04.1            deb                        
+libtsan2                         14.2.0-4ubuntu2~24.04.2            deb                        
 libtwolame0                      0.4.0-2build3                      deb        (+1 duplicate)  
-libubsan1                        14.2.0-4ubuntu2~24.04.1            deb                        
+libubsan1                        14.2.0-4ubuntu2~24.04.2            deb                        
 libudev1                         255.4-1ubuntu8.19                  deb        (+1 duplicate)  
 libunistring5                    1.1-2build1.1                      deb        (+1 duplicate)  
 libunwind8                       1.6.2-3build1.1                    deb        (+1 duplicate)  

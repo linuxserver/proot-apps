@@ -286,11 +286,11 @@ libharfbuzz-gobject0            10.2.0-1+deb13u1                      deb
 libharfbuzz-icu0                10.2.0-1+deb13u1                      deb       
 libharfbuzz-subset0             10.2.0-1+deb13u1                      deb       
 libharfbuzz0b                   10.2.0-1+deb13u1                      deb       
-libheif-plugin-aomenc           1.23.6-2~deb13u1                      deb       
-libheif-plugin-dav1d            1.23.6-2~deb13u1                      deb       
-libheif-plugin-libde265         1.23.6-2~deb13u1                      deb       
-libheif-plugin-x265             1.23.6-2~deb13u1                      deb       
-libheif1                        1.23.6-2~deb13u1                      deb       
+libheif-plugin-aomenc           1.23.7-2~deb13u1                      deb       
+libheif-plugin-dav1d            1.23.7-2~deb13u1                      deb       
+libheif-plugin-libde265         1.23.7-2~deb13u1                      deb       
+libheif-plugin-x265             1.23.7-2~deb13u1                      deb       
+libheif1                        1.23.7-2~deb13u1                      deb       
 libhogweed6t64                  3.10.1-1                              deb       
 libhwasan0                      14.2.0-19                             deb       
 libhwy1t64                      1.2.0-2+b2                            deb       
@@ -453,7 +453,7 @@ libsystemd-dev                  257.13-1~deb13u1                      deb
 libsystemd-shared               257.13-1~deb13u1                      deb       
 libsystemd0                     257.13-1~deb13u1                      deb       
 libtasn1-6                      4.20.0-2+deb13u1                      deb       
-libtdb1                         2:1.4.13+samba4.22.11+dfsg-0+deb13u1  deb       
+libtdb1                         2:1.4.13+samba4.22.11+dfsg-0+deb13u2  deb       
 libthai-data                    0.1.29-2                              deb       
 libthai-dev                     0.1.29-2+b1                           deb       
 libthai0                        0.1.29-2+b1                           deb       
