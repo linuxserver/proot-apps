@@ -110,7 +110,7 @@ crossbeam-utils                           0.8.21                   rust-crate  (
 cryptsetup-libs                           2.8.8-r0                 apk                         
 css-parser                                1.0.10                   python                      
 cssselect                                 1.4.0                    python                      
-cups-libs                                 2.4.20-r1                apk                         
+cups-libs                                 2.4.21-r0                apk                         
 curl                                      8.23.0-r0                apk                         
 dbus                                      1.16.6-r0                apk                         
 dbus-daemon-launch-helper                 1.16.6-r0                apk                         
@@ -236,7 +236,7 @@ libgcc                                    15.2.0-r9                apk
 libgcc-static                             15.2.0-r9                apk                         
 libgcrypt                                 1.12.4-r0                apk                         
 libgomp                                   15.2.0-r9                apk                         
-libgpg-error                              1.61-r0                  apk                         
+libgpg-error                              1.62-r0                  apk                         
 libgudev                                  238-r1                   apk                         
 libhunspell                               1.7.3-r0                 apk                         
 libhwy                                    1.4.0-r1                 apk                         

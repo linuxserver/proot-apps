@@ -12,8 +12,8 @@ bsdutils                                  1:2.39.3-9ubuntu6.7                   
 ca-certificates                           20261130ubuntu0.24.04.1                    deb     
 coreutils                                 9.4-3ubuntu6.3                             deb     
 cpp                                       4:13.2.0-7ubuntu1                          deb     
-cpp-13                                    13.3.0-6ubuntu2~24.04.1                    deb     
-cpp-13-x86-64-linux-gnu                   13.3.0-6ubuntu2~24.04.1                    deb     
+cpp-13                                    13.3.0-6ubuntu2~24.04.2                    deb     
+cpp-13-x86-64-linux-gnu                   13.3.0-6ubuntu2~24.04.2                    deb     
 cpp-x86-64-linux-gnu                      4:13.2.0-7ubuntu1                          deb     
 curl                                      8.5.0-2ubuntu10.16                         deb     
 dash                                      0.5.12-6ubuntu5                            deb     
@@ -37,9 +37,9 @@ fonts-noto                                20201225-2                            
 fonts-noto-core                           20201225-2                                 deb     
 fonts-noto-mono                           20201225-2                                 deb     
 gcc                                       4:13.2.0-7ubuntu1                          deb     
-gcc-13                                    13.3.0-6ubuntu2~24.04.1                    deb     
-gcc-13-base                               13.3.0-6ubuntu2~24.04.1                    deb     
-gcc-13-x86-64-linux-gnu                   13.3.0-6ubuntu2~24.04.1                    deb     
+gcc-13                                    13.3.0-6ubuntu2~24.04.2                    deb     
+gcc-13-base                               13.3.0-6ubuntu2~24.04.2                    deb     
+gcc-13-x86-64-linux-gnu                   13.3.0-6ubuntu2~24.04.2                    deb     
 gcc-14-base                               14.2.0-4ubuntu2~24.04.2                    deb     
 gcc-x86-64-linux-gnu                      4:13.2.0-7ubuntu1                          deb     
 glib-networking                           2.80.0-1build1                             deb     
@@ -165,7 +165,7 @@ libfontenc1                               1:1.1.8-1build1                       
 libfreetype6                              2.13.2+dfsg-1ubuntu0.2                     deb     
 libfribidi0                               1.0.13-3build1                             deb     
 libgbm1                                   25.2.8-0ubuntu0.24.04.5                    deb     
-libgcc-13-dev                             13.3.0-6ubuntu2~24.04.1                    deb     
+libgcc-13-dev                             13.3.0-6ubuntu2~24.04.2                    deb     
 libgcc-s1                                 14.2.0-4ubuntu2~24.04.2                    deb     
 libgcrypt20                               1.10.3-2ubuntu0.2                          deb     
 libgdk-pixbuf-2.0-0                       2.42.10+dfsg-3ubuntu3.3                    deb     
