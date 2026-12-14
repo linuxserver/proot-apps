@@ -96,8 +96,8 @@ const-random                      0.1.18                                        
 constant_time_eq                  0.4.2                                                    rust-crate                   
 coreutils                         9.4-3ubuntu6.3                                           deb                          
 cpp                               4:13.2.0-7ubuntu1                                        deb                          
-cpp-13                            13.3.0-6ubuntu2~24.04.1                                  deb                          
-cpp-13-x86-64-linux-gnu           13.3.0-6ubuntu2~24.04.1                                  deb                          
+cpp-13                            13.3.0-6ubuntu2~24.04.2                                  deb                          
+cpp-13-x86-64-linux-gnu           13.3.0-6ubuntu2~24.04.2                                  deb                          
 cpp-x86-64-linux-gnu              4:13.2.0-7ubuntu1                                        deb                          
 cpufeatures                       0.2.17                                                   rust-crate                   
 cpufeatures                       0.3.0                                                    rust-crate                   
@@ -184,9 +184,9 @@ futures-sink                      0.3.34                                        
 futures-task                      0.3.34                                                   rust-crate                   
 futures-util                      0.3.34                                                   rust-crate                   
 gcc                               4:13.2.0-7ubuntu1                                        deb                          
-gcc-13                            13.3.0-6ubuntu2~24.04.1                                  deb                          
-gcc-13-base                       13.3.0-6ubuntu2~24.04.1                                  deb                          
-gcc-13-x86-64-linux-gnu           13.3.0-6ubuntu2~24.04.1                                  deb                          
+gcc-13                            13.3.0-6ubuntu2~24.04.2                                  deb                          
+gcc-13-base                       13.3.0-6ubuntu2~24.04.2                                  deb                          
+gcc-13-x86-64-linux-gnu           13.3.0-6ubuntu2~24.04.2                                  deb                          
 gcc-14-base                       14.2.0-4ubuntu2~24.04.2                                  deb                          
 gcc-x86-64-linux-gnu              4:13.2.0-7ubuntu1                                        deb                          
 gdal-data                         3.8.4+dfsg-3ubuntu3                                      deb                          
@@ -298,7 +298,7 @@ libamdhip64-5                     5.7.1-3                                       
 libaom3                           3.8.2-2ubuntu0.2                                         deb                          
 libapparmor1                      4.0.1really4.0.1-0ubuntu0.24.04.9                        deb                          
 libapt-pkg6.0t64                  2.8.4ubuntu0.1                                           deb                          
-libarchive13t64                   3.7.2-2ubuntu0.9                                         deb                          
+libarchive13t64                   3.7.2-2ubuntu0.10                                        deb                          
 libargon2-1                       0~20190702+dfsg-4build1                                  deb                          
 libarmadillo12                    1:12.6.7+dfsg-1build2                                    deb                          
 libarpack2t64                     3.9.1-1.1build2                                          deb                          
@@ -437,7 +437,7 @@ libfribidi0                       1.0.13-3build1                                
 libfyba0t64                       4.1.1-11build1                                           deb                          
 libgbm-dev                        25.2.8-0ubuntu0.24.04.5                                  deb                          
 libgbm1                           25.2.8-0ubuntu0.24.04.5                                  deb                          
-libgcc-13-dev                     13.3.0-6ubuntu2~24.04.1                                  deb                          
+libgcc-13-dev                     13.3.0-6ubuntu2~24.04.2                                  deb                          
 libgcc-s1                         14.2.0-4ubuntu2~24.04.2                                  deb                          
 libgcrypt20                       1.10.3-2ubuntu0.2                                        deb                          
 libgd3                            2.3.3-9ubuntu5                                           deb                          

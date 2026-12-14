@@ -37,7 +37,7 @@ fonts-noto                      20201225-2build1                       deb
 fonts-noto-core                 20201225-2build1                       deb          
 fonts-noto-mono                 20201225-2build1                       deb          
 gcc                             4:15.2.0-5ubuntu1                      deb          
-gcc-14                          14.2.0-4ubuntu2~24.04.1                deb          
+gcc-14                          14.2.0-4ubuntu2~24.04.2                deb          
 gcc-15                          15.2.0-16ubuntu1                       deb          
 gcc-15-base                     15.2.0-16ubuntu1                       deb          
 gcc-15-x86-64-linux-gnu         15.2.0-16ubuntu1                       deb          
