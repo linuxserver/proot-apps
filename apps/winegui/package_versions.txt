@@ -204,9 +204,9 @@ libgnutls30t64                   3.8.3-1.1ubuntu3.6                 deb        (
 libgomp1                         14.2.0-4ubuntu2~24.04.2            deb        (+1 duplicate)  
 libgpg-error-l10n                1.47-3build2.1                     deb                        
 libgpg-error0                    1.47-3build2.1                     deb        (+1 duplicate)  
-libgphoto2-6t64                  2.5.31-2.1ubuntu1.2                deb        (+1 duplicate)  
-libgphoto2-l10n                  2.5.31-2.1ubuntu1.2                deb                        
-libgphoto2-port12t64             2.5.31-2.1ubuntu1.2                deb        (+1 duplicate)  
+libgphoto2-6t64                  2.5.31-2.1ubuntu1.3                deb        (+1 duplicate)  
+libgphoto2-l10n                  2.5.31-2.1ubuntu1.3                deb                        
+libgphoto2-port12t64             2.5.31-2.1ubuntu1.3                deb        (+1 duplicate)  
 libgpm2                          1.20.7-11                          deb        (+1 duplicate)  
 libgprofng0                      2.42-4ubuntu2.11                   deb                        
 libgraphene-1.0-0                1.10.8-3build2                     deb                        
@@ -300,9 +300,9 @@ libpam-modules-bin               1.5.3-5ubuntu5.7                   deb
 libpam-runtime                   1.5.3-5ubuntu5.7                   deb                        
 libpam-systemd                   255.4-1ubuntu8.19                  deb                        
 libpam0g                         1.5.3-5ubuntu5.7                   deb                        
-libpango-1.0-0                   1.52.1+ds-1build1                  deb        (+1 duplicate)  
-libpangocairo-1.0-0              1.52.1+ds-1build1                  deb        (+1 duplicate)  
-libpangoft2-1.0-0                1.52.1+ds-1build1                  deb        (+1 duplicate)  
+libpango-1.0-0                   1.52.1+ds-1ubuntu0.24.04.1         deb        (+1 duplicate)  
+libpangocairo-1.0-0              1.52.1+ds-1ubuntu0.24.04.1         deb        (+1 duplicate)  
+libpangoft2-1.0-0                1.52.1+ds-1ubuntu0.24.04.1         deb        (+1 duplicate)  
 libpangomm-1.4-1v5               2.46.4-1build3                     deb                        
 libpangomm-2.48-1t64             2.52.0-1build1                     deb                        
 libpcap0.8t64                    1.10.4-4.1ubuntu3.2                deb        (+1 duplicate)  
@@ -506,7 +506,7 @@ session-migration                0.3.9build1                        deb
 sgml-base                        1.31                               deb                        
 shared-mime-info                 2.4-4                              deb                        
 stdlib                           go1.22.2                           go-module                  
-sudo                             1.9.15p5-3ubuntu5.24.04.4          deb                        
+sudo                             1.9.15p5-3ubuntu5.24.04.5          deb                        
 systemd                          255.4-1ubuntu8.19                  deb                        
 systemd-dev                      255.4-1ubuntu8.19                  deb                        
 systemd-sysv                     255.4-1ubuntu8.19                  deb                        

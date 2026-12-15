@@ -380,10 +380,10 @@ libusbredirparser1t64             0.15.0-1build1                         deb
 libuuid1                          2.41.3-3ubuntu2.2                      deb          
 libv4l-0t64                       1.32.0-2ubuntu1                        deb          
 libv4lconvert0t64                 1.32.0-2ubuntu1                        deb          
-libva-drm2                        2.23.0-1ubuntu1                        deb          
-libva-wayland2                    2.23.0-1ubuntu1                        deb          
-libva-x11-2                       2.23.0-1ubuntu1                        deb          
-libva2                            2.23.0-1ubuntu1                        deb          
+libva-drm2                        2.23.0-1ubuntu1.1                      deb          
+libva-wayland2                    2.23.0-1ubuntu1.1                      deb          
+libva-x11-2                       2.23.0-1ubuntu1.1                      deb          
+libva2                            2.23.0-1ubuntu1.1                      deb          
 libvdpau1                         1.5-4                                  deb          
 libvirt-common                    12.0.0-1ubuntu5.7                      deb          
 libvirt-glib-1.0-0                5.0.0-3ubuntu1                         deb          
@@ -493,7 +493,7 @@ python3.14-minimal                3.14.4-1ubuntu0.2                      deb
 readline-common                   8.3-4                                  deb          
 rpcsvc-proto                      1.4.3-1build1                          deb          
 rust-coreutils                    0.10.0-1ubuntu2~26.04.1                deb          
-rustconn                          0.27.9-0                               deb          
+rustconn                          0.27.11-0                              deb          
 sed                               4.9-2ubuntu1                           deb          
 sensible-utils                    0.0.26build1                           deb          
 shared-mime-info                  2.4-5build3                            deb          
@@ -514,7 +514,7 @@ util-linux                        2.41.3-3ubuntu2.2                      deb
 virt-viewer                       11.0-4                                 deb          
 x11-common                        1:7.7+26ubuntu1                        deb          
 x11-xkb-utils                     7.7+9build1                            deb          
-xdg-dbus-proxy                    0.1.7-1                                deb          
+xdg-dbus-proxy                    0.1.7-1ubuntu0.1                       deb          
 xdg-utils                         1.2.1-2ubuntu2                         deb          
 xkb-data                          2.46-2                                 deb          
 xserver-common                    2:21.1.22-1ubuntu1.3                   deb          

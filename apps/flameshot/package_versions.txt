@@ -28,8 +28,8 @@ duktape-libs                    2.7.0-r4                 apk
 eudev-libs                      3.2.15-r0                apk     
 fftw-single-libs                3.3.11-r0                apk     
 file                            5.48-r0                  apk     
-flameshot                       14.0.0-r0                apk     
-flameshot-lang                  14.0.0-r0                apk     
+flameshot                       15.0.0-r0                apk     
+flameshot-lang                  15.0.0-r0                apk     
 font-noto                       2026.12.01-r0            apk     
 font-noto-common                2026.12.01-r0            apk     
 font-noto-math                  2026.12.01-r0            apk     
@@ -125,9 +125,9 @@ libxext                         1.3.7-r0                 apk
 libxfixes                       6.0.2-r0                 apk     
 libxft                          2.3.9-r0                 apk     
 libxinerama                     1.1.6-r0                 apk     
-libxkbcommon                    1.13.2-r0                apk     
-libxkbcommon-x11                1.13.2-r0                apk     
-libxml2                         2.13.9-r5                apk     
+libxkbcommon                    1.13.2-r1                apk     
+libxkbcommon-x11                1.13.2-r1                apk     
+libxml2                         2.15.4-r0                apk     
 libxmu                          1.3.1-r0                 apk     
 libxrandr                       1.5.5-r0                 apk     
 libxrender                      0.9.13-r0                apk     
@@ -139,7 +139,7 @@ libxv                           1.0.13-r0                apk
 libxvmc                         1.0.15-r0                apk     
 libxxf86vm                      1.1.7-r0                 apk     
 linux-headers                   7.3.8-r0                 apk     
-llvm23-libs                     23.1.7-r0                apk     
+llvm23-libs                     23.1.7-r1                apk     
 make                            4.4.1-r4                 apk     
 mesa                            26.3.2-r0                apk     
 mesa-dri-gallium                26.3.2-r0                apk     
