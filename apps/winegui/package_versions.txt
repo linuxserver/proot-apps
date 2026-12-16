@@ -10,9 +10,9 @@ avahi-daemon                     0.8-13ubuntu6.2                    deb
 base-files                       13ubuntu10.5                       deb                        
 base-passwd                      3.6.3build1                        deb                        
 bash                             5.2.21-2ubuntu4                    deb                        
-binutils                         2.42-4ubuntu2.11                   deb                        
-binutils-common                  2.42-4ubuntu2.11                   deb                        
-binutils-x86-64-linux-gnu        2.42-4ubuntu2.11                   deb                        
+binutils                         2.42-4ubuntu2.12                   deb                        
+binutils-common                  2.42-4ubuntu2.12                   deb                        
+binutils-x86-64-linux-gnu        2.42-4ubuntu2.12                   deb                        
 bsdutils                         1:2.39.3-9ubuntu6.7                deb                        
 ca-certificates                  20261130ubuntu0.24.04.1            deb                        
 cabextract                       1.11-2                             deb                        
@@ -61,8 +61,8 @@ gpgconf                          2.4.4-2ubuntu17.7                  deb
 gpgv                             2.4.4-2ubuntu17.7                  deb                        
 grep                             3.11-4build1                       deb                        
 gsettings-desktop-schemas        46.1-0ubuntu1                      deb                        
-gstreamer1.0-gl                  1.24.2-1ubuntu0.8                  deb                        
-gstreamer1.0-plugins-base        1.24.2-1ubuntu0.8                  deb                        
+gstreamer1.0-gl                  1.24.2-1ubuntu0.9                  deb                        
+gstreamer1.0-plugins-base        1.24.2-1ubuntu0.9                  deb                        
 gtk-update-icon-cache            3.24.41-4ubuntu1.3                 deb                        
 gzip                             1.12-1ubuntu3.2                    deb                        
 hicolor-icon-theme               0.17-2                             deb                        
@@ -104,7 +104,7 @@ libavahi-common3                 0.8-13ubuntu6.2                    deb        (
 libavahi-core7                   0.8-13ubuntu6.2                    deb                        
 libavcodec60                     7:6.1.1-3ubuntu5                   deb        (+1 duplicate)  
 libavutil58                      7:6.1.1-3ubuntu5                   deb        (+1 duplicate)  
-libbinutils                      2.42-4ubuntu2.11                   deb                        
+libbinutils                      2.42-4ubuntu2.12                   deb                        
 libblkid1                        2.39.3-9ubuntu6.7                  deb        (+1 duplicate)  
 libbrotli1                       1.1.0-2ubuntu0.1                   deb        (+1 duplicate)  
 libbsd0                          0.12.1-1build1.1                   deb        (+1 duplicate)  
@@ -130,8 +130,8 @@ libcom-err2                      1.47.0-2.4~exp1ubuntu4.1           deb        (
 libcrypt-dev                     1:4.4.36-4build1                   deb                        
 libcrypt1                        1:4.4.36-4build1                   deb        (+1 duplicate)  
 libcryptsetup12                  2:2.7.0-1ubuntu4.2                 deb                        
-libctf-nobfd0                    2.42-4ubuntu2.11                   deb                        
-libctf0                          2.42-4ubuntu2.11                   deb                        
+libctf-nobfd0                    2.42-4ubuntu2.12                   deb                        
+libctf0                          2.42-4ubuntu2.12                   deb                        
 libcups2t64                      2.4.7-1.2ubuntu7.17                deb        (+1 duplicate)  
 libcurl3t64-gnutls               8.5.0-2ubuntu10.16                 deb        (+1 duplicate)  
 libcurl4t64                      8.5.0-2ubuntu10.16                 deb        (+1 duplicate)  
@@ -208,13 +208,13 @@ libgphoto2-6t64                  2.5.31-2.1ubuntu1.3                deb        (
 libgphoto2-l10n                  2.5.31-2.1ubuntu1.3                deb                        
 libgphoto2-port12t64             2.5.31-2.1ubuntu1.3                deb        (+1 duplicate)  
 libgpm2                          1.20.7-11                          deb        (+1 duplicate)  
-libgprofng0                      2.42-4ubuntu2.11                   deb                        
+libgprofng0                      2.42-4ubuntu2.12                   deb                        
 libgraphene-1.0-0                1.10.8-3build2                     deb                        
 libgraphite2-3                   1.3.14-2ubuntu0.24.04.1            deb        (+1 duplicate)  
 libgsm1                          1.0.22-1build1                     deb        (+1 duplicate)  
 libgssapi-krb5-2                 1.20.1-6ubuntu2.12                 deb        (+1 duplicate)  
-libgstreamer-gl1.0-0             1.24.2-1ubuntu0.8                  deb                        
-libgstreamer-plugins-base1.0-0   1.24.2-1ubuntu0.8                  deb        (+1 duplicate)  
+libgstreamer-gl1.0-0             1.24.2-1ubuntu0.9                  deb                        
+libgstreamer-plugins-base1.0-0   1.24.2-1ubuntu0.9                  deb        (+1 duplicate)  
 libgstreamer1.0-0                1.24.2-1ubuntu0.2                  deb        (+1 duplicate)  
 libgtk-3-0t64                    3.24.41-4ubuntu1.3                 deb        (+1 duplicate)  
 libgtk-3-bin                     3.24.41-4ubuntu1.3                 deb                        
@@ -309,7 +309,7 @@ libpcap0.8t64                    1.10.4-4.1ubuntu3.2                deb        (
 libpci3                          1:3.10.0-2build1                   deb        (+1 duplicate)  
 libpciaccess0                    0.17-3ubuntu0.24.04.3              deb        (+1 duplicate)  
 libpcre2-8-0                     10.42-4ubuntu2.2                   deb        (+1 duplicate)  
-libperl5.38t64                   5.38.2-3.2ubuntu0.7                deb        (+1 duplicate)  
+libperl5.38t64                   5.38.2-3.2ubuntu0.8                deb        (+1 duplicate)  
 libpixman-1-0                    0.42.2-1build1                     deb        (+1 duplicate)  
 libpng16-16t64                   1.6.43-5ubuntu0.7                  deb        (+1 duplicate)  
 libpolkit-agent-1-0              124-2ubuntu1.24.04.4               deb                        
@@ -344,7 +344,7 @@ libsemanage2                     3.5-1build5                        deb
 libsensors-config                1:3.6.0-9build1                    deb                        
 libsensors5                      1:3.6.0-9build1                    deb        (+1 duplicate)  
 libsepol2                        3.5-2build1                        deb                        
-libsframe1                       2.42-4ubuntu2.11                   deb                        
+libsframe1                       2.42-4ubuntu2.12                   deb                        
 libsharpyuv0                     1.3.2-0.4build3                    deb        (+1 duplicate)  
 libshine3                        3.1.1-2build1                      deb        (+1 duplicate)  
 libsigc++-2.0-0v5                2.12.1-2                           deb                        
@@ -482,9 +482,9 @@ openssl                          3.0.13-0ubuntu3.18                 deb
 p7zip                            16.02+transitional.1               deb                        
 passwd                           1:4.13+dfsg1-4ubuntu3.2            deb                        
 pci.ids                          0.0~2024.03.31-1ubuntu0.1          deb                        
-perl                             5.38.2-3.2ubuntu0.7                deb                        
-perl-base                        5.38.2-3.2ubuntu0.7                deb                        
-perl-modules-5.38                5.38.2-3.2ubuntu0.7                deb                        
+perl                             5.38.2-3.2ubuntu0.8                deb                        
+perl-base                        5.38.2-3.2ubuntu0.8                deb                        
+perl-modules-5.38                5.38.2-3.2ubuntu0.8                deb                        
 pkexec                           124-2ubuntu1.24.04.4               deb                        
 polkitd                          124-2ubuntu1.24.04.4               deb                        
 poppler-data                     0.4.12-1                           deb                        
@@ -521,7 +521,7 @@ unzip                            6.0-28ubuntu4.1                    deb
 update-inetd                     4.53                               deb                        
 util-linux                       2.39.3-9ubuntu6.7                  deb                        
 vdpau-driver-all                 1.5-2build1                        deb                        
-wget                             1.21.4-1ubuntu4.5                  deb                        
+wget                             1.21.4-1ubuntu4.6                  deb                        
 wine-stable                      11.0.0.0~noble-1                   deb                        
 wine-stable-amd64                11.0.0.0~noble-1                   deb                        
 wine-stable-i386                 11.0.0.0~noble-1                   deb                        
