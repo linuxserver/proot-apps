@@ -92,9 +92,9 @@ libatomic1                       16-20260322-1ubuntu1.1                 deb
 libattr1                         1:2.5.2-4ubuntu0.1                     deb          
 libaudit-common                  1:4.1.2-1ubuntu0.1                     deb          
 libaudit1                        1:4.1.2-1ubuntu0.1                     deb          
-libavahi-client3                 0.8-18ubuntu1.1                        deb          
-libavahi-common-data             0.8-18ubuntu1.1                        deb          
-libavahi-common3                 0.8-18ubuntu1.1                        deb          
+libavahi-client3                 0.8-18ubuntu1.1.26.04.1                deb          
+libavahi-common-data             0.8-18ubuntu1.1.26.04.1                deb          
+libavahi-common3                 0.8-18ubuntu1.1.26.04.1                deb          
 libavc1394-0                     0.5.4-5build4                          deb          
 libavcodec62                     7:8.0.1-3ubuntu2                       deb          
 libavutil60                      7:8.0.1-3ubuntu2                       deb          
@@ -420,7 +420,7 @@ stdlib                           go1.27.3                               go-modul
 systemd                          259.9-0ubuntu0.1                       deb          
 sysvinit-utils                   3.15-5ubuntu1                          deb          
 tar                              1.35+dfsg-4ubuntu0.4                   deb          
-tracedraw                        0.61.0                                 deb          
+tracedraw                        0.61.1                                 deb          
 ubuntu-keyring                   2023.11.28.1build1                     deb          
 udev                             259.9-0ubuntu0.1                       deb          
 user-session-migration           0.5.1                                  deb          

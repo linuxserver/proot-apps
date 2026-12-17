@@ -83,9 +83,9 @@ libatspi2.0-0t64                          2.52.0-1build1                        
 libattr1                                  1:2.5.2-1ubuntu0.1                         deb     
 libaudit-common                           1:3.1.2-2.1ubuntu0.1                       deb     
 libaudit1                                 1:3.1.2-2.1ubuntu0.1                       deb     
-libavahi-client3                          0.8-13ubuntu6.2                            deb     
-libavahi-common-data                      0.8-13ubuntu6.2                            deb     
-libavahi-common3                          0.8-13ubuntu6.2                            deb     
+libavahi-client3                          0.8-13ubuntu6.3                            deb     
+libavahi-common-data                      0.8-13ubuntu6.3                            deb     
+libavahi-common3                          0.8-13ubuntu6.3                            deb     
 libavc1394-0                              0.5.4-5build3                              deb     
 libavcodec60                              7:6.1.1-3ubuntu5                           deb     
 libavdevice60                             7:6.1.1-3ubuntu5                           deb     
@@ -186,7 +186,7 @@ libgprofng0                               2.42-4ubuntu2.12                      
 libgraphite2-3                            1.3.14-2ubuntu0.24.04.1                    deb     
 libgsm1                                   1.0.22-1build1                             deb     
 libgssapi-krb5-2                          1.20.1-6ubuntu2.12                         deb     
-libgstreamer-plugins-base1.0-0            1.24.2-1ubuntu0.8                          deb     
+libgstreamer-plugins-base1.0-0            1.24.2-1ubuntu0.9                          deb     
 libgstreamer1.0-0                         1.24.2-1ubuntu0.2                          deb     
 libgudev-1.0-0                            1:238-5ubuntu1                             deb     
 libharfbuzz0b                             8.3.0-2ubuntu0.1                           deb     
@@ -285,9 +285,9 @@ libproc2-0                                2:4.0.4-4ubuntu3.3                    
 libproxy1v5                               0.5.4-4build1                              deb     
 libpsl5t64                                0.21.2-1.1build1                           deb     
 libpulse0                                 1:16.1+dfsg1-2ubuntu10.1                   deb     
-libpython3.12-minimal                     3.12.3-1ubuntu0.18                         deb     
-libpython3.12-stdlib                      3.12.3-1ubuntu0.18                         deb     
-libpython3.12t64                          3.12.3-1ubuntu0.18                         deb     
+libpython3.12-minimal                     3.12.3-1ubuntu0.19                         deb     
+libpython3.12-stdlib                      3.12.3-1ubuntu0.19                         deb     
+libpython3.12t64                          3.12.3-1ubuntu0.19                         deb     
 libqrcodegencpp1                          1.8.0-1.2build1                            deb     
 libqt6core6t64                            6.4.2+dfsg-21.1build5                      deb     
 libqt6dbus6t64                            6.4.2+dfsg-21.1build5                      deb     
@@ -460,7 +460,7 @@ libxxhash0                                0.8.2-2build1                         
 libzimg2                                  3.0.5+ds1-1build1                          deb     
 libzix-0-0                                0.4.2-2build1                              deb     
 libzmq5                                   4.3.5-1build2                              deb     
-libzstd1                                  1.5.5+dfsg2-2build1.1                      deb     
+libzstd1                                  1.5.5+dfsg2-2ubuntu0.1                     deb     
 libzvbi-common                            0.2.42-2                                   deb     
 libzvbi0t64                               0.2.42-2                                   deb     
 linux-libc-dev                            6.8.0-155.155                              deb     
@@ -501,7 +501,7 @@ shared-mime-info                          2.4-4                                 
 systemd                                   255.4-1ubuntu8.19                          deb     
 systemd-dev                               255.4-1ubuntu8.19                          deb     
 sysvinit-utils                            3.08-6ubuntu3                              deb     
-tar                                       1.35+dfsg-3ubuntu0.4                       deb     
+tar                                       1.35+dfsg-3ubuntu0.5                       deb     
 tzdata                                    2026f-0ubuntu0.24.04.1                     deb     
 ubuntu-keyring                            2023.11.28.1                               deb     
 udev                                      255.4-1ubuntu8.19                          deb     
