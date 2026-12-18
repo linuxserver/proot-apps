@@ -206,7 +206,7 @@ libgssapi-krb5-2                  1.22.1-2ubuntu4.3                      deb
 libgstreamer-gl1.0-0              1.28.2-1ubuntu0.6                      deb          
 libgstreamer-plugins-base1.0-0    1.28.2-1ubuntu0.6                      deb          
 libgstreamer-plugins-extra1.0-0   1.28.2-1ubuntu1.3                      deb          
-libgstreamer1.0-0                 1.28.2-1ubuntu0.1                      deb          
+libgstreamer1.0-0                 1.28.2-1ubuntu0.2                      deb          
 libgtk-3-0t64                     3.24.52-0ubuntu1                       deb          
 libgtk-3-common                   3.24.52-0ubuntu1                       deb          
 libgtk-4-1                        4.22.4+ds-0ubuntu0.2                   deb          
@@ -241,7 +241,7 @@ libjq1                            1.8.1-4ubuntu2.2                       deb
 libjson-c5                        0.18+ds-3                              deb          
 libjson-glib-1.0-0                1.10.8+ds-2                            deb          
 libjson-glib-1.0-common           1.10.8+ds-2                            deb          
-libjxl0.11                        0.11.1-6ubuntu4.3                      deb          
+libjxl0.11                        0.11.1-6ubuntu4.4                      deb          
 libk5crypto3                      1.22.1-2ubuntu4.3                      deb          
 libkeyutils1                      1.6.3-6ubuntu3                         deb          
 libkmod2                          34.2-2ubuntu2                          deb          

@@ -527,7 +527,7 @@ libzstd1                              1.5.7+dfsg-1                          deb
 libzvbi-common                        0.2.44-1                              deb                            
 libzvbi0t64                           0.2.44-1                              deb                            
 linux                                 UNKNOWN                               java-archive                   
-linux-libc-dev                        6.12.121-1                            deb                            
+linux-libc-dev                        6.12.122-1                            deb                            
 locales-all                           2.41-12+deb13u6                       deb                            
 log                                   10.0.0                                npm                            
 logging                               UNKNOWN                               java-archive  (+5 duplicates)  
@@ -573,7 +573,7 @@ netty-codec-compression               4.2.18.Final                          java
 netty-codec-protobuf                  4.2.18.Final                          java-archive                   
 objective-c                           10.0.0                                npm                            
 ocl-icd-libopencl1                    2.3.3-1                               deb                            
-openjdk                               25.0.5.1+1-b635.102                   binary                         
+openjdk                               25.0.5.1+1-b635.117                   binary                         
 openssh-client                        1:10.0p1-7+deb13u4                    deb                            
 openssl                               3.5.10-1~deb13u1                      deb                            
 openssl-provider-legacy               3.5.10-1~deb13u1                      deb                            
@@ -697,4 +697,4 @@ xserver-xorg-video-radeon             1:22.0.0-1                            deb
 xz                                    1.12                                  java-archive                   
 yaml                                  10.0.0                                npm                            
 zlib1g                                1:1.3.dfsg+really1.3.1-1+deb13u1      deb                            
-goland                          2026.3.1                              upstream
+goland                          2026.3.2                              upstream

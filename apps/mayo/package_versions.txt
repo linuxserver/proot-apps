@@ -165,8 +165,8 @@ libgbm1                             25.2.8-0ubuntu0.24.04.5             deb
 libgcc-13-dev                       13.3.0-6ubuntu2~24.04.2             deb                     
 libgcc-s1                           14.2.0-4ubuntu2~24.04.2             deb                     
 libgcrypt20                         1.10.3-2ubuntu0.2                   deb                     
-libgdk-pixbuf-2.0-0                 2.42.10+dfsg-3ubuntu3.3             deb                     
-libgdk-pixbuf2.0-common             2.42.10+dfsg-3ubuntu3.3             deb                     
+libgdk-pixbuf-2.0-0                 2.42.10+dfsg-3ubuntu3.4             deb                     
+libgdk-pixbuf2.0-common             2.42.10+dfsg-3ubuntu3.4             deb                     
 libgirepository-1.0-1               1.80.1-1                            deb                     
 libgl1                              1.7.0-1build1                       deb                     
 libgl1-mesa-dri                     25.2.8-0ubuntu0.24.04.5             deb                     

@@ -169,7 +169,7 @@ harfbuzz-subset                           15.1.0-r0                apk
 heck                                      0.5.0                    rust-crate                  
 hicolor-icon-theme                        0.18-r0                  apk                         
 html2text                                 2025.4.15                python                      
-html5-parser                              0.5.0                    python                      
+html5-parser                              0.5.1                    python                      
 html5lib                                  1.1                      python                      
 hwdata-pci                                0.414-r0                 apk                         
 hyphen                                    2.8.8-r3                 apk                         
@@ -299,6 +299,7 @@ libwmflite                                0.2.15-r0                apk
 libx11                                    1.8.14-r0                apk                         
 libxau                                    1.0.12-r0                apk                         
 libxcb                                    1.17.0-r2                apk                         
+libxcomposite                             0.4.7-r0                 apk                         
 libxcursor                                1.2.3-r0                 apk                         
 libxdamage                                1.1.7-r0                 apk                         
 libxdmcp                                  1.1.5-r1                 apk                         
@@ -308,6 +309,7 @@ libxft                                    2.3.9-r0                 apk
 libxinerama                               1.1.6-r0                 apk                         
 libxkbcommon                              1.13.2-r1                apk                         
 libxkbcommon-x11                          1.13.2-r1                apk                         
+libxkbfile                                1.2.0-r0                 apk                         
 libxml2                                   2.15.4-r0                apk                         
 libxmu                                    1.3.1-r0                 apk                         
 libxrandr                                 1.5.5-r0                 apk                         
@@ -380,6 +382,7 @@ once_cell                                 1.21.3                   rust-crate
 once_cell                                 1.21.4                   rust-crate                  
 oniguruma                                 6.9.10-r0                apk                         
 onnxruntime                               1.30.0-r0                apk                         
+openh264                                  2.6.0-r0                 apk                         
 openjpeg                                  2.5.4-r2                 apk                         
 optipng                                   7.9.1-r1                 apk                         
 opus                                      1.6.1-r0                 apk                         
@@ -430,8 +433,8 @@ py3-fonttools                             4.60.1-r1                apk
 py3-fonttools-pyc                         4.60.1-r1                apk                         
 py3-html2text                             2025.4.15-r1             apk                         
 py3-html2text-pyc                         2025.4.15-r1             apk                         
-py3-html5-parser                          0.5.0-r1                 apk                         
-py3-html5-parser-pyc                      0.5.0-r1                 apk                         
+py3-html5-parser                          0.5.1-r0                 apk                         
+py3-html5-parser-pyc                      0.5.1-r0                 apk                         
 py3-html5lib                              1.1-r8                   apk                         
 py3-html5lib-pyc                          1.1-r8                   apk                         
 py3-ifaddr                                0.2.0-r5                 apk                         
@@ -510,7 +513,7 @@ qt6-qtserialport                          6.12.1-r0                apk
 qt6-qtsvg                                 6.12.1-r0                apk                         
 qt6-qttools-libs                          6.12.1-r0                apk                         
 qt6-qtwebchannel                          6.12.1-r0                apk                         
-qt6-qtwebengine                           6.140.0-r8               apk                         
+qt6-qtwebengine                           6.140.1-r0               apk                         
 qt6-qtwebsockets-libs                     6.12.1-r0                apk                         
 quote                                     1.0.40                   rust-crate                  
 rand                                      0.9.1                    rust-crate                  
