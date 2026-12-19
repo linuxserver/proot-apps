@@ -1,4 +1,6 @@
 What's new in this Version:
 
-* The xdg-open wrapper in the base images shell quotes its arguments before relaying them to the host, so URLs containing & are no longer cut short, file paths with spaces stay intact, and shell syntax in a link is no longer run on the host
-* Signal is installed from the signed Signal apt repository instead of a directly downloaded package
+* When a streaming download fails, proot-apps falls back to downloading the layer archive to a local file with resume and retries, refreshing auth tokens on 401 and verifying the SHA-256 digest when available before extracting
+* New PA_DEFAULT_REPO_FULL environment variable to override the default repo with an arbitrary OCI registry and repository path at any nesting depth using standard Bearer token discovery or anonymous access, leaving PA_DEFAULT_REPO unchanged
+* New app: GoLand
+* Ingest proot-next [0.3.12](https://github.com/selkies-project/proot-next/releases/tag/0.3.12): restricts guest access to the supervisor's `/proc/<pid>/mem`, tightens shim and bind mount placeholder permissions (`0700`/`0600`), restricts loader aliases to absolute paths without `..`, fixes `ENOENT` under plain `-r <rootfs>` in guest-stub mode, reports guest paths in trampoline exec failure messages, restores `0755` on intermediate bind mount directories, and updates serde_json to 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650)

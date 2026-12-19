@@ -406,4 +406,12 @@ Short names like `firefox` are tags of `ghcr.io/linuxserver/proot-apps`. To make
 -e PA_DEFAULT_REPO=registry.example/it/proot-apps
 ```
 
-`proot-apps install kind` then installs `registry.example/it/proot-apps:kind`, and the gui app looks for its installed apps under that image. A desktop entry that still runs the image the app was built as, `ghcr.io/<owner>/<repo>:kind`, starts the app of the same name from `PA_DEFAULT_REPO` when that image is not installed. Apps are only fetched from ghcr.io and Docker Hub, so an image of any other registry is installed from a local repo.
+`proot-apps install kind` then installs `registry.example/it/proot-apps:kind`, and the gui app looks for its installed apps under that image. A desktop entry that still runs the image the app was built as, `ghcr.io/<owner>/<repo>:kind`, starts the app of the same name from `PA_DEFAULT_REPO` when that image is not installed. With `PA_DEFAULT_REPO`, apps are only fetched from ghcr.io and Docker Hub, so an image of any other registry is installed from a local repo.
+
+To fetch directly from an arbitrary OCI-compatible registry with any repository nesting depth without changing `PA_DEFAULT_REPO`, set `PA_DEFAULT_REPO_FULL` instead:
+
+```
+-e PA_DEFAULT_REPO_FULL=registry.example/org/team/proot-apps
+```
+
+When set, `PA_DEFAULT_REPO_FULL` takes precedence over `PA_DEFAULT_REPO` in both `proot-apps` and the gui app, resolves short app names as tags on that repository, and authenticates via the registry's `Www-Authenticate: Bearer` challenge (or anonymously if no challenge is returned).
