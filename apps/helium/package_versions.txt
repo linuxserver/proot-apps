@@ -46,7 +46,7 @@ gcc-x86-64-linux-gnu            4:14.2.0-1                            deb
 grep                            3.11-4                                deb     
 gsettings-desktop-schemas       48.0-1                                deb     
 gzip                            1.13-1+deb13u1                        deb     
-helium-bin                      0.23.3.1-1                            deb     
+helium-bin                      0.23.4.1-1                            deb     
 hostname                        3.25                                  deb     
 i965-va-driver-shaders          2.4.1-2                               deb     
 init-system-helpers             1.69~deb13u1                          deb     
@@ -242,7 +242,7 @@ libswresample5                  7:7.1.6-0+deb13u1                     deb
 libsystemd-shared               257.13-1~deb13u1                      deb     
 libsystemd0                     257.13-1~deb13u1                      deb     
 libtasn1-6                      4.20.0-2+deb13u1                      deb     
-libtdb1                         2:1.4.13+samba4.22.11+dfsg-0+deb13u2  deb     
+libtdb1                         2:1.4.13+samba4.22.11+dfsg-0+deb13u3  deb     
 libthai-data                    0.1.29-2                              deb     
 libthai0                        0.1.29-2+b1                           deb     
 libtheoradec1                   1.2.0~alpha1+dfsg-6                   deb     

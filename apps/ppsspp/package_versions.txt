@@ -359,8 +359,8 @@ openssl                         3.5.5-1ubuntu3.8                       deb
 openssl-provider-legacy         3.5.5-1ubuntu3.8                       deb          
 passwd                          1:4.17.4-2ubuntu3                      deb          
 perl-base                       5.40.1-7ubuntu0.4                      deb          
-ppsspp                          2.0-1~26.04~ppa5                       deb          
-ppsspp-common                   2.0-1~26.04~ppa5                       deb          
+ppsspp                          2.0.1-1~26.04~ppa1                     deb          
+ppsspp-common                   2.0.1-1~26.04~ppa1                     deb          
 procps                          2:4.0.4-9ubuntu1                       deb          
 pulseaudio                      1:17.0+dfsg1-2ubuntu4                  deb          
 pulseaudio-utils                1:17.0+dfsg1-2ubuntu4                  deb          

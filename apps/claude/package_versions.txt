@@ -12,7 +12,7 @@ binutils-x86-64-linux-gnu               2.44-3                                de
 bsdutils                                1:2.41.5-0+deb13u1                    deb                        
 bubblewrap                              0.12.0-1~deb13u1                      deb                        
 ca-certificates                         20250419+deb13u1                      deb                        
-claude-desktop                          19.39161.1                            deb                        
+claude-desktop                          19.39161.4                            deb                        
 coreutils                               9.7-3                                 deb                        
 coworkd                                 UNKNOWN                               go-module                  
 cpp                                     4:14.2.0-1                            deb                        
@@ -353,7 +353,7 @@ libsystemd-shared                       257.13-1~deb13u1                      de
 libsystemd0                             257.13-1~deb13u1                      deb                        
 libtag2                                 2.0.2-2                               deb                        
 libtasn1-6                              4.20.0-2+deb13u1                      deb                        
-libtdb1                                 2:1.4.13+samba4.22.11+dfsg-0+deb13u2  deb                        
+libtdb1                                 2:1.4.13+samba4.22.11+dfsg-0+deb13u3  deb                        
 libthai-data                            0.1.29-2                              deb                        
 libthai0                                0.1.29-2+b1                           deb                        
 libtheora0                              1.2.0~alpha1+dfsg-6                   deb                        

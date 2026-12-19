@@ -159,7 +159,7 @@ libgsm1                                   1.0.22-1build1                     deb
 libgssapi-krb5-2                          1.20.1-6ubuntu2.12                 deb     
 libgstreamer-gl1.0-0                      1.24.2-1ubuntu0.9                  deb     
 libgstreamer-plugins-base1.0-0            1.24.2-1ubuntu0.9                  deb     
-libgstreamer1.0-0                         1.24.2-1ubuntu0.2                  deb     
+libgstreamer1.0-0                         1.24.2-1ubuntu0.3                  deb     
 libgudev-1.0-0                            1:238-5ubuntu1                     deb     
 libharfbuzz0b                             8.3.0-2ubuntu0.1                   deb     
 libhogweed6t64                            3.9.1-2.2build1.1                  deb     
