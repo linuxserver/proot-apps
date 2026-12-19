@@ -39,7 +39,7 @@ class MainWindow(Gtk.ApplicationWindow):
     self.repo = 'linuxserver/proot-apps'
     self.metaUrl = 'https://raw.githubusercontent.com/' + self.repo + '/master/metadata/'
     self.searchEntry = ''
-    self.defaultRepo = os.environ.get('PA_DEFAULT_REPO', 'ghcr.io/' + self.repo).rstrip('/')
+    self.defaultRepo = (os.environ.get('PA_DEFAULT_REPO_FULL') or os.environ.get('PA_DEFAULT_REPO') or 'ghcr.io/' + self.repo).rstrip('/')
     self.appData = None
     self.logos = {}
     self.css = Gtk.CssProvider()

@@ -3,7 +3,7 @@
 TYPE=$1
 DEFAULT_GH_USER=REPLACE_USER
 DEFAULT_GH_REPO=REPLACE_REPO
-DEFAULT_REPO=${PA_DEFAULT_REPO:-ghcr.io/${DEFAULT_GH_USER}/${DEFAULT_GH_REPO}}
+DEFAULT_REPO=${PA_DEFAULT_REPO_FULL:-${PA_DEFAULT_REPO:-ghcr.io/${DEFAULT_GH_USER}/${DEFAULT_GH_REPO}}}
 DEFAULT_REPO=${DEFAULT_REPO%/}
 
 if [[ ! -z ${LOCALREPO+x} ]] && [[ ! -z ${PA_REPO_FOLDER+x} ]]; then
@@ -34,11 +34,15 @@ app_present() {
 
 # Get sha for image to download
 get_blob_sha() {
+  local auth_header=()
+  if [[ -n "${1}" ]]; then
+    auth_header=(--header "Authorization: Bearer ${1}")
+  fi
   MULTIDIGEST=$(curl -s -f --retry 3 --retry-max-time 20 --retry-connrefused \
     --location \
     --header "Accept: application/vnd.docker.distribution.manifest.v2+json" \
     --header "Accept: application/vnd.oci.image.index.v1+json" \
-    --header "Authorization: Bearer ${1}" \
+    "${auth_header[@]}" \
     --user-agent "${UA}" \
     "${2}/${3}")
   if $HOME/.local/bin/jq -e '.layers // empty' <<< "${MULTIDIGEST}" >/dev/null 2>&1; then
@@ -64,7 +68,7 @@ get_blob_sha() {
       --location \
       --header "Accept: application/vnd.docker.distribution.manifest.v2+json" \
       --header "Accept: application/vnd.oci.image.manifest.v1+json" \
-      --header "Authorization: Bearer ${1}" \
+      "${auth_header[@]}" \
       --user-agent "${UA}" \
       "${2}/${MULTIDIGEST}"); then
       $HOME/.local/bin/jq -r '.layers[0].digest' <<< "${DIGEST}";
@@ -103,34 +107,192 @@ localize_desktop_files() {
   done
 }
 
+# Fetch bearer token from OCI auth challenge
+oci_fetch_token() {
+  local challenge realm service scope
+  local auth_args=()
+  TOKEN=""
+  challenge=$(curl -s --retry 3 --retry-max-time 20 --retry-connrefused \
+    --location \
+    --header "Accept: application/vnd.docker.distribution.manifest.v2+json" \
+    --header "Accept: application/vnd.oci.image.index.v1+json" \
+    --user-agent "${UA}" \
+    -D - -o /dev/null \
+    "${MANIFEST_URL}/${TAG}" \
+    | tr -d '\r' | grep -i '^www-authenticate:' | tail -n1)
+  [[ "${challenge}" =~ [Bb]earer[[:space:]] ]] || return 0
+  realm=$(sed -n 's/.*realm="\([^"]*\)".*/\1/p' <<< "${challenge}")
+  service=$(sed -n 's/.*service="\([^"]*\)".*/\1/p' <<< "${challenge}")
+  scope=$(sed -n 's/.*scope="\([^"]*\)".*/\1/p' <<< "${challenge}")
+  [[ -n "${realm}" ]] || return 0
+  [[ -n "${service}" ]] && auth_args+=(--data-urlencode "service=${service}")
+  auth_args+=(--data-urlencode "scope=${scope:-repository:${ENDPOINT}:pull}")
+  TOKEN=$(curl -s -f --retry 3 --retry-max-time 20 --retry-connrefused \
+    --get "${auth_args[@]}" "${realm}" |
+    $HOME/.local/bin/jq -r '.token // .access_token // empty')
+}
+
 # Get registry endpoint and auth
 registry_setup() {
   IMAGE=$1
-  # Determine endpoints and auth
-  case "${IMAGE}" in
-    ghcr.io/* )
-    GHIMAGE=$(echo ${IMAGE} | sed 's|ghcr.io/||g')
-    ENDPOINT="${GHIMAGE%%:*}"
-    USERNAME="${GHIMAGE%%/*}"
-    TAG="${GHIMAGE#*:}"
-    REGISTRY="ghcr.io"
-    AUTH_URL="https://ghcr.io/token?scope=repository%3A${ENDPOINT}%3Apull"
-    ;;
-  * )
-    ENDPOINT="${IMAGE%%:*}"
-    USERNAME="${IMAGE%%/*}"
-    TAG="${IMAGE#*:}"
-    REGISTRY="registry-1.docker.io"
-    AUTH_URL="https://auth.docker.io/token?service=registry.docker.io&scope=repository:${ENDPOINT}:pull"
-    ;;
-  esac
-  MANIFEST_URL="https://${REGISTRY}/v2/${ENDPOINT}/manifests"
-  BLOB_URL="https://${REGISTRY}/v2/${ENDPOINT}/blobs/"
-  TOKEN="$( 
-    curl -s -f --retry 3 --retry-max-time 20 --retry-connrefused \
-      "${AUTH_URL}" |
-      $HOME/.local/bin/jq -r '.token'
-  )"
+  AUTH_HEADER=()
+  TOKEN=""
+  if [[ -n ${PA_DEFAULT_REPO_FULL-} ]] && [[ "${IMAGE}" == "${PA_DEFAULT_REPO_FULL%/}:"* ]]; then
+    local repo="${IMAGE%:*}"
+    TAG="${IMAGE##*:}"
+    REGISTRY="${repo%%/*}"
+    ENDPOINT="${repo#*/}"
+    USERNAME="${ENDPOINT%%/*}"
+    MANIFEST_URL="https://${REGISTRY}/v2/${ENDPOINT}/manifests"
+    BLOB_URL="https://${REGISTRY}/v2/${ENDPOINT}/blobs/"
+    oci_fetch_token
+  else
+    # Determine endpoints and auth
+    case "${IMAGE}" in
+      ghcr.io/* )
+      GHIMAGE=$(echo ${IMAGE} | sed 's|ghcr.io/||g')
+      ENDPOINT="${GHIMAGE%%:*}"
+      USERNAME="${GHIMAGE%%/*}"
+      TAG="${GHIMAGE#*:}"
+      REGISTRY="ghcr.io"
+      AUTH_URL="https://ghcr.io/token?scope=repository%3A${ENDPOINT}%3Apull"
+      ;;
+    * )
+      ENDPOINT="${IMAGE%%:*}"
+      USERNAME="${IMAGE%%/*}"
+      TAG="${IMAGE#*:}"
+      REGISTRY="registry-1.docker.io"
+      AUTH_URL="https://auth.docker.io/token?service=registry.docker.io&scope=repository:${ENDPOINT}:pull"
+      ;;
+    esac
+    MANIFEST_URL="https://${REGISTRY}/v2/${ENDPOINT}/manifests"
+    BLOB_URL="https://${REGISTRY}/v2/${ENDPOINT}/blobs/"
+    TOKEN="$( 
+      curl -s -f --retry 3 --retry-max-time 20 --retry-connrefused \
+        "${AUTH_URL}" |
+        $HOME/.local/bin/jq -r '.token'
+    )"
+  fi
+  if [[ -n "${TOKEN}" ]]; then
+    AUTH_HEADER=(--header "Authorization: Bearer ${TOKEN}")
+  fi
+}
+
+# Download layer archive with resume
+dl_archive() {
+  local archive="$1"
+  local max_attempts=50
+  local max_stalls=5
+  local attempt=0
+  local stalls=0
+  local delay=2
+  local token_refreshed=0
+  local prev_size=0
+  local new_size=0
+  local curl_rc=0
+  local http_code=""
+  local expected_sha=""
+  local actual_sha=""
+
+  if [[ "${SHALAYER}" == sha256:* ]]; then
+    expected_sha="${SHALAYER#sha256:}"
+  fi
+
+  verify_archive_sha() {
+    if [[ -n "${expected_sha}" ]] && command -v sha256sum >/dev/null 2>&1; then
+      actual_sha=$(sha256sum "${archive}" | awk '{print $1}')
+      [[ "${actual_sha}" == "${expected_sha}" ]]
+      return $?
+    fi
+    return 0
+  }
+
+  while [[ ${attempt} -lt ${max_attempts} ]]; do
+    attempt=$((attempt + 1))
+    prev_size=$(stat -c %s "${archive}" 2>/dev/null || echo 0)
+    http_code=$(curl -f -C - "${PROGRESS[@]}" \
+      --location \
+      "${AUTH_HEADER[@]}" \
+      --user-agent "${UA}" \
+      --write-out "%{http_code}" \
+      -o "${archive}" \
+      "${BLOB_URL}${SHALAYER}")
+    curl_rc=$?
+
+    if [[ ${curl_rc} -eq 0 ]]; then
+      if ! verify_archive_sha; then
+        echo "Checksum mismatch for ${IMAGE} (expected ${expected_sha}, got ${actual_sha})"
+        rm -f "${archive}"
+        return 1
+      fi
+      return 0
+    fi
+
+    new_size=$(stat -c %s "${archive}" 2>/dev/null || echo 0)
+    if [[ ${new_size} -gt ${prev_size} ]]; then
+      stalls=0
+      delay=2
+      token_refreshed=0
+    else
+      stalls=$((stalls + 1))
+    fi
+
+    if [[ ${curl_rc} -eq 33 ]]; then
+      if [[ ${stalls} -ge ${max_stalls} ]]; then
+        return 1
+      fi
+      echo "Server does not support resume, restarting download of ${IMAGE}"
+      rm -f "${archive}"
+      sleep "${delay}"
+      continue
+    fi
+    if [[ ${curl_rc} -eq 22 ]] && [[ "${http_code}" == "416" ]]; then
+      if [[ -n "${expected_sha}" ]] && command -v sha256sum >/dev/null 2>&1 && verify_archive_sha; then
+        return 0
+      fi
+      if [[ ${stalls} -ge ${max_stalls} ]]; then
+        return 1
+      fi
+      rm -f "${archive}"
+      sleep "${delay}"
+      continue
+    fi
+
+    if [[ ${curl_rc} -eq 22 ]] && [[ "${http_code}" == "401" ]]; then
+      if [[ ${token_refreshed} -eq 0 ]]; then
+        token_refreshed=1
+        echo "Auth token expired while downloading ${IMAGE}, refreshing"
+        registry_setup "${IMAGE}"
+        if [[ -z "${TOKEN}" ]] || [[ "${TOKEN}" == "null" ]]; then
+          return 1
+        fi
+        continue
+      fi
+      return 1
+    fi
+
+    case "${curl_rc}" in
+      6|7|18|28|35|52|55|56|92|95) ;;
+      22)
+        case "${http_code}" in
+          408|429|500|502|503|504) ;;
+          *) return 1 ;;
+        esac
+        ;;
+      *) return 1 ;;
+    esac
+
+    if [[ ${stalls} -ge ${max_stalls} ]]; then
+      return 1
+    fi
+    echo "Download interrupted (curl ${curl_rc}${http_code:+, http ${http_code}}), resuming ${IMAGE} (attempt ${attempt}/${max_attempts})"
+    sleep "${delay}"
+    if [[ ${stalls} -gt 0 ]] && [[ ${delay} -lt 16 ]]; then
+      delay=$((delay * 2))
+    fi
+  done
+
+  return 1
 }
 
 # Download layer
@@ -185,23 +347,33 @@ function dl_layer() {
       "${ROOT_DIR}/${IMAGE_FOLDER}/"
   else
     if [[ ! -z ${LOCALREPO+x} ]] && [[ ! -z ${PA_REPO_FOLDER+x} ]]; then
-      curl -f --retry 3 --retry-max-time 20 "${PROGRESS[@]}" \
-        -o ${ROOT_DIR}/${IMAGE_FOLDER}/app.tar.gz \
-        --location \
-        --header "Authorization: Bearer ${TOKEN}" \
-        --user-agent "${UA}" \
-        "${BLOB_URL}${SHALAYER}" 
+      if ! dl_archive "${ROOT_DIR}/${IMAGE_FOLDER}/app.tar.gz"; then
+        echo "Error downloading ${IMAGE}"
+        cleanup
+      fi
     else
       curl -f --retry 3 --retry-max-time 20 "${PROGRESS[@]}" \
         --location \
-        --header "Authorization: Bearer ${TOKEN}" \
+        "${AUTH_HEADER[@]}" \
         --user-agent "${UA}" \
         "${BLOB_URL}${SHALAYER}" \
         | tar -xzf - -C "${ROOT_DIR}/${IMAGE_FOLDER}/"
-    fi
-    if [[ $? -ne 0 ]]; then
-      echo "Error downloading ${IMAGE}"
-      cleanup
+      PIPE_STATUS=("${PIPESTATUS[@]}")
+      if [[ ${PIPE_STATUS[0]} -ne 0 ]] || [[ ${PIPE_STATUS[1]} -ne 0 ]]; then
+        echo "Streaming download failed, falling back to resumable download for ${IMAGE}"
+        rm -Rf "${ROOT_DIR}/${IMAGE_FOLDER}"
+        mkdir -p "${ROOT_DIR}/${IMAGE_FOLDER}"
+        touch "${ROOT_DIR}/${IMAGE_FOLDER}/DOWNLOADING"
+        if ! dl_archive "${ROOT_DIR}/${IMAGE_FOLDER}/app.tar.gz"; then
+          echo "Error downloading ${IMAGE}"
+          cleanup
+        fi
+        if ! tar -xzf "${ROOT_DIR}/${IMAGE_FOLDER}/app.tar.gz" -C "${ROOT_DIR}/${IMAGE_FOLDER}/"; then
+          echo "Error extracting ${IMAGE}"
+          cleanup
+        fi
+        rm -f "${ROOT_DIR}/${IMAGE_FOLDER}/app.tar.gz"
+      fi
     fi
   fi
   # Tag image
@@ -584,7 +756,7 @@ if [ "${TYPE}" == "run" ]; then
     exit 1
   fi
   IMAGE_FOLDER=$(echo "${IMAGE}"| sed 's|/|_|g'| sed 's|:|_|g')
-  if [ ! -d "$ROOT_DIR/${IMAGE_FOLDER}/" ] && [[ ! -z ${PA_DEFAULT_REPO+x} ]]; then
+  if [ ! -d "$ROOT_DIR/${IMAGE_FOLDER}/" ] && ([[ ! -z ${PA_DEFAULT_REPO+x} ]] || [[ -n ${PA_DEFAULT_REPO_FULL-} ]]); then
     DEFAULT_FOLDER=$(echo "${DEFAULT_REPO}:${IMAGE##*:}"| sed 's|/|_|g'| sed 's|:|_|g')
     if [ -d "$ROOT_DIR/${DEFAULT_FOLDER}/" ]; then
       IMAGE_FOLDER=${DEFAULT_FOLDER}
@@ -867,7 +1039,7 @@ completion_apps() {
     completion_folders "${PA_REPO_FOLDER}"
     return 0
   fi
-  if [[ ! -z ${PA_DEFAULT_REPO+x} ]]; then
+  if [[ ! -z ${PA_DEFAULT_REPO+x} ]] || [[ -n ${PA_DEFAULT_REPO_FULL-} ]]; then
     return 1
   fi
   CACHE_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/proot-apps"
