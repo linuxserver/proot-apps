@@ -112,7 +112,7 @@ csv                              1.4.0                                          
 csv-core                         0.1.13                                                   rust-crate    
 ctrlc                            3.5.2                                                    rust-crate    
 ctutils                          0.4.2                                                    rust-crate    
-curl                             8.18.0-1ubuntu2.8                                        deb           
+curl                             8.18.0-1ubuntu2.9                                        deb           
 dash                             0.5.12-12ubuntu3                                         deb           
 data-encoding                    2.11.1                                                   rust-crate    
 dbus-bin                         1.16.2-2ubuntu4.1                                        deb           
@@ -296,9 +296,9 @@ libatspi2.0-0t64                 2.60.4-0ubuntu0.1                              
 libattr1                         1:2.5.2-4ubuntu0.1                                       deb           
 libaudit-common                  1:4.1.2-1ubuntu0.1                                       deb           
 libaudit1                        1:4.1.2-1ubuntu0.1                                       deb           
-libavahi-client3                 0.8-18ubuntu1.1                                          deb           
-libavahi-common-data             0.8-18ubuntu1.1                                          deb           
-libavahi-common3                 0.8-18ubuntu1.1                                          deb           
+libavahi-client3                 0.8-18ubuntu1.1.26.04.1                                  deb           
+libavahi-common-data             0.8-18ubuntu1.1.26.04.1                                  deb           
+libavahi-common3                 0.8-18ubuntu1.1.26.04.1                                  deb           
 libavc1394-0                     0.5.4-5build4                                            deb           
 libavcodec62                     7:8.0.1-3ubuntu2                                         deb           
 libavutil60                      7:8.0.1-3ubuntu2                                         deb           
@@ -328,8 +328,8 @@ libcrypt1                        1:4.5.1-1                                      
 libctf-nobfd0                    2.46-3ubuntu2.2                                          deb           
 libctf0                          2.46-3ubuntu2.2                                          deb           
 libcups2t64                      2.4.16-1ubuntu1.6                                        deb           
-libcurl3t64-gnutls               8.18.0-1ubuntu2.8                                        deb           
-libcurl4t64                      8.18.0-1ubuntu2.8                                        deb           
+libcurl3t64-gnutls               8.18.0-1ubuntu2.9                                        deb           
+libcurl4t64                      8.18.0-1ubuntu2.9                                        deb           
 libdatrie1                       0.2.14-1                                                 deb           
 libdav1d7                        1.5.3-1                                                  deb           
 libdb5.3t64                      5.3.28+dfsg2-10ubuntu1                                   deb           
@@ -386,7 +386,7 @@ libgsm1                          1.0.23-2                                       
 libgssapi-krb5-2                 1.22.1-2ubuntu4.3                                        deb           
 libgstreamer-gl1.0-0             1.28.2-1ubuntu0.6                                        deb           
 libgstreamer-plugins-base1.0-0   1.28.2-1ubuntu0.6                                        deb           
-libgstreamer1.0-0                1.28.2-1ubuntu0.1                                        deb           
+libgstreamer1.0-0                1.28.2-1ubuntu0.2                                        deb           
 libgtk-3-0t64                    3.24.52-0ubuntu1                                         deb           
 libgtk-3-common                  3.24.52-0ubuntu1                                         deb           
 libgudev-1.0-0                   1:238-7build1                                            deb           
@@ -415,7 +415,7 @@ libjq1                           1.8.1-4ubuntu2.2                               
 libjson-c5                       0.18+ds-3                                                deb           
 libjson-glib-1.0-0               1.10.8+ds-2                                              deb           
 libjson-glib-1.0-common          1.10.8+ds-2                                              deb           
-libjxl0.11                       0.11.1-6ubuntu4.3                                        deb           
+libjxl0.11                       0.11.1-6ubuntu4.4                                        deb           
 libk5crypto3                     1.22.1-2ubuntu4.3                                        deb           
 libkeyutils1                     1.6.3-6ubuntu3                                           deb           
 libkmod2                         34.2-2ubuntu2                                            deb           
@@ -507,7 +507,7 @@ libsystemd-shared                259.9-0ubuntu0.1                               
 libsystemd0                      259.9-0ubuntu0.1                                         deb           
 libtag2                          2.2.1-3                                                  deb           
 libtasn1-6                       4.21.0-2                                                 deb           
-libtdb1                          2:1.4.14+samba4.23.6+dfsg-1ubuntu2.4                     deb           
+libtdb1                          2:1.4.14+samba4.23.6+dfsg-1ubuntu2.8                     deb           
 libtext-iconv-perl               1.7-8.1                                                  deb           
 libthai-data                     0.1.30-1                                                 deb           
 libthai0                         0.1.30-1                                                 deb           

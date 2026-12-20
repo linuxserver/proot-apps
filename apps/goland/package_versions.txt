@@ -523,7 +523,7 @@ libxvmc1                              2:1.0.12-2+b3                         deb
 libxxf86vm1                           1:1.1.4-1+b4                          deb                            
 libxxhash0                            0.8.3-2                               deb                            
 libz3-4                               4.13.3-1                              deb                            
-libzstd1                              1.5.7+dfsg-1                          deb                            
+libzstd1                              1.5.7+dfsg-1+deb13u1                  deb                            
 libzvbi-common                        0.2.44-1                              deb                            
 libzvbi0t64                           0.2.44-1                              deb                            
 linux                                 UNKNOWN                               java-archive                   
@@ -532,7 +532,7 @@ locales-all                           2.41-12+deb13u6                       deb
 log                                   10.0.0                                npm                            
 logging                               UNKNOWN                               java-archive  (+5 duplicates)  
 login                                 1:4.16.0-2+really2.41.5-0+deb13u1     deb                            
-login.defs                            1:4.17.4-2                            deb                            
+login.defs                            1:4.17.5-0+deb13u1                    deb                            
 lsp4j                                 1.0.0.v20260209-1721                  java-archive                   
 lua                                   10.0.0                                npm                            
 lz4                                   1.11.3                                java-archive                   
@@ -579,7 +579,7 @@ openssl                               3.5.10-1~deb13u1                      deb
 openssl-provider-legacy               3.5.10-1~deb13u1                      deb                            
 org.eclipse.xtext.xbase.lib           2.44.0                                java-archive                   
 parser                                UNKNOWN                               java-archive                   
-passwd                                1:4.17.4-2                            deb                            
+passwd                                1:4.17.5-0+deb13u1                    deb                            
 perl                                  10.0.0                                npm                            
 perl                                  5.40.1-6+deb13u1                      deb                            
 perl-base                             5.40.1-6+deb13u1                      deb                            

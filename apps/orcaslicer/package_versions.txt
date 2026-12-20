@@ -112,7 +112,7 @@ csv                               1.4.0                                         
 csv-core                          0.1.13                                                   rust-crate                   
 ctrlc                             3.5.2                                                    rust-crate                   
 ctutils                           0.4.2                                                    rust-crate                   
-curl                              8.5.0-2ubuntu10.16                                       deb                          
+curl                              8.5.0-2ubuntu10.17                                       deb                          
 dash                              0.5.12-6ubuntu5                                          deb                          
 data-encoding                     2.11.1                                                   rust-crate                   
 dbus-bin                          1.14.10-4ubuntu4.2                                       deb                          
@@ -370,8 +370,8 @@ libcryptsetup12                   2:2.7.0-1ubuntu4.2                            
 libctf-nobfd0                     2.42-4ubuntu2.12                                         deb                          
 libctf0                           2.42-4ubuntu2.12                                         deb                          
 libcups2t64                       2.4.7-1.2ubuntu7.17                                      deb                          
-libcurl3t64-gnutls                8.5.0-2ubuntu10.16                                       deb                          
-libcurl4t64                       8.5.0-2ubuntu10.16                                       deb                          
+libcurl3t64-gnutls                8.5.0-2ubuntu10.17                                       deb                          
+libcurl4t64                       8.5.0-2ubuntu10.17                                       deb                          
 libdatrie1                        0.2.13-3build1                                           deb                          
 libdav1d7                         1.4.1-1build1                                            deb                          
 libdb5.3t64                       5.3.28+dfsg2-7                                           deb                          

@@ -519,7 +519,7 @@ libxvmc1                                                2:1.0.12-2+b3           
 libxxf86vm1                                             1:1.1.4-1+b4                                                                  deb                             
 libxxhash0                                              0.8.3-2                                                                       deb                             
 libz3-4                                                 4.13.3-1                                                                      deb                             
-libzstd1                                                1.5.7+dfsg-1                                                                  deb                             
+libzstd1                                                1.5.7+dfsg-1+deb13u1                                                          deb                             
 libzvbi-common                                          0.2.44-1                                                                      deb                             
 libzvbi0t64                                             0.2.44-1                                                                      deb                             
 licensing                                               1.0-SNAPSHOT                                                                  java-archive                    
@@ -529,7 +529,7 @@ listenablefuture                                        9999.0-empty-to-avoid-co
 locales-all                                             2.41-12+deb13u6                                                               deb                             
 log4j-api                                               2.25.5                                                                        java-archive                    
 login                                                   1:4.16.0-2+really2.41.5-0+deb13u1                                             deb                             
-login.defs                                              1:4.17.4-2                                                                    deb                             
+login.defs                                              1:4.17.5-0+deb13u1                                                            deb                             
 lucene-analyzers-common                                 5.5.5 b3441673c21c83762035dc21d3827ad16aa17b68- sarowe - 2017-10-20 08:57:36  java-archive                    
 lucene-core                                             3.6.2                                                                         java-archive                    
 lucene-core                                             5.5.5 b3441673c21c83762035dc21d3827ad16aa17b68- sarowe - 2017-10-20 08:57:09  java-archive                    
@@ -724,7 +724,7 @@ osgi.core                                               8.0.0                   
 pandora                                                 1.0-SNAPSHOT                                                                  java-archive                    
 pandora-api                                             1.4.8                                                                         java-archive                    
 pandora-core                                            1.4.8                                                                         java-archive                    
-passwd                                                  1:4.17.4-2                                                                    deb                             
+passwd                                                  1:4.17.5-0+deb13u1                                                            deb                             
 perl-base                                               5.40.1-6+deb13u1                                                              deb                             
 poi                                                     5.4.1                                                                         java-archive                    
 poi-ooxml                                               5.4.1                                                                         java-archive                    

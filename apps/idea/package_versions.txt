@@ -635,7 +635,7 @@ libxvmc1                                2:1.0.12-2+b3                           
 libxxf86vm1                             1:1.1.4-1+b4                               deb                            
 libxxhash0                              0.8.3-2                                    deb                            
 libz3-4                                 4.13.3-1                                   deb                            
-libzstd1                                1.5.7+dfsg-1                               deb                            
+libzstd1                                1.5.7+dfsg-1+deb13u1                       deb                            
 libzvbi-common                          0.2.44-1                                   deb                            
 libzvbi0t64                             0.2.44-1                                   deb                            
 linux-libc-dev                          6.12.122-1                                 deb                            
@@ -645,7 +645,7 @@ locales-all                             2.41-12+deb13u6                         
 log                                     1.0.0                                      npm                            
 logging                                 1.2                                        java-archive                   
 login                                   1:4.16.0-2+really2.41.5-0+deb13u1          deb                            
-login.defs                              1:4.17.4-2                                 deb                            
+login.defs                              1:4.17.5-0+deb13u1                         deb                            
 lombok-compiler-plugin                  2.2.20-release-333                         java-archive                   
 lombok-compiler-plugin                  UNKNOWN                                    java-archive                   
 lsp4j                                   0.21.1.v20230829-0012                      java-archive                   
@@ -756,7 +756,7 @@ parcelize-compiler                      2.2.20-release-333                      
 parcelize-compiler-plugin               UNKNOWN                                    java-archive                   
 parcelize-runtime                       2.2.20-release-333                         java-archive                   
 parser                                  UNKNOWN                                    java-archive                   
-passwd                                  1:4.17.4-2                                 deb                            
+passwd                                  1:4.17.5-0+deb13u1                         deb                            
 perl                                    1.0.0                                      npm                            
 perl                                    5.40.1-6+deb13u1                           deb                            
 perl-base                               5.40.1-6+deb13u1                           deb                            

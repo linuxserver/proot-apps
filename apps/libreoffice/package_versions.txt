@@ -138,7 +138,7 @@ juh                             UNKNOWN                  java-archive
 jurt                            UNKNOWN                  java-archive                  
 keyutils-libs                   1.6.3-r4                 apk                           
 krb5-conf                       1.0-r2                   apk                           
-krb5-libs                       1.22.4-r0                apk                           
+krb5-libs                       1.22.5-r0                apk                           
 lame-libs                       3.100-r5                 apk                           
 lang                            0.1-r2                   apk                           
 lcms2                           2.19-r0                  apk                           
