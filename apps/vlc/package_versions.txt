@@ -521,7 +521,7 @@ sqlite-libs                               3.54.1-r1                apk
 ssl_client                                1.37.0-r31               apk           
 stable_deref_trait                        1.2.0                    rust-crate    
 syn                                       2.0.102                  rust-crate    
-talloc                                    2.4.4-r1                 apk           
+talloc                                    2.6.0-r0                 apk           
 tdb-libs                                  1.4.15-r1                apk           
 terminal_size                             0.4.2                    rust-crate    
 tevent                                    0.17.1-r1                apk           
