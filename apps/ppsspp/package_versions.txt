@@ -340,7 +340,7 @@ libzip5                         1.11.4-2                               deb
 libzstd1                        1.5.7+dfsg-3                           deb          
 libzvbi-common                  0.2.44-1ubuntu2                        deb          
 libzvbi0t64                     0.2.44-1ubuntu2                        deb          
-linux-libc-dev                  7.0.0-48.48                            deb          
+linux-libc-dev                  7.0.0-56.56                            deb          
 locales-all                     2.43-2ubuntu2.8                        deb          
 login                           1:4.16.0-2+really2.41.3-3ubuntu2.2     deb          
 login.defs                      1:4.17.4-2ubuntu3                      deb          
@@ -359,8 +359,8 @@ openssl                         3.5.5-1ubuntu3.8                       deb
 openssl-provider-legacy         3.5.5-1ubuntu3.8                       deb          
 passwd                          1:4.17.4-2ubuntu3                      deb          
 perl-base                       5.40.1-7ubuntu0.4                      deb          
-ppsspp                          2.0.1-1~26.04~ppa1                     deb          
-ppsspp-common                   2.0.1-1~26.04~ppa1                     deb          
+ppsspp                          2.0.2-1~26.04~ppa1                     deb          
+ppsspp-common                   2.0.2-1~26.04~ppa1                     deb          
 procps                          2:4.0.4-9ubuntu1                       deb          
 pulseaudio                      1:17.0+dfsg1-2ubuntu4                  deb          
 pulseaudio-utils                1:17.0+dfsg1-2ubuntu4                  deb          
