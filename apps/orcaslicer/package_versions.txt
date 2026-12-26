@@ -416,7 +416,7 @@ libevent-core-2.1-7t64            2.1.12-stable-9ubuntu2.3                      
 libevent-pthreads-2.1-7t64        2.1.12-stable-9ubuntu2.3                                 deb                          
 libexif-dev                       0.6.24-1ubuntu0.24.04.1                                  deb                          
 libexif12                         0.6.24-1ubuntu0.24.04.1                                  deb                          
-libexpat1                         2.6.1-2ubuntu0.9                                         deb                          
+libexpat1                         2.6.1-2ubuntu0.10                                        deb                          
 libext2fs2t64                     1.47.0-2.4~exp1ubuntu4.1                                 deb                          
 libfaad2                          2.11.1-1build1                                           deb                          
 libfabric1                        1.17.0-3build2                                           deb                          
