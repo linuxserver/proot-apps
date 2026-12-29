@@ -207,7 +207,7 @@ libxtst                         1.2.6-r0                 apk
 libxv                           1.0.13-r0                apk           
 libxvmc                         1.0.15-r0                apk           
 libxxf86vm                      1.1.7-r0                 apk           
-linux-headers                   7.3.10-r0                apk           
+linux-headers                   7.3.11-r0                apk           
 linux-raw-sys                   0.9.4                    rust-crate    
 llvm23-libs                     23.1.8-r1                apk           
 log                             0.4.27                   rust-crate    
