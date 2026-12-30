@@ -241,7 +241,7 @@ libjq1                            1.8.1-4ubuntu2.2                       deb
 libjson-c5                        0.18+ds-3                              deb          
 libjson-glib-1.0-0                1.10.8+ds-2                            deb          
 libjson-glib-1.0-common           1.10.8+ds-2                            deb          
-libjxl0.11                        0.11.1-6ubuntu4.4                      deb          
+libjxl0.11                        0.11.1-6ubuntu4.5                      deb          
 libk5crypto3                      1.22.1-2ubuntu4.4                      deb          
 libkeyutils1                      1.6.3-6ubuntu3                         deb          
 libkmod2                          34.2-2ubuntu2                          deb          
@@ -493,7 +493,7 @@ python3.14-minimal                3.14.4-1ubuntu0.2                      deb
 readline-common                   8.3-4                                  deb          
 rpcsvc-proto                      1.4.3-1build1                          deb          
 rust-coreutils                    0.10.0-1ubuntu2~26.04.1                deb          
-rustconn                          0.30.2-0                               deb          
+rustconn                          0.31.0-0                               deb          
 sed                               4.9-2ubuntu1                           deb          
 sensible-utils                    0.0.26build1                           deb          
 shared-mime-info                  2.4-5build3                            deb          

@@ -19,7 +19,7 @@ coreutils                       8.32-4.1ubuntu1.4                        deb
 cpp                             4:11.2.0-1ubuntu1                        deb       
 cpp-11                          11.4.0-1ubuntu1~22.04.5                  deb       
 cracklib-runtime                2.9.6-3.4build4                          deb       
-curl                            7.81.0-1ubuntu1.32                       deb       
+curl                            7.81.0-1ubuntu1.33                       deb       
 dash                            0.5.11+git20210903+057cd650a4ed-3build1  deb       
 dbus                            1.12.20-2ubuntu4.3                       deb       
 dbus-python                     1.2.18                                   python    
@@ -135,11 +135,11 @@ libcom-err2                     1.46.5-2ubuntu1.2                        deb
 libcrack2                       2.9.6-3.4build4                          deb       
 libcrypt-dev                    1:4.4.27-1                               deb       
 libcrypt1                       1:4.4.27-1                               deb       
-libcryptsetup12                 2:2.4.3-1ubuntu1.3                       deb       
+libcryptsetup12                 2:2.4.3-1ubuntu1.5                       deb       
 libctf-nobfd0                   2.38-4ubuntu2.14                         deb       
 libctf0                         2.38-4ubuntu2.14                         deb       
 libcups2                        2.4.1op1-1ubuntu4.24                     deb       
-libcurl4                        7.81.0-1ubuntu1.32                       deb       
+libcurl4                        7.81.0-1ubuntu1.33                       deb       
 libdatrie1                      0.2.13-2                                 deb       
 libdb5.3                        5.3.28+dfsg1-0.8ubuntu3                  deb       
 libdbus-1-3                     1.12.20-2ubuntu4.3                       deb       

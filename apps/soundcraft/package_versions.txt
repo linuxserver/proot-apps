@@ -210,7 +210,7 @@ libjq1                           1.8.1-4ubuntu2.2                       deb
 libjson-c5                       0.18+ds-3                              deb          
 libjson-glib-1.0-0               1.10.8+ds-2                            deb          
 libjson-glib-1.0-common          1.10.8+ds-2                            deb          
-libjxl0.11                       0.11.1-6ubuntu4.4                      deb          
+libjxl0.11                       0.11.1-6ubuntu4.5                      deb          
 libk5crypto3                     1.22.1-2ubuntu4.4                      deb          
 libkeyutils1                     1.6.3-6ubuntu3                         deb          
 libkmod2                         34.2-2ubuntu2                          deb          
