@@ -96,7 +96,7 @@ libcodec2-1.2                             1.2.0-2build1                      deb
 libcom-err2                               1.47.0-2.4~exp1ubuntu4.1           deb     
 libcrypt-dev                              1:4.4.36-4build1                   deb     
 libcrypt1                                 1:4.4.36-4build1                   deb     
-libcryptsetup12                           2:2.7.0-1ubuntu4.2                 deb     
+libcryptsetup12                           2:2.7.0-1ubuntu4.4                 deb     
 libctf-nobfd0                             2.42-4ubuntu2.12                   deb     
 libctf0                                   2.42-4ubuntu2.12                   deb     
 libcurl3t64-gnutls                        8.5.0-2ubuntu10.18                 deb     
@@ -288,7 +288,7 @@ libsoup-3.0-common                        3.4.4-5ubuntu0.11                  deb
 libsoxr0                                  0.1.3-4build3                      deb     
 libspeex1                                 1.2.1-2ubuntu2.24.04.2             deb     
 libspeexdsp1                              1.2.1-1ubuntu3                     deb     
-libsqlite3-0                              3.45.1-1ubuntu2.12                 deb     
+libsqlite3-0                              3.45.1-1ubuntu2.15                 deb     
 libsrt1.5-gnutls                          1.5.3-1build2                      deb     
 libss2                                    1.47.0-2.4~exp1ubuntu4.1           deb     
 libssh-4                                  0.10.6-2ubuntu0.6                  deb     

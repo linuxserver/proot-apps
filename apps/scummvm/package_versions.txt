@@ -285,7 +285,7 @@ libspa-0.2-modules              1.6.2-1ubuntu1.3                       deb
 libspeechd2                     0.12.1-2ubuntu1                        deb          
 libspeex1                       1.2.1-3ubuntu0.26.04.1                 deb          
 libspeexdsp1                    1.2.1-3build1                          deb          
-libsqlite3-0                    3.46.1-9ubuntu0.5                      deb          
+libsqlite3-0                    3.46.1-9ubuntu0.7                      deb          
 libss2                          1.47.2-3ubuntu4                        deb          
 libssh2-1t64                    1.11.1-1ubuntu0.26.04.4                deb          
 libssl3t64                      3.5.5-1ubuntu3.8                       deb          

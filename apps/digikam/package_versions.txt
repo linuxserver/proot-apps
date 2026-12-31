@@ -386,8 +386,8 @@ mpdecimal                       4.0.1-r0                 apk
 mpfr4                           4.2.2-r0                 apk                         
 mpg123-libs                     1.33.5-r0                apk                         
 mtdev                           1.1.7-r0                 apk                         
-musl                            1.2.6-r3                 apk                         
-musl-dev                        1.2.6-r3                 apk                         
+musl                            1.2.6-r5                 apk                         
+musl-dev                        1.2.6-r5                 apk                         
 musl-locales                    0.1.0-r1                 apk                         
 musl-locales-lang               0.1.0-r1                 apk                         
 musl-obstack                    1.2.3-r2                 apk                         
@@ -485,7 +485,7 @@ sound-theme-freedesktop         0.8-r2                   apk
 soxr                            0.1.3-r7                 apk                         
 speexdsp                        1.2.1-r2                 apk                         
 spirv-tools                     1.4.341.0-r0             apk                         
-sqlite                          3.54.1-r1                apk                         
+sqlite                          3.54.1-r2                apk                         
 sqlite-libs                     3.54.1-r1                apk                         
 sratom                          0.6.20-r0                apk                         
 ssl_client                      1.37.0-r31               apk                         

@@ -353,8 +353,8 @@ mpfr4                                     4.2.2-r0                 apk
 mpg123-libs                               1.33.7-r0                apk                         
 msgpack                                   1.2.4                    python                      
 mtdev                                     1.1.7-r0                 apk                         
-musl                                      1.2.6-r7                 apk                         
-musl-dev                                  1.2.6-r7                 apk                         
+musl                                      1.2.6-r9                 apk                         
+musl-dev                                  1.2.6-r9                 apk                         
 musl-locales                              0.1.0-r1                 apk                         
 musl-locales-lang                         0.1.0-r1                 apk                         
 musl-utils                                1.2.6-r6                 apk                         
@@ -541,7 +541,7 @@ speech-dispatcher-lang                    0.12.1-r6                apk
 speech-dispatcher-pyc                     0.12.1-r6                apk                         
 speexdsp                                  1.2.1-r2                 apk                         
 spirv-tools                               1.4.372.0-r0             apk                         
-sqlite-libs                               3.55.0-r0                apk                         
+sqlite-libs                               3.55.0-r1                apk                         
 ssl_client                                1.38.0-r8                apk                         
 stable_deref_trait                        1.2.0                    rust-crate                  
 syn                                       2.0.102                  rust-crate                  
