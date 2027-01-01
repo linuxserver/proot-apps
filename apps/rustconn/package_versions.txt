@@ -366,8 +366,8 @@ libtheoradec2                     1.2.0+dfsg-6                           deb
 libtheoraenc2                     1.2.0+dfsg-6                           deb          
 libtiff6                          4.7.0-3ubuntu5.2                       deb          
 libtinfo6                         6.6+20251231-1                         deb          
-libtirpc-common                   1.3.7-0.1                              deb          
-libtirpc3t64                      1.3.7-0.1                              deb          
+libtirpc-common                   1.3.7-0.1ubuntu0.1                     deb          
+libtirpc3t64                      1.3.7-0.1ubuntu0.1                     deb          
 libtsan2                          16-20260322-1ubuntu1.1                 deb          
 libtwolame0                       0.4.0-2build4                          deb          
 libubsan1                         16-20260322-1ubuntu1.1                 deb          
@@ -493,7 +493,7 @@ python3.14-minimal                3.14.4-1ubuntu0.2                      deb
 readline-common                   8.3-4                                  deb          
 rpcsvc-proto                      1.4.3-1build1                          deb          
 rust-coreutils                    0.10.0-1ubuntu2~26.04.1                deb          
-rustconn                          0.31.0-0                               deb          
+rustconn                          0.31.1-0                               deb          
 sed                               4.9-2ubuntu1                           deb          
 sensible-utils                    0.0.26build1                           deb          
 shared-mime-info                  2.4-5build3                            deb          

@@ -822,8 +822,8 @@ libtiff-dev                       4.5.1+git230720-4ubuntu2.7                    
 libtiff6                          4.5.1+git230720-4ubuntu2.7                               deb                          
 libtiffxx6                        4.5.1+git230720-4ubuntu2.7                               deb                          
 libtinfo6                         6.4+20240113-1ubuntu2.2                                  deb                          
-libtirpc-common                   1.3.4+ds-1.1build1                                       deb                          
-libtirpc3t64                      1.3.4+ds-1.1build1                                       deb                          
+libtirpc-common                   1.3.4+ds-1.1ubuntu0.1                                    deb                          
+libtirpc3t64                      1.3.4+ds-1.1ubuntu0.1                                    deb                          
 libtk8.6                          8.6.14-1build1                                           deb                          
 libtsan2                          14.2.0-4ubuntu2~24.04.2                                  deb                          
 libtwolame0                       0.4.0-2build3                                            deb                          
