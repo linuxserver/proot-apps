@@ -70,11 +70,11 @@ ffmpeg-libavutil                9.1-r1                   apk
 ffmpeg-libswresample            9.1-r1                   apk           
 fftw-single-libs                3.3.11-r0                apk           
 file                            5.48-r0                  apk           
-firefox-developer-edition       163.0_beta2-r0           apk           
-font-noto                       2026.12.01-r0            apk           
-font-noto-common                2026.12.01-r0            apk           
-font-noto-math                  2026.12.01-r0            apk           
-font-noto-symbols               2026.12.01-r0            apk           
+firefox-developer-edition       163.0_beta7-r0           apk           
+font-noto                       2027.01.01-r0            apk           
+font-noto-common                2027.01.01-r0            apk           
+font-noto-math                  2027.01.01-r0            apk           
+font-noto-symbols               2027.01.01-r0            apk           
 fontconfig                      2.18.4-r0                apk           
 freetype                        2.14.3-r0                apk           
 fribidi                         1.0.18-r1                apk           
